@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://thaibinh.shop/sitemap.xml
+Sitemap: https://thaibinh.shop/gocnho/sitemap-bai.xml
