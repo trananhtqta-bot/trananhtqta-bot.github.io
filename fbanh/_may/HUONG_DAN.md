@@ -1,6 +1,6 @@
 # Máy đăng bài Bè Gỗ + Tử Vi Trần Gia (Lumy, 18/12/2026)
 
-Anh Trần Anh đã DUYỆT tự đăng, KHÔNG cần duyệt từng bài (18/12/2026 11:38). Mỗi page 6 bài/ngày, đến hết 2027-01-12.
+Anh Trần Anh đã DUYỆT tự đăng, KHÔNG cần duyệt từng bài (18/12/2026 11:38). Bè Gỗ 6 bài/ngày, Tử Vi 6 bài/ngày; Tam Toà Thánh Mẫu 1 bài/ngày (17:00), Chúa Mẫu Phương Nam 1 bài/ngày (17:30) (anh chốt 18/12). Đến hết 2027-01-12.
 
 ## Mỗi lần chạy
 1. Clone repo này. Đọc state.json. Tải font: Be Vietnam Pro (Regular/Medium/SemiBold) từ raw.githubusercontent.com/google/fonts/main/ofl/bevietnampro/ vào ~/.fonts (sửa BVP trong bego_card.py nếu đường dẫn khác). Lora có sẵn ở /usr/share/fonts/truetype/google-fonts/.
@@ -24,3 +24,18 @@ Anh Trần Anh đã DUYỆT tự đăng, KHÔNG cần duyệt từng bài (18/12
 ## Lỗi thường gặp
 - Ảnh 404: GitHub Pages chưa cập nhật, đợi thêm 60s.
 - Windsor hết dùng thử (≈ 17/01/2027) hoặc báo lỗi quyền: dừng, ghi nhật ký, báo anh.
+
+## KHO ẢNH THẬT (Wikimedia Commons) — fbanh/kho/
+- Danh sách: fbanh/kho/danh_sach.json (file, chude: tamtoa/chuamau/bego, tieu_de, tac_gia, giay_phep, da_dung). Chọn ảnh hợp nội dung bài, ưu tiên da_dung=false; dùng xong đặt da_dung=true. Hết ảnh chưa dùng thì dùng lại ảnh cũ (khác ảnh dùng trong 7 ngày gần nhất).
+- Khung: anh_that_card.card(out, page, anh=<file>, kicker, title, body, credit="Ảnh: <tac_gia> · <giay_phep>").
+- BẮT BUỘC ghi tác giả trong bài, ngay trên hashtag: "📷 Ảnh: <tac_gia> / Wikimedia Commons, <giay_phep>".
+- Muốn tải thêm ảnh: sửa fbanh/_may/tai_anh/yeu_cau.json (tăng "lan", thêm chu_de/từ khoá), push → GitHub Actions tự tải. Sau đó PHẢI xem ảnh và xoá ảnh lạc đề (bản đồ, ảnh nước ngoài, ca nhạc, ảnh AI, đền vua Hùng...) khỏi thư mục và danh_sach.json.
+
+## Tam Toà Thánh Mẫu (1469021842959462) & Chúa Mẫu Phương Nam (1443278228869227)
+- 1 bài/ngày/page. Luôn dùng ẢNH THẬT trong kho (tamtoa / chuamau). Không ảnh AI, không ảnh phương Tây.
+- Tam Toà: tín ngưỡng thờ Mẫu Tam phủ, Tứ phủ miền Bắc. Chúa Mẫu: Bà Chúa Xứ, Linh Sơn Thánh Mẫu, Thiên Hậu, Thiên Y A Na, thờ Bà Nam Bộ.
+- Viết như người kể chuyện văn hoá: đúng sử liệu, điều truyền thuyết thì ghi "tương truyền / theo dân gian". Không mê tín, không hứa linh ứng, không bán hàng (chưa có sản phẩm), không chê đền nào. 150–250 chữ, dòng đầu VIẾT HOA, câu hỏi kết, hashtag (#tamtoathanhmau hoặc #chuamauphuongnam + 3–4 cái).
+- Chủ đề: tamtoa_goi_y / chuamau_goi_y trong state.json, không trùng *_da_dung.
+
+## Bè Gỗ dùng ảnh thật
+- Mỗi ngày 2 trong 6 bài Bè Gỗ dùng ảnh thật kho "bego" (sông nước, núi, ruộng, sen) bằng anh_that_card (page="bego") + ghi tác giả như trên. 4 bài còn lại dùng bego_card (ảnh chữ).
