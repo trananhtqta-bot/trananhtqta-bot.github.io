@@ -1,0 +1,21 @@
+name: Tai anh kho tu do
+on:
+  workflow_dispatch:
+  push:
+    paths: ["fbanh/_may/tai_anh/yeu_cau.json"]
+permissions:
+  contents: write
+jobs:
+  tai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 fbanh/_may/tai_anh/tai_anh.py
+      - run: |
+          git config user.name "Lumy (may tai anh)"
+          git config user.email "lumy@users.noreply.github.com"
+          git add fbanh/kho
+          git commit -m "Kho anh: tai them tu Wikimedia Commons" || echo "khong co anh moi"
+          git pull --rebase origin main
+          git push
