@@ -18,7 +18,7 @@ Anh Trần Anh đã DUYỆT tự đăng, KHÔNG cần duyệt từng bài (18/12
 ## Tử Vi - Kinh Dịch - Trần Gia
 - Chọn chủ đề từ tuvi_goi_y chưa có trong tuvi_da_dung; được tự thêm chủ đề mới. Tối đa 1 bài bán hàng (Sổ Mệnh, mời nhắn tin page) mỗi ngày, đặt khung 21:30.
 - Kiến thức phải đúng Tử Vi Đẩu Số; điều dân gian thì ghi "theo quan niệm dân gian". Không hù dọa, không phán chắc, không chẩn đoán bệnh, không hứa giàu/khỏi bệnh.
-- Bài không bán hàng: cuối bài thêm "🔮 Lập lá số Tử Vi miễn phí: https://thaibinh.shop/gocnho/tuvi/" (bài Kinh Dịch dùng https://thaibinh.shop/gocnho/kinhdich/). Hashtag #tuvitrangia + 3–4 cái.
+- Bài không bán hàng: cuối bài thêm "🔮 Lập lá số Tử Vi miễn phí: https://thaibinh.shop/gocnho/tuvi/" (bài Kinh Dịch dùng https://thaibinh.shop/gocnho/kinhdich/), dòng ngay dưới: "📞 Muốn xem chi tiết lá số của riêng mình, liên hệ Zalo: 0348978862". Bài bán hàng: "📩 Nhắn tin cho page hoặc Zalo 0348978862: ...". MỌI bài Tử Vi đều phải có số Zalo 0348978862 (anh yêu cầu 18/12/2026). Hashtag #tuvitrangia + 3–4 cái.
 - Ảnh: tuvi_card.card(out, kicker="TỬ VI · KIẾN THỨC" / "TỬ VI · HỎI ĐÁP" / "KINH DỊCH" / "TỬ VI · NĂM 2027"..., title, body 2–3 câu).
 
 ## Lỗi thường gặp
