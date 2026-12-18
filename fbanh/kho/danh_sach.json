@@ -1,55 +1,5 @@
 [
  {
-  "file": "fbanh/kho/tamtoa/c285ef7499.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Phủ Dầy Nam Định",
-  "tieu_de": "Bản vẽ thành Nam Định.jpg",
-  "tac_gia": "Bản vẽ thành Nam Định 1912., www.hinhanhlichsu.org. Bản vẽ thành Ninh Bình., www",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3n_v%E1%BA%BD_th%C3%A0nh_Nam_%C4%90%E1%BB%8Bnh.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/b34982fd2f.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Phủ Dầy Nam Định",
-  "tieu_de": "Bản vẽ thành Nam Định 1834.jpg",
-  "tac_gia": "Bản vẽ thành Nam Định 1912., www.hinhanhlichsu.org. Bản vẽ thành Ninh Bình., www",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3n_v%E1%BA%BD_th%C3%A0nh_Nam_%C4%90%E1%BB%8Bnh_1834.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/346007c94f.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Phủ Dầy Nam Định",
-  "tieu_de": "Bản vẽ thành Nam Định 1912.jpg",
-  "tac_gia": "Bản vẽ thành Nam Định 1912., www.hinhanhlichsu.org. Bản vẽ thành Ninh Bình., www",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3n_v%E1%BA%BD_th%C3%A0nh_Nam_%C4%90%E1%BB%8Bnh_1912.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/ee13b39297.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Phủ Dầy Nam Định",
-  "tieu_de": "Bản vẽ thành Đồ Bàn (thành Hoàng đế), Bình Định năm 1913.jpg",
-  "tac_gia": "Bản vẽ thành Nam Định 1912., www.hinhanhlichsu.org. Bản vẽ thành Ninh Bình., www",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3n_v%E1%BA%BD_th%C3%A0nh_%C4%90%E1%BB%93_B%C3%A0n_(th%C3%A0nh_Ho%C3%A0ng_%C4%91%E1%BA%BF),_B%C3%ACnh_%C4%90%E1%BB%8Bnh_n%C4%83m_1913.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/2b4b0204c7.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Phủ Dầy Nam Định",
-  "tieu_de": "Bản đồ Gia Định 1815.jpg",
-  "tac_gia": "Trần Văn Học",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3n_%C4%91%E1%BB%93_Gia_%C4%90%E1%BB%8Bnh_1815.jpg",
-  "da_dung": false
- },
- {
   "file": "fbanh/kho/tamtoa/7390e0bfd5.jpg",
   "chude": "tamtoa",
   "tu_khoa": "Phủ Dầy Nam Định",
@@ -60,16 +10,6 @@
   "da_dung": false
  },
  {
-  "file": "fbanh/kho/tamtoa/901398f758.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Phủ Dầy Nam Định",
-  "tieu_de": "Ngự giá Nam Giao đại tự đồ.jpg",
-  "tac_gia": "unknown",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Ng%E1%BB%B1_gi%C3%A1_Nam_Giao_%C4%91%E1%BA%A1i_t%E1%BB%B1_%C4%91%E1%BB%93.jpg",
-  "da_dung": false
- },
- {
   "file": "fbanh/kho/tamtoa/13c86996b2.jpg",
   "chude": "tamtoa",
   "tu_khoa": "Phủ Dầy Nam Định",
@@ -77,26 +17,6 @@
   "tac_gia": "Thang Nguyen from Nottingham, United Kingdom",
   "giay_phep": "CC BY-SA 2.0",
   "nguon_url": "https://commons.wikimedia.org/wiki/File:Ph%E1%BB%A7_Gi%E1%BA%A7y,_Nam_%C4%90%E1%BB%8Bnh.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/377452c739.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Phủ Dầy Nam Định",
-  "tieu_de": "Phủ Thường Tín, xứ Sơn Nam thượng, lập năm Gia Long 4 (1805), sao năm Minh Mệnh 11 (1830).jpg",
-  "tac_gia": "The imperial government of the Nguyễn Dynasty.",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Ph%E1%BB%A7_Th%C6%B0%E1%BB%9Dng_T%C3%ADn,_x%E1%BB%A9_S%C6%A1n_Nam_th%C6%B0%E1%BB%A3ng,_l%E1%BA%ADp_n%C4%83m_Gia_Long_4_(1805),_sao_n%C4%83m_Minh_M%E1%BB%87nh_11_(1830).jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/7ff22a3191.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Phủ Dầy Nam Định",
-  "tieu_de": "Sắc wishing fortune for the people of thôn Trí Thiện, tổng Quảng Nghiệp, huyện Tuy Phước, phủ Hoài Nhơn, tỉnh Bình Định (Bảo Đại 7) - Bùi Quang Tuấn (14 March 2020).jpg",
-  "tac_gia": "The imperial government of the Nguyễn Dynasty, French Indo-China.",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:S%E1%BA%AFc_wishing_fortune_for_the_people_of_th%C3%B4n_Tr%C3%AD_Thi%E1%BB%87n,_t%E1%BB%95ng_Qu%E1%BA%A3ng_Nghi%E1%BB%87p,_huy%E1%BB%87n_Tuy_Ph%C6%B0%E1%BB%9Bc,_ph%E1%BB%A7_Ho%C3%A0i_Nh%C6%A1n,_t%E1%BB%89nh_B%C3%ACnh_%C4%90%E1%BB%8Bnh_(B%E1%BA%A3o_%C4%90%E1%BA%A1i_7)_-_B%C3%B9i_Quang_Tu%E1%BA%A5n_(14_March_2020).jpg",
   "da_dung": false
  },
  {
@@ -220,46 +140,6 @@
   "da_dung": false
  },
  {
-  "file": "fbanh/kho/tamtoa/3ee7f45f17.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Vietnamese temple altar incense",
-  "tieu_de": "Carte du voïage des Israëlites dans le désert depuis leur sortie de l'Egipte jusqu'au passage du Jourdain.jpg",
-  "tac_gia": "Liébaux, Jean-Baptiste (16..-17..? ; graveur)",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Carte_du_vo%C3%AFage_des_Isra%C3%ABlites_dans_le_d%C3%A9sert_depuis_leur_sortie_de_l%27Egipte_jusqu%27au_passage_du_Jourdain.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/230cbad7ee.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Vietnamese temple altar incense",
-  "tieu_de": "Chion-in's main hall Mieido front view behind an incense altar in Kyoto Japan.jpg",
-  "tac_gia": "Basile Morin",
-  "giay_phep": "CC BY-SA 4.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Chion-in%27s_main_hall_Mieido_front_view_behind_an_incense_altar_in_Kyoto_Japan.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/cb7af84b93.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Vietnamese temple altar incense",
-  "tieu_de": "Molten Sea, Altar and Priests in Jerusalem.png",
-  "tac_gia": "ChatGPT",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Molten_Sea,_Altar_and_Priests_in_Jerusalem.png",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/c29e7c8807.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Vietnamese temple altar incense",
-  "tieu_de": "Offering altar inside Bằng An Tower, Da Nang, Vietnam.jpg",
-  "tac_gia": "Quardy",
-  "giay_phep": "CC0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Offering_altar_inside_B%E1%BA%B1ng_An_Tower,_Da_Nang,_Vietnam.jpg",
-  "da_dung": false
- },
- {
   "file": "fbanh/kho/tamtoa/4ca84e21c0.jpg",
   "chude": "tamtoa",
   "tu_khoa": "đình làng Việt Nam",
@@ -267,56 +147,6 @@
   "tac_gia": "Cuongtv.ee",
   "giay_phep": "CC BY-SA 4.0",
   "nguon_url": "https://commons.wikimedia.org/wiki/File:L%E1%BB%85_h%E1%BB%99i_%C4%90%C3%ACnh_L%C3%A0ng_Ch%C6%B0%C6%A1ng.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/d839eedf53.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "đình làng Việt Nam",
-  "tieu_de": "Sơ đồ Nhà máy Dệt Nam Định (Bảo tàng tỉnh Nam Định).jpg",
-  "tac_gia": "The government of the French protectorate of Annam and Tonkin, French Indo-China",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:S%C6%A1_%C4%91%E1%BB%93_Nh%C3%A0_m%C3%A1y_D%E1%BB%87t_Nam_%C4%90%E1%BB%8Bnh_(B%E1%BA%A3o_t%C3%A0ng_t%E1%BB%89nh_Nam_%C4%90%E1%BB%8Bnh).jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/5c75a6c34e.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "đình làng Việt Nam",
-  "tieu_de": "Sơ đồ Thành cổ Nam Định do Henri Rivière vẽ năm 1883 (Bảo tàng tỉnh Nam Định).jpg",
-  "tac_gia": "Henri Rivière, with minor augmentations and translations by the Provincial Museu",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:S%C6%A1_%C4%91%E1%BB%93_Th%C3%A0nh_c%E1%BB%95_Nam_%C4%90%E1%BB%8Bnh_do_Henri_Rivi%C3%A8re_v%E1%BA%BD_n%C4%83m_1883_(B%E1%BA%A3o_t%C3%A0ng_t%E1%BB%89nh_Nam_%C4%90%E1%BB%8Bnh).jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/3b1e1d29c7.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "đình làng Việt Nam",
-  "tieu_de": "Tiền giấy Việt Nam ở Lăng Khải Định, tháng 3 năm 2021 (4).jpg",
-  "tac_gia": "Phương Huy",
-  "giay_phep": "CC BY-SA 4.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Ti%E1%BB%81n_gi%E1%BA%A5y_Vi%E1%BB%87t_Nam_%E1%BB%9F_L%C4%83ng_Kh%E1%BA%A3i_%C4%90%E1%BB%8Bnh,_th%C3%A1ng_3_n%C4%83m_2021_(4).jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/b0414fb14b.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "đình làng Việt Nam",
-  "tieu_de": "Tiền giấy Việt Nam ở Lăng Khải Định, tháng 3 năm 2021 (5).jpg",
-  "tac_gia": "Phương Huy",
-  "giay_phep": "CC BY-SA 4.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Ti%E1%BB%81n_gi%E1%BA%A5y_Vi%E1%BB%87t_Nam_%E1%BB%9F_L%C4%83ng_Kh%E1%BA%A3i_%C4%90%E1%BB%8Bnh,_th%C3%A1ng_3_n%C4%83m_2021_(5).jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/d539a4092a.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "đình làng Việt Nam",
-  "tieu_de": "Tiền giấy Việt Nam ở Lăng Khải Định, tháng 3 năm 2021 (6).jpg",
-  "tac_gia": "Phương Huy",
-  "giay_phep": "CC BY-SA 4.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Ti%E1%BB%81n_gi%E1%BA%A5y_Vi%E1%BB%87t_Nam_%E1%BB%9F_L%C4%83ng_Kh%E1%BA%A3i_%C4%90%E1%BB%8Bnh,_th%C3%A1ng_3_n%C4%83m_2021_(6).jpg",
   "da_dung": false
  },
  {
@@ -340,26 +170,6 @@
   "da_dung": false
  },
  {
-  "file": "fbanh/kho/chuamau/21dff1f561.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Núi Sam Châu Đốc",
-  "tieu_de": "Một góc phố Núi Sam.jpg",
-  "tac_gia": "Bùi Thụy Đào Nguyên",
-  "giay_phep": "CC BY-SA 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:M%E1%BB%99t_g%C3%B3c_ph%E1%BB%91_N%C3%BAi_Sam.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/397c0c77cd.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Núi Sam Châu Đốc",
-  "tieu_de": "Nhà nghỉ trên Núi Sam, thành phố Châu Đốc.jpg",
-  "tac_gia": "Mrdee2103 (thảo luận)",
-  "giay_phep": "CC BY-SA 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_ngh%E1%BB%89_tr%C3%AAn_N%C3%BAi_Sam,_th%C3%A0nh_ph%E1%BB%91_Ch%C3%A2u_%C4%90%E1%BB%91c.jpg",
-  "da_dung": false
- },
- {
   "file": "fbanh/kho/chuamau/e37e8173a2.jpg",
   "chude": "chuamau",
   "tu_khoa": "Núi Sam Châu Đốc",
@@ -367,56 +177,6 @@
   "tac_gia": "trungydang",
   "giay_phep": "CC BY 3.0",
   "nguon_url": "https://commons.wikimedia.org/wiki/File:N%C3%BAi_Sam,_Ch%C3%B9a_hang-Q_L_91-_Ch%C3%A2u_%C4%90%E1%BB%91c,_An_Giang,_Vi%E1%BB%87t_Nam_-_panoramio.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/7fd5f794bc.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Núi Sam Châu Đốc",
-  "tieu_de": "Ql 91, Núi sam, Châu Đốc, angiang - panoramio.jpg",
-  "tac_gia": "trungydang",
-  "giay_phep": "CC BY 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Ql_91,_N%C3%BAi_sam,_Ch%C3%A2u_%C4%90%E1%BB%91c,_angiang_-_panoramio.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/ce9237c116.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Núi Sam Châu Đốc",
-  "tieu_de": "Trung tâm thương mại Núi Sam - Châu Đốc - An Giang.jpg",
-  "tac_gia": "Mrdee2103 (thảo luận)",
-  "giay_phep": "CC BY-SA 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Trung_t%C3%A2m_th%C6%B0%C6%A1ng_m%E1%BA%A1i_N%C3%BAi_Sam_-_Ch%C3%A2u_%C4%90%E1%BB%91c_-_An_Giang.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/674bc6b3dc.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Núi Sam Châu Đốc",
-  "tieu_de": "Vĩnh Tây 1, Núi Sam, tp. Châu Đốc, An Giang, Vietnam - panoramio.jpg",
-  "tac_gia": "trungydang",
-  "giay_phep": "CC BY 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:V%C4%A9nh_T%C3%A2y_1,_N%C3%BAi_Sam,_tp._Ch%C3%A2u_%C4%90%E1%BB%91c,_An_Giang,_Vietnam_-_panoramio.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/9e361d3a81.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Núi Sam Châu Đốc",
-  "tieu_de": "Vĩnh Tây 1, Núi Sam, tp. Châu Đốc, An Giang, Vietnam - panoramio (1).jpg",
-  "tac_gia": "trungydang",
-  "giay_phep": "CC BY 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:V%C4%A9nh_T%C3%A2y_1,_N%C3%BAi_Sam,_tp._Ch%C3%A2u_%C4%90%E1%BB%91c,_An_Giang,_Vietnam_-_panoramio_(1).jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/c8f0a93aa6.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Núi Bà Đen Tây Ninh",
-  "tieu_de": "Bảo tàng Lịch sử Núi Bà Đen Tây Ninh, KDL Núi Bà Đen.JPG",
-  "tac_gia": "Prenn",
-  "giay_phep": "CC BY-SA 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:B%E1%BA%A3o_t%C3%A0ng_L%E1%BB%8Bch_s%E1%BB%AD_N%C3%BAi_B%C3%A0_%C4%90en_T%C3%A2y_Ninh,_KDL_N%C3%BAi_B%C3%A0_%C4%90en.JPG",
   "da_dung": false
  },
  {
@@ -460,26 +220,6 @@
   "da_dung": false
  },
  {
-  "file": "fbanh/kho/chuamau/b5fd6007e0.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Núi Bà Đen Tây Ninh",
-  "tieu_de": "Cáp treo núi Bà Đen.JPG",
-  "tac_gia": "Nguyễn Thanh Quang 18:18, 16 December 2007 (UTC)",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:C%C3%A1p_treo_n%C3%BAi_B%C3%A0_%C4%90en.JPG",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/7d3cf44163.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Núi Bà Đen Tây Ninh",
-  "tieu_de": "Leo núi ở núi Bà Đen, Tây Ninh.JPG",
-  "tac_gia": "Tokeisan (thảo luận)",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Leo_n%C3%BAi_%E1%BB%9F_n%C3%BAi_B%C3%A0_%C4%90en,_T%C3%A2y_Ninh.JPG",
-  "da_dung": false
- },
- {
   "file": "fbanh/kho/chuamau/255b7032ff.jpg",
   "chude": "chuamau",
   "tu_khoa": "Núi Bà Đen Tây Ninh",
@@ -487,56 +227,6 @@
   "tac_gia": "Prenn",
   "giay_phep": "CC BY-SA 3.0",
   "nguon_url": "https://commons.wikimedia.org/wiki/File:L%C6%B0%E1%BB%A1ng_long_tr%C3%AAn_m%C3%A1i_ch%C3%B9a_B%C3%A0,_KDL_N%C3%BAi_B%C3%A0_%C4%90en.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/e44f79b104.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Núi Bà Đen Tây Ninh",
-  "tieu_de": "Máng trượt, KDL Núi Bà Đen.JPG",
-  "tac_gia": "Prenn",
-  "giay_phep": "CC BY-SA 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:M%C3%A1ng_tr%C6%B0%E1%BB%A3t,_KDL_N%C3%BAi_B%C3%A0_%C4%90en.JPG",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/31a6bf01b1.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Núi Bà Đen Tây Ninh",
-  "tieu_de": "TP Tây Ninh cũ 2026.jpg",
-  "tac_gia": "Tkin VN014",
-  "giay_phep": "CC0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:TP_T%C3%A2y_Ninh_c%C5%A9_2026.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/3fea3eb8e7.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Núi Bà Đen Tây Ninh",
-  "tieu_de": "Tây Ninh, 2023.jpg",
-  "tac_gia": "Khangdora2809",
-  "giay_phep": "CC BY-SA 4.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:T%C3%A2y_Ninh,_2023.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/52fcf6646c.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Ba Den mountain",
-  "tieu_de": "Aerial tram in Black Virgin Mountain.jpg",
-  "tac_gia": "Baoothersks",
-  "giay_phep": "CC BY-SA 4.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Aerial_tram_in_Black_Virgin_Mountain.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/8d21dc506d.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Ba Den mountain",
-  "tieu_de": "Aerial view of the VHF relay site on Black Virgin Mountain (Nui Ba Den).jpg",
-  "tac_gia": "SP4 James Ensign",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_VHF_relay_site_on_Black_Virgin_Mountain_(Nui_Ba_Den).jpg",
   "da_dung": false
  },
  {
@@ -550,16 +240,6 @@
   "da_dung": false
  },
  {
-  "file": "fbanh/kho/chuamau/6321dbefe5.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Ba Den mountain",
-  "tieu_de": "Ba Den Station.jpg",
-  "tac_gia": "MinhVN123",
-  "giay_phep": "CC BY-SA 4.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Ba_Den_Station.jpg",
-  "da_dung": false
- },
- {
   "file": "fbanh/kho/chuamau/3af1ae6bb5.jpg",
   "chude": "chuamau",
   "tu_khoa": "Ba Den mountain",
@@ -567,46 +247,6 @@
   "tac_gia": "AnonymousUnknown author",
   "giay_phep": "CC0",
   "nguon_url": "https://commons.wikimedia.org/wiki/File:Chua_Ba_nui_Ba_Den.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/ff2c9ee563.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Ba Den mountain",
-  "tieu_de": "Nha ga Ba Den.jpg",
-  "tac_gia": "AnonymousUnknown author",
-  "giay_phep": "CC0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Nha_ga_Ba_Den.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/a6e49a6a51.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Ba Den mountain",
-  "tieu_de": "Nui Ba Den summit, November 1968.jpg",
-  "tac_gia": "Unknown authorUnknown author",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Nui_Ba_Den_summit,_November_1968.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/fe35161f79.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Ba Den mountain",
-  "tieu_de": "Tay Bo Da Son Bodhisattva statue above sea of clouds Ba Den Mountain Tay Ninh Vietnam.jpg",
-  "tac_gia": "Vivu Vietnam",
-  "giay_phep": "CC BY-SA 4.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Tay_Bo_Da_Son_Bodhisattva_statue_above_sea_of_clouds_Ba_Den_Mountain_Tay_Ninh_Vietnam.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/07631d72c1.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Ba Den mountain",
-  "tieu_de": "Tay Bo Da Son Buddha statue sunset Ba Den Mountain Tay Ninh Vietnam.jpg",
-  "tac_gia": "Vivu Vietnam",
-  "giay_phep": "CC BY-SA 4.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Tay_Bo_Da_Son_Buddha_statue_sunset_Ba_Den_Mountain_Tay_Ninh_Vietnam.jpg",
   "da_dung": false
  },
  {
@@ -637,16 +277,6 @@
   "tac_gia": "Dongson*vmvn at Vietnamese Wikipedia",
   "giay_phep": "CC BY-SA 3.0",
   "nguon_url": "https://commons.wikimedia.org/wiki/File:B%C3%ACnh_%C4%91%C3%A0i_%E1%BB%9F_th%C3%A1p_Ponagar,_Nha_Trang.JPG",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/37adf1643b.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Tháp Bà Ponagar",
-  "tieu_de": "Ganesh Tempel Po Nagar Nha Trang.jpg",
-  "tac_gia": "Tervlugt",
-  "giay_phep": "CC BY 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Ganesh_Tempel_Po_Nagar_Nha_Trang.jpg",
   "da_dung": false
  },
  {
@@ -727,126 +357,6 @@
   "tac_gia": "Nguyễn Đông Sơn at Vietnamese Wikipedia",
   "giay_phep": "CC BY-SA 3.0",
   "nguon_url": "https://commons.wikimedia.org/wiki/File:Th%C3%A1p_b%C3%A0_Ponagar.JPG",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/301f7db71c.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Lăng Ông Bà Chiểu",
-  "tieu_de": "Cổng chính Lăng Ông Bà Chiểu.jpg",
-  "tac_gia": "Bùi Thụy Đào Nguyên",
-  "giay_phep": "CC BY-SA 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:C%E1%BB%95ng_ch%C3%ADnh_L%C4%83ng_%C3%94ng_B%C3%A0_Chi%E1%BB%83u.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/2b7b6ac2c6.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Lăng Ông Bà Chiểu",
-  "tieu_de": "Lang Ong ba Chieu Binh thanh - panoramio.jpg",
-  "tac_gia": "trungydang",
-  "giay_phep": "CC BY 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Lang_Ong_ba_Chieu_Binh_thanh_-_panoramio.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/c1bd21a177.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Lăng Ông Bà Chiểu",
-  "tieu_de": "Lang ong Ba Chieu Binh Thanh - panoramio.jpg",
-  "tac_gia": "trungydang",
-  "giay_phep": "CC BY 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Lang_ong_Ba_Chieu_Binh_Thanh_-_panoramio.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/0bc78440e2.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Lăng Ông Bà Chiểu",
-  "tieu_de": "Lang ong Ba Chieu Binh Thanh - panoramio (1).jpg",
-  "tac_gia": "trungydang",
-  "giay_phep": "CC BY 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Lang_ong_Ba_Chieu_Binh_Thanh_-_panoramio_(1).jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/952a7f0f52.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Lăng Ông Bà Chiểu",
-  "tieu_de": "Lang ong Ba Chieu Binh Thanh - panoramio (2).jpg",
-  "tac_gia": "trungydang",
-  "giay_phep": "CC BY 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Lang_ong_Ba_Chieu_Binh_Thanh_-_panoramio_(2).jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/b8847eb66d.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Lăng Ông Bà Chiểu",
-  "tieu_de": "Lang ong Ba Chieu Binh Thanh - panoramio (5).jpg",
-  "tac_gia": "trungydang",
-  "giay_phep": "CC BY 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Lang_ong_Ba_Chieu_Binh_Thanh_-_panoramio_(5).jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/f0965e919e.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Lăng Ông Bà Chiểu",
-  "tieu_de": "Lang ong Ba Chieu Binh Thanh - panoramio (7).jpg",
-  "tac_gia": "trungydang",
-  "giay_phep": "CC BY 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Lang_ong_Ba_Chieu_Binh_Thanh_-_panoramio_(7).jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/69cdd6fc27.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Lăng Ông Bà Chiểu",
-  "tieu_de": "Lang ong Ba Chieu Binh thanh - panoramio.jpg",
-  "tac_gia": "trungydang",
-  "giay_phep": "CC BY 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Lang_ong_Ba_Chieu_Binh_thanh_-_panoramio.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/bd0a16b9a8.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Lăng Ông Bà Chiểu",
-  "tieu_de": "Miếu thờ Lê Văn Duyệt.jpg",
-  "tac_gia": "Bùi Thụy Đào Nguyên",
-  "giay_phep": "CC BY-SA 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Mi%E1%BA%BFu_th%E1%BB%9D_L%C3%AA_V%C4%83n_Duy%E1%BB%87t.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/c01eb714ab.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Lăng Ông Bà Chiểu",
-  "tieu_de": "Nhà bia trong khu Lăng Ông Bà Chiểu.jpg",
-  "tac_gia": "Bùi Thụy Đào Nguyên",
-  "giay_phep": "CC BY-SA 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Nh%C3%A0_bia_trong_khu_L%C4%83ng_%C3%94ng_B%C3%A0_Chi%E1%BB%83u.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/f00f884153.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Lăng Ông Bà Chiểu",
-  "tieu_de": "Nội dung bia trong khu Lăng Ông Bà Chiểu.jpg",
-  "tac_gia": "vi:User:Tokeisan",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:N%E1%BB%99i_dung_bia_trong_khu_L%C4%83ng_%C3%94ng_B%C3%A0_Chi%E1%BB%83u.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/chuamau/7f8f65e3af.jpg",
-  "chude": "chuamau",
-  "tu_khoa": "Lăng Ông Bà Chiểu",
-  "tieu_de": "Phong cảnh Lăng Ông Bà Chiểu.jpg",
-  "tac_gia": "Bùi Thụy Đào Nguyên",
-  "giay_phep": "CC BY-SA 3.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Phong_c%E1%BA%A3nh_L%C4%83ng_%C3%94ng_B%C3%A0_Chi%E1%BB%83u.jpg",
   "da_dung": false
  },
  {

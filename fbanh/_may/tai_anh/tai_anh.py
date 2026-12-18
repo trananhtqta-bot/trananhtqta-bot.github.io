@@ -8,7 +8,7 @@ DS_PATH = os.path.join(KHO, "danh_sach.json")
 ds = json.load(open(DS_PATH, encoding="utf-8")) if os.path.exists(DS_PATH) else []
 seen = {d["nguon_url"] for d in ds}
 OK_LIC = re.compile(r"^(CC BY(-SA)? [1-4]\.0|CC BY(-SA)?|CC0|Public domain|PD)", re.I)
-BAD = re.compile(r"(lên đồng|len dong|hau dong|hầu đồng|portrait|selfie)", re.I)
+BAD = re.compile(r"(lên đồng|len dong|hau dong|hầu đồng|portrait|selfie|bản đồ|bản vẽ|sơ đồ|carte|\bmap\b|panorama of)", re.I)
 def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     for i in range(5):
@@ -34,6 +34,7 @@ for chude, queries in YC["chu_de"].items():
             lic = clean(m.get("LicenseShortName", {}).get("value"))
             src = ii.get("descriptionurl", "")
             if not ii.get("thumburl") or src in seen: continue
+            if "chatgpt" in clean(m.get("Artist", {}).get("value")).lower(): continue
             if not OK_LIC.match(lic) or "NC" in lic or "ND" in lic: continue
             if ii.get("width", 0) < 900 or BAD.search(p["title"]): continue
             data = get(ii["thumburl"]); time.sleep(1)
