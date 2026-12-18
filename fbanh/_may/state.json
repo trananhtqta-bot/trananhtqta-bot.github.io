@@ -22,8 +22,8 @@
   "19:00",
   "21:30"
  ],
- "da_len_lich_den": "2026-12-19",
- "bego_series_tiep": 99,
+ "da_len_lich_den": "2026-12-20",
+ "bego_series_tiep": 105,
  "bego_da_dung": [
   "Đi làm chỉ vì sợ thất nghiệp",
   "Ghét công việc nhưng không dám nghỉ",
@@ -33,7 +33,13 @@
   "Vì sao người trẻ thích khoe cuộc sống trên mạng?",
   "Thành công của người khác có thật sự liên quan đến mình?",
   "Yêu nhưng lúc nào cũng nghi ngờ nhau",
-  "Vì sao yêu nhau lại hay làm tổn thương nhau?"
+  "Vì sao yêu nhau lại hay làm tổn thương nhau?",
+  "Kiểm tra điện thoại của người yêu",
+  "Ghen là vì yêu hay vì sợ mất?",
+  "Người yêu không trả lời tin nhắn",
+  "Yêu một người nhưng vẫn thấy cô đơn",
+  "Chia tay rồi vẫn theo dõi nhau",
+  "Có nên níu kéo một người muốn rời đi?"
  ],
  "tuvi_da_dung": [
   "Cùng năm sinh vì sao lá số khác nhau",
@@ -44,14 +50,18 @@
   "Cung Phúc Đức",
   "Địa Không Địa Kiếp",
   "Gieo quẻ Kinh Dịch 3 đồng xu",
-  "Cung Mệnh và cung Thân"
+  "Cung Mệnh và cung Thân",
+  "Tứ Hóa: Lộc, Quyền, Khoa, Kỵ là gì",
+  "Kinh Dịch: quẻ Càn",
+  "Cung Phu Thê nói gì về hôn nhân",
+  "Hỏi đáp: xem tử vi có nên tin hết không",
+  "Tam hợp tuổi (Thân Tý Thìn...)",
+  "Sổ Mệnh gói vợ chồng (bán hàng)"
  ],
  "tuvi_goi_y": [
-  "Tứ Hóa: Lộc, Quyền, Khoa, Kỵ là gì",
   "Tuần, Triệt trong lá số",
   "Đại vận 10 năm đọc thế nào",
   "Tiểu hạn năm 2027",
-  "Cung Phu Thê nói gì về hôn nhân",
   "Cung Tài Bạch và cách kiếm tiền hợp mình",
   "Cung Quan Lộc: hợp làm thuê hay làm chủ",
   "Cung Tử Tức và đường con cái",
@@ -83,7 +93,6 @@
   "Thiên Mã",
   "Mệnh vô chính diệu",
   "Ngũ hành nạp âm là gì",
-  "Tam hợp tuổi (Thân Tý Thìn...)",
   "Tứ hành xung",
   "Lục hợp, lục hại",
   "Cục trong Tử Vi (Thủy nhị, Mộc tam...)",
@@ -91,7 +100,6 @@
   "Bát Tự (Tứ Trụ) khác Tử Vi thế nào",
   "Nhật chủ trong Bát Tự",
   "Dụng thần là gì (nói dễ hiểu)",
-  "Kinh Dịch: quẻ Càn",
   "Kinh Dịch: quẻ Khôn",
   "Kinh Dịch: quẻ Thái và quẻ Bĩ",
   "Kinh Dịch: quẻ Khiêm",
@@ -107,7 +115,6 @@
   "Tuổi Tuất năm 2027",
   "Tuổi Tý năm 2027",
   "Hỏi đáp: vợ chồng khắc tuổi có sao không",
-  "Hỏi đáp: xem tử vi có nên tin hết không",
   "Hỏi đáp: lá số xấu thì làm gì",
   "Hỏi đáp: âm lịch hay dương lịch khi lập lá số",
   "Hỏi đáp: sinh giờ giao thời",
@@ -115,7 +122,6 @@
   "Hạn Tam Tai",
   "Sao Thái Tuế, Tang Môn, Bạch Hổ",
   "Lá số trẻ em: nên xem gì",
-  "Sổ Mệnh gói vợ chồng (bán hàng)",
   "Sổ Mệnh gói cả gia đình (bán hàng)",
   "Sổ Mệnh: xem cho con (bán hàng)",
   "Sổ Mệnh: tình duyên cho người độc thân (bán hàng)",
@@ -129,14 +135,15 @@
  ],
  "tamtoa_da_dung": [
   "Tam Toà Thánh Mẫu là những vị nào",
-  "Đền Mẫu Lào Cai"
+  "Đền Mẫu Lào Cai",
+  "Thánh Mẫu Liễu Hạnh"
  ],
  "chuamau_da_dung": [
   "Tháp Bà Ponagar - Thiên Y A Na",
-  "Núi Bà Đen - Linh Sơn Thánh Mẫu"
+  "Núi Bà Đen - Linh Sơn Thánh Mẫu",
+  "Miếu Bà Chúa Xứ Núi Sam"
  ],
  "tamtoa_goi_y": [
-  "Thánh Mẫu Liễu Hạnh",
   "Phủ Giầy (Phủ Dầy) Nam Định",
   "Phủ Tây Hồ",
   "Đền Sòng Sơn Thanh Hóa",
@@ -161,7 +168,6 @@
   "Đình làng và tín ngưỡng làng Việt"
  ],
  "chuamau_goi_y": [
-  "Miếu Bà Chúa Xứ Núi Sam",
   "Lễ hội Vía Bà Chúa Xứ (23-27/4 âm lịch, UNESCO 2024)",
   "Bà Thiên Hậu và người Hoa Nam Bộ",
   "Chùa Bà Thiên Hậu Chợ Lớn (Hội quán Tuệ Thành)",
