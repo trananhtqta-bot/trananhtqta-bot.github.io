@@ -127,7 +127,7 @@
   "tac_gia": "Bùi Thụy Đào Nguyên",
   "giay_phep": "CC BY-SA 3.0",
   "nguon_url": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_M%E1%BA%ABu_L%C3%A0o_Cai.jpg",
-  "da_dung": false
+  "da_dung": true
  },
  {
   "file": "fbanh/kho/tamtoa/fb0ac33154.jpg",
@@ -187,7 +187,7 @@
   "tac_gia": "Prenn",
   "giay_phep": "CC BY-SA 3.0",
   "nguon_url": "https://commons.wikimedia.org/wiki/File:Ch%C3%B9a_B%C3%A0_v%C3%A0_c%E1%BA%A3nh_ch%C3%A2n_tr%E1%BB%9Di,_KDL_N%C3%BAi_B%C3%A0_%C4%90en.jpg",
-  "da_dung": false
+  "da_dung": true
  },
  {
   "file": "fbanh/kho/chuamau/4ce0bb336a.jpg",
@@ -307,7 +307,7 @@
   "tac_gia": "RG72",
   "giay_phep": "CC BY-SA 4.0",
   "nguon_url": "https://commons.wikimedia.org/wiki/File:Templo_Po_Nagar_07.jpg",
-  "da_dung": false
+  "da_dung": true
  },
  {
   "file": "fbanh/kho/chuamau/bf557c1ba4.jpg",
@@ -880,16 +880,6 @@
   "da_dung": false
  },
  {
-  "file": "fbanh/kho/tamtoa/193ac53828.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Đền Sòng",
-  "tieu_de": "Đền Hùng ở Q4 năm 2022 (phủ thờ Thánh mẫu Sòng Sơn-Liễu Hạnh) (1).jpg",
-  "tac_gia": "Phương Huy",
-  "giay_phep": "CC BY-SA 4.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_H%C3%B9ng_%E1%BB%9F_Q4_n%C4%83m_2022_(ph%E1%BB%A7_th%E1%BB%9D_Th%C3%A1nh_m%E1%BA%ABu_S%C3%B2ng_S%C6%A1n-Li%E1%BB%85u_H%E1%BA%A1nh)_(1).jpg",
-  "da_dung": false
- },
- {
   "file": "fbanh/kho/tamtoa/01c8533032.jpg",
   "chude": "tamtoa",
   "tu_khoa": "Đền Sòng",
@@ -957,7 +947,7 @@
   "tac_gia": "Riolam",
   "giay_phep": "CC BY-SA 4.0",
   "nguon_url": "https://commons.wikimedia.org/wiki/File:Ch%C3%BAng_D%C3%A2n_Chi_M%E1%BA%ABu_-_T%E1%BB%A9_Ph%E1%BB%A7_Th%C3%A1nh_M%E1%BA%ABu.jpg",
-  "da_dung": false
+  "da_dung": true
  },
  {
   "file": "fbanh/kho/tamtoa/4db851906d.jpg",
@@ -1037,56 +1027,6 @@
   "tac_gia": "Lê Quang Tuấn",
   "giay_phep": "CC0",
   "nguon_url": "https://commons.wikimedia.org/wiki/File:L%E1%BB%85_h%E1%BB%99i_%22B%C3%A1ch_thi%E1%BB%87n_hi%E1%BA%BFu_vi_ti%C3%AAn%22_%C4%91%C6%B0%E1%BB%A3c_t%E1%BB%95_ch%E1%BB%A9c_t%E1%BA%A1i_%C4%91%E1%BB%81n_C%C3%B4_b%C3%A9_Ngai_v%C3%A0ng,_x%C3%A3_Trung_D%C3%A3,_H%C3%A0_N%E1%BB%99i.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/6cc23a1bb2.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Đền Cô Tiên",
-  "tieu_de": "Đền Thờ Hùng Vương - Suối Tiên.jpg",
-  "tac_gia": "Xuannguyen1133",
-  "giay_phep": "CC BY-SA 4.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_Th%E1%BB%9D_H%C3%B9ng_V%C6%B0%C6%A1ng_-_Su%E1%BB%91i_Ti%C3%AAn.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/cefa8c7d97.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Đền Cô Tiên",
-  "tieu_de": "Đền vua Lê Hoàn.jpg",
-  "tac_gia": "Nguoivuban",
-  "giay_phep": "CC BY-SA 4.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:%C4%90%E1%BB%81n_vua_L%C3%AA_Ho%C3%A0n.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/f09725d907.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Lễ hội đền",
-  "tieu_de": "Mausoleum of Hung King.JPG",
-  "tac_gia": "Viethavvh at vi.wikipedia",
-  "giay_phep": "Public domain",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Hung_King.JPG",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/d1773fa0ed.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Lễ hội đền",
-  "tieu_de": "Trung tâm lễ hội đền Hùng 18-09-2015 1.jpg",
-  "tac_gia": "Hoài Hương",
-  "giay_phep": "CC BY-SA 4.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Trung_t%C3%A2m_l%E1%BB%85_h%E1%BB%99i_%C4%91%E1%BB%81n_H%C3%B9ng_18-09-2015_1.jpg",
-  "da_dung": false
- },
- {
-  "file": "fbanh/kho/tamtoa/9917ecdb91.jpg",
-  "chude": "tamtoa",
-  "tu_khoa": "Lễ hội đền",
-  "tieu_de": "Trung tâm lễ hội đền Hùng 18-09-2015 5.jpg",
-  "tac_gia": "Hoài Hương",
-  "giay_phep": "CC BY-SA 4.0",
-  "nguon_url": "https://commons.wikimedia.org/wiki/File:Trung_t%C3%A2m_l%E1%BB%85_h%E1%BB%99i_%C4%91%E1%BB%81n_H%C3%B9ng_18-09-2015_5.jpg",
   "da_dung": false
  },
  {
