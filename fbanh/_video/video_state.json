@@ -371,7 +371,26 @@
    "loai": "song"
   }
  ],
- "lich_su": [],
- "chu_de_da_dung": [],
- "cta_gan_nhat": []
+ "lich_su": [
+  {
+   "ngay": "2026-12-19",
+   "buoi": "c",
+   "kieu": 2,
+   "anh": [
+    "fbanh/kho/bego_video/765e04845e.jpg",
+    "fbanh/kho/bego_video/787c7de2f4.jpg",
+    "fbanh/kho/bego_video/671be8a55b.jpg"
+   ],
+   "cta": 1,
+   "chu_de": "Lướt mạng buổi tối rồi thấy đời mình kém cỏi",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261219-c-fs6oni.mp4",
+   "post_id": "478796995655051_1494754462793305"
+  }
+ ],
+ "chu_de_da_dung": [
+  "Lướt mạng buổi tối rồi thấy đời mình kém cỏi"
+ ],
+ "cta_gan_nhat": [
+  1
+ ]
 }
