@@ -6,41 +6,370 @@
   "19:30"
  ],
  "anh_tot": [
-  "fbanh/kho/bego/7acdc12e20.jpg",
-  "fbanh/kho/bego/2561a27ba1.jpg",
-  "fbanh/kho/bego/8b60b39cbd.jpg",
-  "fbanh/kho/bego/ef76deda27.jpg",
-  "fbanh/kho/bego/a25b2c65d5.jpg",
-  "fbanh/kho/bego/42241ff286.jpg",
-  "fbanh/kho/bego/e97e4929fc.jpg",
-  "fbanh/kho/bego/f48d47b118.jpg",
-  "fbanh/kho/bego/065141a5e4.jpg",
-  "fbanh/kho/bego/31a01ee20e.jpg",
-  "fbanh/kho/bego/96f109d45a.jpg",
-  "fbanh/kho/bego/7a772f8098.jpg",
-  "fbanh/kho/bego/99e3459c40.jpg",
-  "fbanh/kho/bego/28bdca8ead.jpg",
-  "fbanh/kho/bego/3118d4e48c.jpg",
-  "fbanh/kho/bego/e12aeb9e00.jpg",
-  "fbanh/kho/bego/ff7c129960.jpg",
-  "fbanh/kho/bego/ab3ecfb890.jpg",
-  "fbanh/kho/bego/1b7a6be0ac.jpg",
-  "fbanh/kho/bego/b44a5447fd.jpg",
-  "fbanh/kho/bego/4189f74108.jpg",
-  "fbanh/kho/bego/ada75eb4d4.jpg",
-  "fbanh/kho/bego/6c14668e1e.jpg",
-  "fbanh/kho/bego/e955b080d8.jpg",
-  "fbanh/kho/bego/43ffb0267d.jpg",
-  "fbanh/kho/bego/c0a7047f14.jpg",
-  "fbanh/kho/bego/6b4077fd19.jpg",
-  "fbanh/kho/bego/46cd1898ab.jpg",
-  "fbanh/kho/bego/33d550ca56.jpg",
-  "fbanh/kho/bego/49190d6f4a.jpg",
-  "fbanh/kho/bego/b2baf3b4d9.jpg",
-  "fbanh/kho/bego/ba16c63a5b.jpg",
-  "fbanh/kho/bego/368575d559.jpg",
-  "fbanh/kho/bego/912fb6cf6d.jpg",
-  "fbanh/kho/bego/e73aece95b.jpg"
+  {
+   "file": "fbanh/kho/bego/7acdc12e20.jpg",
+   "loai": "song_nui"
+  },
+  {
+   "file": "fbanh/kho/bego/2561a27ba1.jpg",
+   "loai": "song_nui"
+  },
+  {
+   "file": "fbanh/kho/bego/8b60b39cbd.jpg",
+   "loai": "song_nui"
+  },
+  {
+   "file": "fbanh/kho/bego/ef76deda27.jpg",
+   "loai": "song_nui"
+  },
+  {
+   "file": "fbanh/kho/bego/a25b2c65d5.jpg",
+   "loai": "song_nui"
+  },
+  {
+   "file": "fbanh/kho/bego/42241ff286.jpg",
+   "loai": "song_nui"
+  },
+  {
+   "file": "fbanh/kho/bego/e97e4929fc.jpg",
+   "loai": "song_nui"
+  },
+  {
+   "file": "fbanh/kho/bego/f48d47b118.jpg",
+   "loai": "song_nui"
+  },
+  {
+   "file": "fbanh/kho/bego/065141a5e4.jpg",
+   "loai": "song_nui"
+  },
+  {
+   "file": "fbanh/kho/bego/31a01ee20e.jpg",
+   "loai": "song"
+  },
+  {
+   "file": "fbanh/kho/bego/96f109d45a.jpg",
+   "loai": "song"
+  },
+  {
+   "file": "fbanh/kho/bego/7a772f8098.jpg",
+   "loai": "song"
+  },
+  {
+   "file": "fbanh/kho/bego/99e3459c40.jpg",
+   "loai": "song"
+  },
+  {
+   "file": "fbanh/kho/bego/28bdca8ead.jpg",
+   "loai": "song"
+  },
+  {
+   "file": "fbanh/kho/bego/3118d4e48c.jpg",
+   "loai": "song"
+  },
+  {
+   "file": "fbanh/kho/bego/e12aeb9e00.jpg",
+   "loai": "lang"
+  },
+  {
+   "file": "fbanh/kho/bego/46cd1898ab.jpg",
+   "loai": "lang"
+  },
+  {
+   "file": "fbanh/kho/bego/ff7c129960.jpg",
+   "loai": "song_nui"
+  },
+  {
+   "file": "fbanh/kho/bego/ab3ecfb890.jpg",
+   "loai": "hoang_hon"
+  },
+  {
+   "file": "fbanh/kho/bego/1b7a6be0ac.jpg",
+   "loai": "sen"
+  },
+  {
+   "file": "fbanh/kho/bego/b44a5447fd.jpg",
+   "loai": "sen"
+  },
+  {
+   "file": "fbanh/kho/bego/4189f74108.jpg",
+   "loai": "nui"
+  },
+  {
+   "file": "fbanh/kho/bego/ada75eb4d4.jpg",
+   "loai": "nui"
+  },
+  {
+   "file": "fbanh/kho/bego/6c14668e1e.jpg",
+   "loai": "nui"
+  },
+  {
+   "file": "fbanh/kho/bego/e955b080d8.jpg",
+   "loai": "nui"
+  },
+  {
+   "file": "fbanh/kho/bego/ba16c63a5b.jpg",
+   "loai": "nui"
+  },
+  {
+   "file": "fbanh/kho/bego/368575d559.jpg",
+   "loai": "nui"
+  },
+  {
+   "file": "fbanh/kho/bego/43ffb0267d.jpg",
+   "loai": "ruong"
+  },
+  {
+   "file": "fbanh/kho/bego/c0a7047f14.jpg",
+   "loai": "ruong"
+  },
+  {
+   "file": "fbanh/kho/bego/6b4077fd19.jpg",
+   "loai": "ruong"
+  },
+  {
+   "file": "fbanh/kho/bego/33d550ca56.jpg",
+   "loai": "ruong"
+  },
+  {
+   "file": "fbanh/kho/bego/49190d6f4a.jpg",
+   "loai": "ruong"
+  },
+  {
+   "file": "fbanh/kho/bego/b2baf3b4d9.jpg",
+   "loai": "ruong"
+  },
+  {
+   "file": "fbanh/kho/bego/912fb6cf6d.jpg",
+   "loai": "ho"
+  },
+  {
+   "file": "fbanh/kho/bego/e73aece95b.jpg",
+   "loai": "ho"
+  },
+  {
+   "file": "fbanh/kho/bego_video/787c7de2f4.jpg",
+   "loai": "tra"
+  },
+  {
+   "file": "fbanh/kho/bego_video/dfafa19338.jpg",
+   "loai": "tra"
+  },
+  {
+   "file": "fbanh/kho/bego_video/245a3218fc.jpg",
+   "loai": "tra"
+  },
+  {
+   "file": "fbanh/kho/bego_video/86598d0134.jpg",
+   "loai": "tra"
+  },
+  {
+   "file": "fbanh/kho/bego_video/99bd122eeb.jpg",
+   "loai": "tra"
+  },
+  {
+   "file": "fbanh/kho/bego_video/af03e59d41.jpg",
+   "loai": "tra"
+  },
+  {
+   "file": "fbanh/kho/bego_video/151b7153ac.jpg",
+   "loai": "tra"
+  },
+  {
+   "file": "fbanh/kho/bego_video/61a1ae527a.jpg",
+   "loai": "tra"
+  },
+  {
+   "file": "fbanh/kho/bego_video/a8cd9b3d5a.jpg",
+   "loai": "tra"
+  },
+  {
+   "file": "fbanh/kho/bego_video/bcfa3f3c27.jpg",
+   "loai": "chim"
+  },
+  {
+   "file": "fbanh/kho/bego_video/d3f57fc8ed.jpg",
+   "loai": "ruong"
+  },
+  {
+   "file": "fbanh/kho/bego_video/8a6cc190dc.jpg",
+   "loai": "ruong"
+  },
+  {
+   "file": "fbanh/kho/bego_video/ccbd46e106.jpg",
+   "loai": "ruong"
+  },
+  {
+   "file": "fbanh/kho/bego_video/fd8eb4e2d7.jpg",
+   "loai": "lang"
+  },
+  {
+   "file": "fbanh/kho/bego_video/61f3406889.jpg",
+   "loai": "nui"
+  },
+  {
+   "file": "fbanh/kho/bego_video/091b516db6.jpg",
+   "loai": "nguoi"
+  },
+  {
+   "file": "fbanh/kho/bego_video/ea0302a442.jpg",
+   "loai": "hoang_hon"
+  },
+  {
+   "file": "fbanh/kho/bego_video/124386c4c1.jpg",
+   "loai": "hoang_hon"
+  },
+  {
+   "file": "fbanh/kho/bego_video/e22c3a86a2.jpg",
+   "loai": "hoang_hon"
+  },
+  {
+   "file": "fbanh/kho/bego_video/10720440bd.jpg",
+   "loai": "hoang_hon"
+  },
+  {
+   "file": "fbanh/kho/bego_video/12e2952a21.jpg",
+   "loai": "vinh_suong"
+  },
+  {
+   "file": "fbanh/kho/bego_video/4ac75d9402.jpg",
+   "loai": "vinh_suong"
+  },
+  {
+   "file": "fbanh/kho/bego_video/7c388470a8.jpg",
+   "loai": "vinh_suong"
+  },
+  {
+   "file": "fbanh/kho/bego_video/bcf56b06e0.jpg",
+   "loai": "ho"
+  },
+  {
+   "file": "fbanh/kho/bego_video/fe90b249c4.jpg",
+   "loai": "ho"
+  },
+  {
+   "file": "fbanh/kho/bego_video/9f2d894977.jpg",
+   "loai": "ho"
+  },
+  {
+   "file": "fbanh/kho/bego_video/4c23fd23aa.jpg",
+   "loai": "ho"
+  },
+  {
+   "file": "fbanh/kho/bego_video/08f241cc69.jpg",
+   "loai": "trau_ruong"
+  },
+  {
+   "file": "fbanh/kho/bego_video/a57627d06e.jpg",
+   "loai": "trau_ruong"
+  },
+  {
+   "file": "fbanh/kho/bego_video/5ecafc2afd.jpg",
+   "loai": "trau_ruong"
+  },
+  {
+   "file": "fbanh/kho/bego_video/aaff55a6fc.jpg",
+   "loai": "trau_ruong"
+  },
+  {
+   "file": "fbanh/kho/bego_video/d61f61efcd.jpg",
+   "loai": "trau_ruong"
+  },
+  {
+   "file": "fbanh/kho/bego_video/e6b13a0c35.jpg",
+   "loai": "mua"
+  },
+  {
+   "file": "fbanh/kho/bego_video/9c3706ef95.jpg",
+   "loai": "mua"
+  },
+  {
+   "file": "fbanh/kho/bego_video/cea027372e.jpg",
+   "loai": "mua"
+  },
+  {
+   "file": "fbanh/kho/bego_video/0272b80809.jpg",
+   "loai": "mua"
+  },
+  {
+   "file": "fbanh/kho/bego_video/765e04845e.jpg",
+   "loai": "den_long"
+  },
+  {
+   "file": "fbanh/kho/bego_video/cef1c538b2.jpg",
+   "loai": "den_long"
+  },
+  {
+   "file": "fbanh/kho/bego_video/79c63fb948.jpg",
+   "loai": "den_long"
+  },
+  {
+   "file": "fbanh/kho/bego_video/fdbba3e936.jpg",
+   "loai": "rung_la"
+  },
+  {
+   "file": "fbanh/kho/bego_video/d02951462b.jpg",
+   "loai": "rung_la"
+  },
+  {
+   "file": "fbanh/kho/bego_video/243d88b38e.jpg",
+   "loai": "rung_la"
+  },
+  {
+   "file": "fbanh/kho/bego_video/75e248ac2b.jpg",
+   "loai": "rung_la"
+  },
+  {
+   "file": "fbanh/kho/bego_video/7c755d5d05.jpg",
+   "loai": "rung_la"
+  },
+  {
+   "file": "fbanh/kho/bego_video/d9c1a0b37c.jpg",
+   "loai": "rung_la"
+  },
+  {
+   "file": "fbanh/kho/bego_video/d7e3ad1757.jpg",
+   "loai": "rung_la"
+  },
+  {
+   "file": "fbanh/kho/bego_video/671be8a55b.jpg",
+   "loai": "song"
+  },
+  {
+   "file": "fbanh/kho/bego_video/7ab43070fc.jpg",
+   "loai": "song"
+  },
+  {
+   "file": "fbanh/kho/bego_video/d7a26f3f5c.jpg",
+   "loai": "song"
+  },
+  {
+   "file": "fbanh/kho/bego_video/c63508e9b9.jpg",
+   "loai": "song"
+  },
+  {
+   "file": "fbanh/kho/bego_video/075ba352b2.jpg",
+   "loai": "song"
+  },
+  {
+   "file": "fbanh/kho/bego_video/0b0ddb028f.jpg",
+   "loai": "song"
+  },
+  {
+   "file": "fbanh/kho/bego_video/89d87634eb.jpg",
+   "loai": "song"
+  },
+  {
+   "file": "fbanh/kho/bego_video/2664f2b291.jpg",
+   "loai": "song"
+  },
+  {
+   "file": "fbanh/kho/bego_video/e6d1a8f4d2.jpg",
+   "loai": "song"
+  },
+  {
+   "file": "fbanh/kho/bego_video/76b821660c.jpg",
+   "loai": "song"
+  }
  ],
  "lich_su": [],
  "chu_de_da_dung": [],
