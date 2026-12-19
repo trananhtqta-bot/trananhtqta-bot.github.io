@@ -14,8 +14,8 @@
   "07:30",
   "20:00"
  ],
- "da_len_lich_den": "2026-12-20",
- "bego_series_tiep": 105,
+ "da_len_lich_den": "2026-12-21",
+ "bego_series_tiep": 107,
  "bego_da_dung": [
   "Đi làm chỉ vì sợ thất nghiệp",
   "Ghét công việc nhưng không dám nghỉ",
@@ -31,7 +31,9 @@
   "Người yêu không trả lời tin nhắn",
   "Yêu một người nhưng vẫn thấy cô đơn",
   "Chia tay rồi vẫn theo dõi nhau",
-  "Có nên níu kéo một người muốn rời đi?"
+  "Có nên níu kéo một người muốn rời đi?",
+  "Vì sao người tử tế đôi khi vẫn chọn sai người?",
+  "Khi tình yêu biến thành sự kiểm soát"
  ],
  "tuvi_da_dung": [
   "Cùng năm sinh vì sao lá số khác nhau",
@@ -48,11 +50,11 @@
   "Cung Phu Thê nói gì về hôn nhân",
   "Hỏi đáp: xem tử vi có nên tin hết không",
   "Tam hợp tuổi (Thân Tý Thìn...)",
-  "Sổ Mệnh gói vợ chồng (bán hàng)"
+  "Sổ Mệnh gói vợ chồng (bán hàng)",
+  "Tuần, Triệt trong lá số",
+  "Đại vận 10 năm đọc thế nào"
  ],
  "tuvi_goi_y": [
-  "Tuần, Triệt trong lá số",
-  "Đại vận 10 năm đọc thế nào",
   "Tiểu hạn năm 2027",
   "Cung Tài Bạch và cách kiếm tiền hợp mình",
   "Cung Quan Lộc: hợp làm thuê hay làm chủ",
@@ -128,16 +130,17 @@
  "tamtoa_da_dung": [
   "Tam Toà Thánh Mẫu là những vị nào",
   "Đền Mẫu Lào Cai",
-  "Thánh Mẫu Liễu Hạnh"
+  "Thánh Mẫu Liễu Hạnh",
+  "Phủ Tây Hồ"
  ],
  "chuamau_da_dung": [
   "Tháp Bà Ponagar - Thiên Y A Na",
   "Núi Bà Đen - Linh Sơn Thánh Mẫu",
-  "Miếu Bà Chúa Xứ Núi Sam"
+  "Miếu Bà Chúa Xứ Núi Sam",
+  "Bà Thiên Hậu và người Hoa Nam Bộ"
  ],
  "tamtoa_goi_y": [
   "Phủ Giầy (Phủ Dầy) Nam Định",
-  "Phủ Tây Hồ",
   "Đền Sòng Sơn Thanh Hóa",
   "Đền Bà Chúa Kho",
   "Mẫu Thượng Ngàn",
@@ -161,7 +164,6 @@
  ],
  "chuamau_goi_y": [
   "Lễ hội Vía Bà Chúa Xứ (23-27/4 âm lịch, UNESCO 2024)",
-  "Bà Thiên Hậu và người Hoa Nam Bộ",
   "Chùa Bà Thiên Hậu Chợ Lớn (Hội quán Tuệ Thành)",
   "Chùa Bà Bình Dương và rằm tháng Giêng",
   "Bà Chúa Ngọc (Thiên Y A Na) ở miền Trung",
