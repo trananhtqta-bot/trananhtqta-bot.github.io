@@ -1,0 +1,29 @@
+{
+ "chu_de": "Giận một câu nói suốt cả tuần",
+ "mo": "Một câu nói vu vơ, mà mình mang theo suốt cả tuần",
+ "chuyen": [
+  "Người ta nói xong rồi quên. Còn mình, tối nào nằm xuống cũng tua lại, càng nghĩ càng thấy tức.",
+  "Ăn không ngon, làm không yên. Câu nói ấy chẳng còn ở ngoài kia nữa, nó đang ở trong lòng mình."
+ ],
+ "bai_hoc": "Lời người khác chỉ chạm vào mình một lần. Mình nhắc lại bao nhiêu lần thì tự làm mình đau bấy nhiêu lần.",
+ "thuc_hanh": "Tối nay, khi câu nói ấy quay lại, thở chậm ba hơi và nói thầm: mình thấy rồi, mình đặt xuống đây.",
+ "anh": [
+  {
+   "file": "fbanh/kho/bego/3118d4e48c.jpg",
+   "tac_gia": "McKay Savage from London, UK",
+   "giay_phep": "CC BY 2.0"
+  },
+  {
+   "file": "fbanh/kho/bego/1b7a6be0ac.jpg",
+   "tac_gia": "Francisco Anzola",
+   "giay_phep": "CC BY 3.0"
+  },
+  {
+   "file": "fbanh/kho/bego/ff7c129960.jpg",
+   "tac_gia": "Milomaskirovka",
+   "giay_phep": "CC0"
+  }
+ ],
+ "cta": 0,
+ "seed": 2412
+}

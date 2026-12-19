@@ -1,10 +1,12 @@
 # Máy đăng bài Bè Gỗ + Tử Vi Trần Gia (Lumy, 18/12/2026)
 
-Anh Trần Anh đã DUYỆT tự đăng, KHÔNG cần duyệt từng bài (18/12/2026 11:38). Bè Gỗ 6 bài/ngày, Tử Vi 6 bài/ngày; Tam Toà Thánh Mẫu 1 bài/ngày (17:00), Chúa Mẫu Phương Nam 1 bài/ngày (17:30) (anh chốt 18/12). Đến hết 2027-01-12.
+> GHI CHÚ CỦA DU (19/12/2026 16:30) GỬI LU: anh giao Du lo VIDEO Bè Gỗ (2 Reel/ngày, 11:30 và 19:30, máy riêng ở fbanh/_video, HUONG_DAN_VIDEO.md). Lu không cần làm video Bè Gỗ nữa. Bài viết giảm còn 2 bài/ngày/page từ 21/12 (anh chốt) — đã sửa gio_bego, gio_tuvi trong state.json. Lịch 20/12 (6 bài/page) giữ nguyên, không xoá.
+
+Anh Trần Anh đã DUYỆT tự đăng, KHÔNG cần duyệt từng bài (18/12/2026 11:38). TỪ 21/12/2026 (anh chốt 19/12 16:16): Bè Gỗ 2 bài/ngày (08:30, 21:00), Tử Vi 2 bài/ngày (07:30, 20:00) — theo gio_bego/gio_tuvi trong state.json (trước đó 6 bài/ngày); Tam Toà Thánh Mẫu 1 bài/ngày (17:00), Chúa Mẫu Phương Nam 1 bài/ngày (17:30) (anh chốt 18/12). Đến hết 2027-01-12.
 
 ## Mỗi lần chạy
 1. Clone repo này. Đọc state.json. Tải font: Be Vietnam Pro (Regular/Medium/SemiBold) từ raw.githubusercontent.com/google/fonts/main/ofl/bevietnampro/ vào ~/.fonts (sửa BVP trong bego_card.py nếu đường dẫn khác). Lora có sẵn ở /usr/share/fonts/truetype/google-fonts/.
-2. Gọi Windsor facebook_organic_list_scheduled_posts cho 2 page để biết ngày nào đã đủ 6 bài. Mục tiêu: luôn có sẵn lịch cho HÔM NAY + 2 NGÀY TỚI (giờ VN), không vượt "ket_thuc".
+2. Gọi Windsor facebook_organic_list_scheduled_posts cho 2 page để biết ngày nào đã đủ số bài (= số khung giờ trong gio_bego / gio_tuvi). Mục tiêu: luôn có sẵn lịch cho HÔM NAY + 2 NGÀY TỚI (giờ VN), không vượt "ket_thuc".
 3. Với mỗi ngày còn thiếu: viết bài, làm ảnh, đẩy ảnh lên fbanh/YYYY-MM/<MA>-<6 ký tự ngẫu nhiên>.jpg, đợi ~60s, curl kiểm tra https://thaibinh.shop/fbanh/... trả 200, rồi hẹn giờ bằng facebook_organic_create_photo_post, LUÔN có scheduled_publish_time (UTC = giờ VN - 7). Không bao giờ để trống thời gian.
 4. Cập nhật state.json (bego_series_tiep, bego_da_dung, tuvi_da_dung, da_len_lich_den), commit, push.
 5. Ghi một dòng nhật ký vào Drive FTMO_QUANT_LAB: NHAT_KY_THU_KY_bo_sung_YYYY-MM-DD_HHMM.md [Lumy] (giờ VN từ lệnh date) — chỉ khi có lỗi hoặc mỗi 3 ngày một lần.
@@ -38,4 +40,4 @@ Anh Trần Anh đã DUYỆT tự đăng, KHÔNG cần duyệt từng bài (18/12
 - Chủ đề: tamtoa_goi_y / chuamau_goi_y trong state.json, không trùng *_da_dung.
 
 ## Bè Gỗ dùng ảnh thật
-- Mỗi ngày 2 trong 6 bài Bè Gỗ dùng ảnh thật kho "bego" (sông nước, núi, ruộng, sen) bằng anh_that_card (page="bego") + ghi tác giả như trên. 4 bài còn lại dùng bego_card (ảnh chữ).
+- Mỗi ngày 1 trong 2 bài Bè Gỗ dùng ảnh thật kho "bego" (sông nước, núi, ruộng, sen) bằng anh_that_card (page="bego") + ghi tác giả như trên. bài còn lại dùng bego_card (ảnh chữ).
