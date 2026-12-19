@@ -1,29 +1,24 @@
 {
- "lan": 3,
- "ghi_chu": "Dot 3 (19/12/2026, Du): anh da dang cho video Be Go (chude bego_video). Sau khi tai PHAI loc tay anh lac de.",
+ "lan": 4,
+ "ghi_chu": "Dot 4 (19/12/2026, Du): them anh da dang cho video Be Go. Sau khi tai PHAI loc tay.",
  "moi_tu_khoa": 12,
  "chu_de": {
   "bego_video": [
-   "Vietnam rice field sunrise",
-   "Vietnamese tea cup",
-   "bamboo forest Vietnam",
-   "Vietnam countryside village",
-   "banyan tree Vietnam",
-   "lotus pond Vietnam",
-   "rain drops window",
-   "misty morning lake Vietnam",
-   "fisherman casting net Vietnam",
-   "Vietnamese family meal",
-   "elderly woman Vietnam smiling",
-   "children playing countryside Vietnam",
-   "Ha Long Bay sunrise",
-   "Hanoi old quarter morning",
-   "Da Lat pine forest",
-   "sunset beach Vietnam",
-   "Hoan Kiem Lake morning",
-   "Vietnamese market morning",
-   "farmer buffalo rice field",
-   "incense coils"
+   "bamboo grove",
+   "raindrops on window glass",
+   "dew drops on leaf",
+   "Hoi An lanterns night",
+   "kite flying field",
+   "old wooden house Vietnam",
+   "autumn leaves path",
+   "candle flame dark",
+   "reading book by window",
+   "hands holding cup tea",
+   "Mekong sunset river",
+   "Vietnamese grandmother",
+   "pagoda pond reflection Vietnam",
+   "sunflower field",
+   "snow free mountain lake reflection"
   ]
  }
 }
