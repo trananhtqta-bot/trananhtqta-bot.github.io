@@ -6,8 +6,8 @@ Anh Trần Anh giao cho Du (Claude) lo video Bè Gỗ (19/12/2026 16:20). Mỗi 
 1. Clone repo (chỉ cần thư mục): `git clone --depth 1 --filter=blob:none --sparse https://github.com/trananhtqta-bot/trananhtqta-bot.github.io && cd trananhtqta-bot.github.io && git sparse-checkout set fbanh/_video fbanh/_may fbanh/kho`
 2. `pip install opencv-python-headless pillow numpy --break-system-packages` nếu thiếu; cần ffmpeg (có sẵn).
 3. Đọc `fbanh/_video/video_state.json`.
-   - KIỂU giao diện: chọn 1 trong 0–9 KHÁC mọi kiểu trong 4 video gần nhất (`lich_su`), để hôm sau không giống hôm trước.
-   - ẢNH: chọn 3 ảnh trong `anh_tot`, không dùng trong 6 video gần nhất; ảnh 1 hợp câu mở, ảnh 2 hợp phần soi tâm, ảnh 3 hợp phần thực hành (sông nước, núi, ruộng, sen…). Lấy `tac_gia`, `giay_phep` từ `fbanh/kho/danh_sach.json`.
+   - KIỂU giao diện: chọn 1 trong 0–4 KHÁC mọi kiểu trong 4 video gần nhất (`lich_su`, chỉ xét các mục từ 19/12 17:10 trở đi, vì số kiểu đã đổi), để hôm sau không giống hôm trước. Chỉ dùng kiểu chữ nằm trên nền giấy/nền màu, KHÔNG đặt chữ đè lên ảnh (anh dặn 19/12: chữ trên ảnh khó đọc).
+   - ẢNH: chọn 3 ảnh trong `anh_tot`, không dùng trong 10 video gần nhất, và 3 ảnh phải KHÁC LOẠI nhau (vd: sông + trà + ruộng; anh dặn ảnh đa dạng), ưu tiên ảnh hợp nội dung từng cảnh; ảnh 1 hợp câu mở, ảnh 2 hợp phần soi tâm, ảnh 3 hợp phần thực hành (sông nước, núi, ruộng, sen…). Lấy `tac_gia`, `giay_phep` từ `fbanh/kho/danh_sach.json`.
    - LỜI KẾT `cta` 0–3: khác lần gần nhất.
 4. Viết `kich_ban.json` (mẫu trong `mau_kich_ban.json`):
    - Chủ đề: theo 4 trụ cột brief Bè Gỗ (Phật pháp ứng dụng; soi chiếu thói quen tâm lý; bài học giữa dòng đời: tiền bạc, công việc, gia đình, tình cảm, đối nhân xử thế; thực hành chuyển hoá). Không trùng `chu_de_da_dung`. Gần dịp lễ Tết thì có thể chọn chủ đề hợp dịp.
@@ -17,7 +17,7 @@ Anh Trần Anh giao cho Du (Claude) lo video Bè Gỗ (19/12/2026 16:20). Mỗi 
    - `thuc_hanh`: 1 việc nhỏ làm được ngay hôm nay, ≤ 140 ký tự.
    - Không emoji trong kịch bản (font video không có emoji). Không ghi số bài.
    - `seed`: số ngẫu nhiên (đổi nhạc mỗi video).
-5. Dựng: `python fbanh/_video/lam_video.py kich_ban.json <kiểu> /tmp/v.mp4` (~30 giây, ~30–60 giây máy chạy). Xem nhanh: trích 4 khung (`ffmpeg -ss 3 / 10 / 20 / 28`) và NHÌN: chữ không tràn, không đè, đọc rõ. Lỗi thì sửa kịch bản ngắn lại và dựng lại.
+5. Dựng: `python fbanh/_video/lam_video.py kich_ban.json <kiểu 0-4> /tmp/v.mp4` (~30 giây, ~30–60 giây máy chạy). Xem nhanh: trích 4 khung (`ffmpeg -ss 3 / 10 / 20 / 28`) và NHÌN: chữ không tràn, không đè, đọc rõ. Lỗi thì sửa kịch bản ngắn lại và dựng lại.
 6. Chép video vào `fbanh/YYYY-MM/BGV-YYYYMMDD-<s|c>-<6 ký tự ngẫu nhiên>.mp4` (s = sáng, c = chiều), commit, push. Đợi ~90 giây, `curl -sI https://thaibinh.shop/fbanh/...mp4` phải 200 (chưa thì đợi thêm, tối đa 6 phút).
 7. Đăng: Windsor `facebook_organic` action `create_reel`, account 478796995655051, `video_url` = link trên, `description` theo mẫu:
    ```
@@ -39,8 +39,8 @@ Anh Trần Anh giao cho Du (Claude) lo video Bè Gỗ (19/12/2026 16:20). Mỗi 
 ## Nhạc
 `nhac.py`: chỉ đệm êm + vài nốt piano nỉ thưa, có vang nhẹ, âm lượng nhỏ (anh dặn: nhạc nhẹ, êm dịu; KHÔNG inh ỏi, KHÔNG cồng chiêng, không chói). Không thêm chuông/cồng/tiếng kim loại.
 
-## 10 kiểu giao diện (lam_video.py, KIEU)
-0 Giấy kraft · 1 Toàn ảnh trầm · 2 Khung tròn · 3 Thước phim · 4 Polaroid · 5 Rừng xanh · 6 Màn sương · 7 Ô cửa sổ · 8 Trang sổ · 9 Bình minh. Cảnh cuối luôn là thẻ mời mua Thẻ Soi Tâm (logo gốc, nền be, nút "Nhắn tin page để nhận bộ thẻ").
+## 5 kiểu giao diện (lam_video.py, KIEU) — anh bỏ 5 kiểu chữ đè ảnh (19/12)
+0 Giấy kraft · 1 Khung tròn · 2 Polaroid · 3 Ô cửa sổ · 4 Trang sổ. Cảnh cuối luôn là thẻ mời mua Thẻ Soi Tâm (logo gốc, nền be, nút "Nhắn tin page để nhận bộ thẻ").
 
 ## Lưu ý
 - Windsor đang dùng thử (hết khoảng giữa tháng 1/2027). Facebook cho tối đa 30 bài/ngày qua API.

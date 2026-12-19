@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Máy làm video dọc Bè Gỗ Trên Sông (1080x1920, 30fps, ~30 giây) — Du (Claude), 19/12/2026.
-Dùng: python lam_video.py kich_ban.json <kiểu 0-9> out.mp4
+Dùng: python lam_video.py kich_ban.json <kiểu 0-4> out.mp4
 kich_ban.json: {"mo": "câu mở", "chuyen": ["...", "..."], "bai_hoc": "...", "thuc_hanh": "...",
                 "anh": [{"file": "fbanh/kho/bego/xx.jpg", "tac_gia": "...", "giay_phep": "CC BY 4.0"}, ...] (3 ảnh),
                 "cta": 0..3 (mẫu lời kết), "seed": số}
@@ -202,30 +202,19 @@ def logo_tron(d):
     return rgba
 
 
-# ------------------------------------------------------------------ 10 kiểu giao diện
+# ------------------------------------------------------------------ 5 kiểu giao diện (anh bỏ 5 kiểu chữ đè lên ảnh vì khó đọc, 19/12)
 # vung: ô ảnh (x, y, w, h, mặt nạ) ; chu: vùng chữ (x, y, rộng) ; nen: 'giay'|'xanh'|'mo'|'toi' ; mau_chu
 KIEU = [
     dict(ten="Giấy kraft", nen="giay", mau_nen=(234, 222, 200), vung=(0, 0, 1080, 1060, "vuong"),
          chu=(110, 1150, 860), mau_chu=MUC, cuoi_anh="xe_giay", hien="len"),
-    dict(ten="Toàn ảnh trầm", nen="toi", vung=(0, 0, 1080, 1920, "vuong"), toi=0.46,
-         chu=(100, 820, 880), mau_chu=(250, 246, 236), bong=True, hien="mo"),
     dict(ten="Khung tròn", nen="giay", mau_nen=BE, vung=(165, 230, 750, 750, "tron"), vien=(XANH, 6),
          chu=(110, 1090, 860), mau_chu=XANH, hien="len"),
-    dict(ten="Thước phim", nen="toi", vung=(0, 0, 1080, 1920, "vuong"), toi=0.12, ke_phim=True, gradient=True,
-         chu=(90, 1420, 900), mau_chu=(255, 250, 238), bong=True, hien="go", co_chu=50),
     dict(ten="Polaroid", nen="giay", mau_nen=(238, 230, 214), vung=(170, 200, 740, 760, "vuong"), polaroid=True,
          chu=(120, 1180, 840), mau_chu=MUC, hien="go", nghieng=True),
-    dict(ten="Rừng xanh", nen="xanh", vung=(70, 300, 940, 620, "bo"),
-         chu=(110, 1030, 860), mau_chu=BE, hien="len"),
-    dict(ten="Màn sương", nen="mo", vung=(140, 250, 800, 800, "bo"),
-         chu=(110, 1140, 860), mau_chu=(252, 248, 240), bong=True, hien="mo"),
     dict(ten="Ô cửa sổ", nen="giay", mau_nen=(226, 214, 192), vung=(190, 170, 700, 900, "vom"), vien=(NAU, 10),
          chu=(110, 1160, 860), mau_chu=MUC, hien="len"),
     dict(ten="Trang sổ", nen="so", mau_nen=(246, 241, 230), vung=(110, 140, 860, 560, "bo"),
-         chu=(130, 820, 820), mau_chu=MUC, hien="go", nghieng=True),
-    dict(ten="Bình minh", nen="toi", vung=(0, 0, 1080, 1920, "vuong"), toi=0.30, gradient=True,
-         chu=(100, 1180, 880), mau_chu=(255, 251, 240), bong=True, hien="len"),
-]
+         chu=(130, 820, 820), mau_chu=MUC, hien="go", nghieng=True),]
 
 
 def nen_tinh(k, anh_mo=None):
