@@ -14,8 +14,8 @@
   "07:30",
   "20:00"
  ],
- "da_len_lich_den": "2026-12-21",
- "bego_series_tiep": 107,
+ "da_len_lich_den": "2026-12-22",
+ "bego_series_tiep": 109,
  "bego_da_dung": [
   "Đi làm chỉ vì sợ thất nghiệp",
   "Ghét công việc nhưng không dám nghỉ",
@@ -33,7 +33,9 @@
   "Chia tay rồi vẫn theo dõi nhau",
   "Có nên níu kéo một người muốn rời đi?",
   "Vì sao người tử tế đôi khi vẫn chọn sai người?",
-  "Khi tình yêu biến thành sự kiểm soát"
+  "Khi tình yêu biến thành sự kiểm soát",
+  "Bạn thân nhưng không còn nói chuyện được như trước",
+  "Khi bạn bè chỉ tìm đến lúc cần"
  ],
  "tuvi_da_dung": [
   "Cùng năm sinh vì sao lá số khác nhau",
@@ -52,11 +54,12 @@
   "Tam hợp tuổi (Thân Tý Thìn...)",
   "Sổ Mệnh gói vợ chồng (bán hàng)",
   "Tuần, Triệt trong lá số",
-  "Đại vận 10 năm đọc thế nào"
+  "Đại vận 10 năm đọc thế nào",
+  "Cung Tài Bạch và cách kiếm tiền hợp mình",
+  "Kinh Dịch: quẻ Khôn"
  ],
  "tuvi_goi_y": [
   "Tiểu hạn năm 2027",
-  "Cung Tài Bạch và cách kiếm tiền hợp mình",
   "Cung Quan Lộc: hợp làm thuê hay làm chủ",
   "Cung Tử Tức và đường con cái",
   "Cung Điền Trạch và chuyện nhà đất",
@@ -94,7 +97,6 @@
   "Bát Tự (Tứ Trụ) khác Tử Vi thế nào",
   "Nhật chủ trong Bát Tự",
   "Dụng thần là gì (nói dễ hiểu)",
-  "Kinh Dịch: quẻ Khôn",
   "Kinh Dịch: quẻ Thái và quẻ Bĩ",
   "Kinh Dịch: quẻ Khiêm",
   "Kinh Dịch: hào động là gì",
@@ -131,16 +133,17 @@
   "Tam Toà Thánh Mẫu là những vị nào",
   "Đền Mẫu Lào Cai",
   "Thánh Mẫu Liễu Hạnh",
-  "Phủ Tây Hồ"
+  "Phủ Tây Hồ",
+  "Phủ Giầy (Phủ Dầy) Nam Định"
  ],
  "chuamau_da_dung": [
   "Tháp Bà Ponagar - Thiên Y A Na",
   "Núi Bà Đen - Linh Sơn Thánh Mẫu",
   "Miếu Bà Chúa Xứ Núi Sam",
-  "Bà Thiên Hậu và người Hoa Nam Bộ"
+  "Bà Thiên Hậu và người Hoa Nam Bộ",
+  "Lễ hội Vía Bà Chúa Xứ (23-27/4 âm lịch, UNESCO 2024)"
  ],
  "tamtoa_goi_y": [
-  "Phủ Giầy (Phủ Dầy) Nam Định",
   "Đền Sòng Sơn Thanh Hóa",
   "Đền Bà Chúa Kho",
   "Mẫu Thượng Ngàn",
@@ -163,7 +166,6 @@
   "Đình làng và tín ngưỡng làng Việt"
  ],
  "chuamau_goi_y": [
-  "Lễ hội Vía Bà Chúa Xứ (23-27/4 âm lịch, UNESCO 2024)",
   "Chùa Bà Thiên Hậu Chợ Lớn (Hội quán Tuệ Thành)",
   "Chùa Bà Bình Dương và rằm tháng Giêng",
   "Bà Chúa Ngọc (Thiên Y A Na) ở miền Trung",
