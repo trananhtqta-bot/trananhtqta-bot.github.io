@@ -385,12 +385,28 @@
    "chu_de": "Lướt mạng buổi tối rồi thấy đời mình kém cỏi",
    "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261219-c-fs6oni.mp4",
    "post_id": "478796995655051_1494754462793305"
+  },
+  {
+   "ngay": "2026-12-20",
+   "buoi": "s",
+   "kieu": 4,
+   "anh": [
+    "fbanh/kho/bego_video/e6b13a0c35.jpg",
+    "fbanh/kho/bego_video/bcf56b06e0.jpg",
+    "fbanh/kho/bego_video/d3f57fc8ed.jpg"
+   ],
+   "cta": 3,
+   "chu_de": "Cáu gắt với mẹ qua điện thoại rồi ngồi hối",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261220-s-3d8kra.mp4",
+   "post_id": "478796995655051_1495413846060700"
   }
  ],
  "chu_de_da_dung": [
-  "Lướt mạng buổi tối rồi thấy đời mình kém cỏi"
+  "Lướt mạng buổi tối rồi thấy đời mình kém cỏi",
+  "Cáu gắt với mẹ qua điện thoại rồi ngồi hối"
  ],
  "cta_gan_nhat": [
-  1
+  1,
+  3
  ]
 }
