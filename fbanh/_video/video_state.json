@@ -399,14 +399,30 @@
    "chu_de": "Cáu gắt với mẹ qua điện thoại rồi ngồi hối",
    "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261220-s-3d8kra.mp4",
    "post_id": "478796995655051_1495413846060700"
+  },
+  {
+   "ngay": "2026-12-20",
+   "buoi": "c",
+   "kieu": 3,
+   "anh": [
+    "fbanh/kho/bego_video/cef1c538b2.jpg",
+    "fbanh/kho/bego_video/99bd122eeb.jpg",
+    "fbanh/kho/bego/7a772f8098.jpg"
+   ],
+   "cta": 0,
+   "chu_de": "Không dám từ chối, nhận việc đến kiệt sức",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261220-c-fj9wtg.mp4",
+   "post_id": "478796995655051_1495747922693959"
   }
  ],
  "chu_de_da_dung": [
   "Lướt mạng buổi tối rồi thấy đời mình kém cỏi",
-  "Cáu gắt với mẹ qua điện thoại rồi ngồi hối"
+  "Cáu gắt với mẹ qua điện thoại rồi ngồi hối",
+  "Không dám từ chối, nhận việc đến kiệt sức"
  ],
  "cta_gan_nhat": [
   1,
-  3
+  3,
+  0
  ]
 }
