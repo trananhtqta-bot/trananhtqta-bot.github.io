@@ -14,8 +14,8 @@
   "07:30",
   "20:00"
  ],
- "da_len_lich_den": "2026-12-22",
- "bego_series_tiep": 109,
+ "da_len_lich_den": "2026-12-23",
+ "bego_series_tiep": 111,
  "bego_da_dung": [
   "Đi làm chỉ vì sợ thất nghiệp",
   "Ghét công việc nhưng không dám nghỉ",
@@ -35,7 +35,9 @@
   "Vì sao người tử tế đôi khi vẫn chọn sai người?",
   "Khi tình yêu biến thành sự kiểm soát",
   "Bạn thân nhưng không còn nói chuyện được như trước",
-  "Khi bạn bè chỉ tìm đến lúc cần"
+  "Khi bạn bè chỉ tìm đến lúc cần",
+  "Có nên cho bạn vay tiền?",
+  "Bạn thành công, mình thấy khó chịu"
  ],
  "tuvi_da_dung": [
   "Cùng năm sinh vì sao lá số khác nhau",
@@ -56,12 +58,12 @@
   "Tuần, Triệt trong lá số",
   "Đại vận 10 năm đọc thế nào",
   "Cung Tài Bạch và cách kiếm tiền hợp mình",
-  "Kinh Dịch: quẻ Khôn"
+  "Kinh Dịch: quẻ Khôn",
+  "Cung Quan Lộc: hợp làm thuê hay làm chủ",
+  "Cung Tử Tức và đường con cái"
  ],
  "tuvi_goi_y": [
   "Tiểu hạn năm 2027",
-  "Cung Quan Lộc: hợp làm thuê hay làm chủ",
-  "Cung Tử Tức và đường con cái",
   "Cung Điền Trạch và chuyện nhà đất",
   "Cung Thiên Di: hợp đi xa hay ở gần",
   "Cung Tật Ách (nói nhẹ nhàng, không chẩn đoán bệnh)",
@@ -134,18 +136,19 @@
   "Đền Mẫu Lào Cai",
   "Thánh Mẫu Liễu Hạnh",
   "Phủ Tây Hồ",
-  "Phủ Giầy (Phủ Dầy) Nam Định"
+  "Phủ Giầy (Phủ Dầy) Nam Định",
+  "Đền Bà Chúa Kho"
  ],
  "chuamau_da_dung": [
   "Tháp Bà Ponagar - Thiên Y A Na",
   "Núi Bà Đen - Linh Sơn Thánh Mẫu",
   "Miếu Bà Chúa Xứ Núi Sam",
   "Bà Thiên Hậu và người Hoa Nam Bộ",
-  "Lễ hội Vía Bà Chúa Xứ (23-27/4 âm lịch, UNESCO 2024)"
+  "Lễ hội Vía Bà Chúa Xứ (23-27/4 âm lịch, UNESCO 2024)",
+  "Chùa Bà Bình Dương và rằm tháng Giêng"
  ],
  "tamtoa_goi_y": [
   "Đền Sòng Sơn Thanh Hóa",
-  "Đền Bà Chúa Kho",
   "Mẫu Thượng Ngàn",
   "Mẫu Thoải",
   "Ngũ vị Tôn Ông",
@@ -167,7 +170,6 @@
  ],
  "chuamau_goi_y": [
   "Chùa Bà Thiên Hậu Chợ Lớn (Hội quán Tuệ Thành)",
-  "Chùa Bà Bình Dương và rằm tháng Giêng",
   "Bà Chúa Ngọc (Thiên Y A Na) ở miền Trung",
   "Đình Châu Phú, Châu Đốc",
   "Tín ngưỡng thờ Bà ở Nam Bộ: mỗi vùng một vị Bà",
