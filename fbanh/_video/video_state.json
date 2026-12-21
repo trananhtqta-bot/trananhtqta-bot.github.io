@@ -413,16 +413,32 @@
    "chu_de": "Không dám từ chối, nhận việc đến kiệt sức",
    "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261220-c-fj9wtg.mp4",
    "post_id": "478796995655051_1495747922693959"
+  },
+  {
+   "ngay": "2026-12-21",
+   "buoi": "s",
+   "kieu": 0,
+   "anh": [
+    "fbanh/kho/bego_video/9c3706ef95.jpg",
+    "fbanh/kho/bego_video/79c63fb948.jpg",
+    "fbanh/kho/bego_video/7ab43070fc.jpg"
+   ],
+   "cta": 2,
+   "chu_de": "Buồn thì mua sắm, rồi nhìn hoá đơn thấy trống",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261221-s-cq2olo.mp4",
+   "post_id": "478796995655051_1496416649293753"
   }
  ],
  "chu_de_da_dung": [
   "Lướt mạng buổi tối rồi thấy đời mình kém cỏi",
   "Cáu gắt với mẹ qua điện thoại rồi ngồi hối",
-  "Không dám từ chối, nhận việc đến kiệt sức"
+  "Không dám từ chối, nhận việc đến kiệt sức",
+  "Buồn thì mua sắm, rồi nhìn hoá đơn thấy trống"
  ],
  "cta_gan_nhat": [
   1,
   3,
-  0
+  0,
+  2
  ]
 }
