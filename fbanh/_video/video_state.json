@@ -441,6 +441,20 @@
    "chu_de": "Hay so con mình với con nhà người ta",
    "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261221-c-p3yfux.mp4",
    "post_id": "478796995655051_1496769302591821"
+  },
+  {
+   "ngay": "2026-12-22",
+   "buoi": "s",
+   "kieu": 2,
+   "anh": [
+    "fbanh/kho/bego_video/86598d0134.jpg",
+    "fbanh/kho/bego_video/9f2d894977.jpg",
+    "fbanh/kho/bego/c0a7047f14.jpg"
+   ],
+   "cta": 3,
+   "chu_de": "Ăn trưa vội trước màn hình, chẳng nhớ mình vừa ăn gì",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261222-s-c1inm3.mp4",
+   "post_id": "478796995655051_1497475825854502"
   }
  ],
  "chu_de_da_dung": [
@@ -448,7 +462,8 @@
   "Cáu gắt với mẹ qua điện thoại rồi ngồi hối",
   "Không dám từ chối, nhận việc đến kiệt sức",
   "Buồn thì mua sắm, rồi nhìn hoá đơn thấy trống",
-  "Hay so con mình với con nhà người ta"
+  "Hay so con mình với con nhà người ta",
+  "Ăn trưa vội trước màn hình, chẳng nhớ mình vừa ăn gì"
  ],
- "cta_gan_nhat": 1
+ "cta_gan_nhat": 3
 }
