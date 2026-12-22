@@ -14,8 +14,8 @@
   "07:30",
   "20:00"
  ],
- "da_len_lich_den": "2026-12-23",
- "bego_series_tiep": 111,
+ "da_len_lich_den": "2026-12-24",
+ "bego_series_tiep": 113,
  "bego_da_dung": [
   "Đi làm chỉ vì sợ thất nghiệp",
   "Ghét công việc nhưng không dám nghỉ",
@@ -37,7 +37,9 @@
   "Bạn thân nhưng không còn nói chuyện được như trước",
   "Khi bạn bè chỉ tìm đến lúc cần",
   "Có nên cho bạn vay tiền?",
-  "Bạn thành công, mình thấy khó chịu"
+  "Bạn thành công, mình thấy khó chịu",
+  "Một câu nói đùa làm người khác tổn thương",
+  "Vì sao càng trưởng thành càng khó kết bạn?"
  ],
  "tuvi_da_dung": [
   "Cùng năm sinh vì sao lá số khác nhau",
@@ -60,11 +62,12 @@
   "Cung Tài Bạch và cách kiếm tiền hợp mình",
   "Kinh Dịch: quẻ Khôn",
   "Cung Quan Lộc: hợp làm thuê hay làm chủ",
-  "Cung Tử Tức và đường con cái"
+  "Cung Tử Tức và đường con cái",
+  "Cung Điền Trạch và chuyện nhà đất",
+  "Kinh Dịch: quẻ Khiêm"
  ],
  "tuvi_goi_y": [
   "Tiểu hạn năm 2027",
-  "Cung Điền Trạch và chuyện nhà đất",
   "Cung Thiên Di: hợp đi xa hay ở gần",
   "Cung Tật Ách (nói nhẹ nhàng, không chẩn đoán bệnh)",
   "Cung Nô Bộc: bạn bè, cộng sự",
@@ -100,7 +103,6 @@
   "Nhật chủ trong Bát Tự",
   "Dụng thần là gì (nói dễ hiểu)",
   "Kinh Dịch: quẻ Thái và quẻ Bĩ",
-  "Kinh Dịch: quẻ Khiêm",
   "Kinh Dịch: hào động là gì",
   "Kinh Dịch: hỏi thế nào cho đúng",
   "Phong thủy bàn thờ gia tiên (cơ bản, không mê tín)",
@@ -137,7 +139,8 @@
   "Thánh Mẫu Liễu Hạnh",
   "Phủ Tây Hồ",
   "Phủ Giầy (Phủ Dầy) Nam Định",
-  "Đền Bà Chúa Kho"
+  "Đền Bà Chúa Kho",
+  "Ông Hoàng Bảy và đền Bảo Hà"
  ],
  "chuamau_da_dung": [
   "Tháp Bà Ponagar - Thiên Y A Na",
@@ -145,14 +148,14 @@
   "Miếu Bà Chúa Xứ Núi Sam",
   "Bà Thiên Hậu và người Hoa Nam Bộ",
   "Lễ hội Vía Bà Chúa Xứ (23-27/4 âm lịch, UNESCO 2024)",
-  "Chùa Bà Bình Dương và rằm tháng Giêng"
+  "Chùa Bà Bình Dương và rằm tháng Giêng",
+  "Chùa Bà Thiên Hậu Chợ Lớn (Hội quán Tuệ Thành)"
  ],
  "tamtoa_goi_y": [
   "Đền Sòng Sơn Thanh Hóa",
   "Mẫu Thượng Ngàn",
   "Mẫu Thoải",
   "Ngũ vị Tôn Ông",
-  "Ông Hoàng Bảy và đền Bảo Hà",
   "Ông Hoàng Mười",
   "Các vị Chầu Bà",
   "Cô Bơ, Cô Chín",
@@ -169,7 +172,6 @@
   "Đình làng và tín ngưỡng làng Việt"
  ],
  "chuamau_goi_y": [
-  "Chùa Bà Thiên Hậu Chợ Lớn (Hội quán Tuệ Thành)",
   "Bà Chúa Ngọc (Thiên Y A Na) ở miền Trung",
   "Đình Châu Phú, Châu Đốc",
   "Tín ngưỡng thờ Bà ở Nam Bộ: mỗi vùng một vị Bà",

@@ -657,7 +657,7 @@
   "tac_gia": "Milomaskirovka",
   "giay_phep": "CC0",
   "nguon_url": "https://commons.wikimedia.org/wiki/File:Pu_Luong_Thanh_Hoa.jpg",
-  "da_dung": false
+  "da_dung": true
  },
  {
   "file": "fbanh/kho/bego/ab3ecfb890.jpg",
@@ -1047,7 +1047,7 @@
   "tac_gia": "User:Vmenkov",
   "giay_phep": "CC BY-SA 3.0",
   "nguon_url": "https://commons.wikimedia.org/wiki/File:Bao_Ha_Temple_-_P1380679.JPG",
-  "da_dung": false
+  "da_dung": true
  },
  {
   "file": "fbanh/kho/tamtoa/ee9f9abe5b.jpg",
@@ -1397,7 +1397,7 @@
   "tac_gia": "Tri Nguyen",
   "giay_phep": "CC BY 2.0",
   "nguon_url": "https://commons.wikimedia.org/wiki/File:H%E1%BB%99i_qu%C3%A1n_Tu%E1%BB%87_Th%C3%A0nh_(Ch%C3%B9a_B%C3%A0).jpg",
-  "da_dung": false
+  "da_dung": true
  },
  {
   "file": "fbanh/kho/chuamau/feea2f0831.jpg",
