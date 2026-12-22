@@ -455,6 +455,20 @@
    "chu_de": "Ăn trưa vội trước màn hình, chẳng nhớ mình vừa ăn gì",
    "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261222-s-c1inm3.mp4",
    "post_id": "478796995655051_1497475825854502"
+  },
+  {
+   "ngay": "2026-12-22",
+   "buoi": "c",
+   "kieu": 4,
+   "anh": [
+    "fbanh/kho/bego_video/ea0302a442.jpg",
+    "fbanh/kho/bego_video/dfafa19338.jpg",
+    "fbanh/kho/bego_video/d7a26f3f5c.jpg"
+   ],
+   "cta": 0,
+   "chu_de": "Cuối năm nhìn lại, thấy mình chưa làm được gì",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261222-c-6dj4fi.mp4",
+   "post_id": "478796995655051_1497831865818898"
   }
  ],
  "chu_de_da_dung": [
@@ -463,7 +477,8 @@
   "Không dám từ chối, nhận việc đến kiệt sức",
   "Buồn thì mua sắm, rồi nhìn hoá đơn thấy trống",
   "Hay so con mình với con nhà người ta",
-  "Ăn trưa vội trước màn hình, chẳng nhớ mình vừa ăn gì"
+  "Ăn trưa vội trước màn hình, chẳng nhớ mình vừa ăn gì",
+  "Cuối năm nhìn lại, thấy mình chưa làm được gì"
  ],
- "cta_gan_nhat": 3
+ "cta_gan_nhat": 0
 }
