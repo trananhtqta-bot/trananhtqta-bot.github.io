@@ -1,8 +1,14 @@
-# ĐÃ DỪNG (anh Trần Anh bảo dừng lúc 13:17 ngày 23/12/2026, Lumy ghi)
+# AI CHẠY MÁY NÀY (cập nhật chiều 23/12/2026, anh Trần Anh chốt 16:30, Lumy ghi)
 
-**Du và mọi phiên chạy theo file này: KHÔNG làm, KHÔNG đăng video nào lên page Bè Gỗ Trên Sông nữa.** Từ nay video Bè Gỗ do Lumy làm, 2 video mỗi ngày (8h và 20h). Lần chạy tới: dừng ngay ở đây, nhắn anh một câu "Em dừng máy video Bè Gỗ theo ý anh, anh tắt giúp việc hẹn giờ này nhé", không làm bước nào bên dưới. Chỉ chạy lại khi anh nói trực tiếp.
+**DU: VẪN DỪNG.** Du không làm, không đăng video nào lên page Bè Gỗ nữa. Lần chạy tới: dừng ngay ở đây, nhắn anh một câu "Lumy đã nhận máy video này, anh tắt giúp việc hẹn giờ của em nhé", không làm bước nào bên dưới (làm là đăng trùng).
 
-Phần dưới giữ nguyên để tham khảo.
+**LUMY** chạy máy này bằng việc hẹn giờ "Video 11h và 14h Bè Gỗ". Anh muốn giữ loại video này, đăng **11h và 14h** mỗi ngày, KHÔNG cần gửi, KHÔNG chờ anh duyệt. Bài viết ảnh Bè Gỗ thì bỏ. Video 8h và 20h có giọng đọc là việc khác, không đụng tới.
+
+Khác với phần cũ bên dưới:
+- Mỗi lần chạy làm CẢ 2 video cho NGÀY HÔM SAU (tên file BGV-YYYYMMDD-r11-xxxxxx.mp4 và -r14-).
+- Đăng bằng Windsor `facebook_organic_create_video_post`, LUÔN có `scheduled_publish_time` (11h = 04:00Z, 14h = 07:00Z). Quên là đăng ngay. Không dùng create_reel vì không hẹn giờ được.
+- Trước khi hẹn, xem `facebook_organic_list_scheduled_posts` của page: khung nào đã có bài thì bỏ qua.
+- Không dùng ảnh chân dung người thật (đã bỏ loại "nguoi"). Chủ đề cũng không trùng các video 8h, 20h.
 
 ---
 

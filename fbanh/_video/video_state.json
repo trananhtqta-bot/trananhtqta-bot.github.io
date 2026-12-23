@@ -2,8 +2,8 @@
  "page_bego": "478796995655051",
  "bat_dau": "2026-12-20",
  "gio_dang": [
-  "11:30",
-  "19:30"
+  "11:00",
+  "14:00"
  ],
  "anh_tot": [
   {
@@ -205,10 +205,6 @@
   {
    "file": "fbanh/kho/bego_video/61f3406889.jpg",
    "loai": "nui"
-  },
-  {
-   "file": "fbanh/kho/bego_video/091b516db6.jpg",
-   "loai": "nguoi"
   },
   {
    "file": "fbanh/kho/bego_video/ea0302a442.jpg",
@@ -483,6 +479,34 @@
    "chu_de": "Nghe người khác mà chỉ chờ đến lượt mình nói",
    "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261223-s-oyv5t4.mp4",
    "post_id": "478796995655051_1498581982410553"
+  },
+  {
+   "ngay": "2026-12-24",
+   "buoi": "11h",
+   "kieu": 0,
+   "anh": [
+    "fbanh/kho/bego_video/08f241cc69.jpg",
+    "fbanh/kho/bego_video/fd8eb4e2d7.jpg",
+    "fbanh/kho/bego_video/124386c4c1.jpg"
+   ],
+   "cta": 2,
+   "chu_de": "Hứa với con rồi lần nào cũng khất",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261224-r11-k7m2qa.mp4",
+   "post_id": ""
+  },
+  {
+   "ngay": "2026-12-24",
+   "buoi": "14h",
+   "kieu": 1,
+   "anh": [
+    "fbanh/kho/bego_video/fdbba3e936.jpg",
+    "fbanh/kho/bego_video/cea027372e.jpg",
+    "fbanh/kho/bego_video/075ba352b2.jpg"
+   ],
+   "cta": 3,
+   "chu_de": "Giúp người rồi buồn vì không ai ghi nhận",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261224-r14-w4t9xe.mp4",
+   "post_id": ""
   }
  ],
  "chu_de_da_dung": [
@@ -493,7 +517,9 @@
   "Hay so con mình với con nhà người ta",
   "Ăn trưa vội trước màn hình, chẳng nhớ mình vừa ăn gì",
   "Cuối năm nhìn lại, thấy mình chưa làm được gì",
-  "Nghe người khác mà chỉ chờ đến lượt mình nói"
+  "Nghe người khác mà chỉ chờ đến lượt mình nói",
+  "Hứa với con rồi lần nào cũng khất",
+  "Giúp người rồi buồn vì không ai ghi nhận"
  ],
- "cta_gan_nhat": 1
+ "cta_gan_nhat": 3
 }
