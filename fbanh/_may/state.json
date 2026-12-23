@@ -140,7 +140,8 @@
   "Phủ Tây Hồ",
   "Phủ Giầy (Phủ Dầy) Nam Định",
   "Đền Bà Chúa Kho",
-  "Ông Hoàng Bảy và đền Bảo Hà"
+  "Ông Hoàng Bảy và đền Bảo Hà",
+  "Đền Sòng Sơn Thanh Hóa"
  ],
  "chuamau_da_dung": [
   "Tháp Bà Ponagar - Thiên Y A Na",
@@ -149,10 +150,10 @@
   "Bà Thiên Hậu và người Hoa Nam Bộ",
   "Lễ hội Vía Bà Chúa Xứ (23-27/4 âm lịch, UNESCO 2024)",
   "Chùa Bà Bình Dương và rằm tháng Giêng",
-  "Chùa Bà Thiên Hậu Chợ Lớn (Hội quán Tuệ Thành)"
+  "Chùa Bà Thiên Hậu Chợ Lớn (Hội quán Tuệ Thành)",
+  "Đình Châu Phú, Châu Đốc"
  ],
  "tamtoa_goi_y": [
-  "Đền Sòng Sơn Thanh Hóa",
   "Mẫu Thượng Ngàn",
   "Mẫu Thoải",
   "Ngũ vị Tôn Ông",
@@ -173,12 +174,12 @@
  ],
  "chuamau_goi_y": [
   "Bà Chúa Ngọc (Thiên Y A Na) ở miền Trung",
-  "Đình Châu Phú, Châu Đốc",
   "Tín ngưỡng thờ Bà ở Nam Bộ: mỗi vùng một vị Bà",
   "Bà Ngũ Hành",
   "Bà Chúa Xứ ở các vùng khác (Thường Thạnh...)",
   "Hội xuân núi Bà Đen",
   "Văn hoá đi lễ đầu năm ở Nam Bộ",
   "Thờ Mẫu Bắc và thờ Bà Nam: giống và khác"
- ]
+ ],
+ "da_len_lich_tamtoa_chuamau_den": "2026-12-25"
 }
