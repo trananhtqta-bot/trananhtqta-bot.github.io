@@ -469,6 +469,20 @@
    "chu_de": "Cuối năm nhìn lại, thấy mình chưa làm được gì",
    "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261222-c-6dj4fi.mp4",
    "post_id": "478796995655051_1497831865818898"
+  },
+  {
+   "ngay": "2026-12-23",
+   "buoi": "s",
+   "kieu": 3,
+   "anh": [
+    "fbanh/kho/bego/46cd1898ab.jpg",
+    "fbanh/kho/bego_video/245a3218fc.jpg",
+    "fbanh/kho/bego_video/c63508e9b9.jpg"
+   ],
+   "cta": 1,
+   "chu_de": "Nghe người khác mà chỉ chờ đến lượt mình nói",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261223-s-oyv5t4.mp4",
+   "post_id": "478796995655051_1498581982410553"
   }
  ],
  "chu_de_da_dung": [
@@ -478,7 +492,8 @@
   "Buồn thì mua sắm, rồi nhìn hoá đơn thấy trống",
   "Hay so con mình với con nhà người ta",
   "Ăn trưa vội trước màn hình, chẳng nhớ mình vừa ăn gì",
-  "Cuối năm nhìn lại, thấy mình chưa làm được gì"
+  "Cuối năm nhìn lại, thấy mình chưa làm được gì",
+  "Nghe người khác mà chỉ chờ đến lượt mình nói"
  ],
- "cta_gan_nhat": 0
+ "cta_gan_nhat": 1
 }
