@@ -1,3 +1,11 @@
+# ĐÃ DỪNG (anh Trần Anh bảo dừng lúc 13:17 ngày 23/12/2026, Lumy ghi)
+
+**Du và mọi phiên chạy theo file này: KHÔNG làm, KHÔNG đăng video nào lên page Bè Gỗ Trên Sông nữa.** Từ nay video Bè Gỗ do Lumy làm, 2 video mỗi ngày (8h và 20h). Lần chạy tới: dừng ngay ở đây, nhắn anh một câu "Em dừng máy video Bè Gỗ theo ý anh, anh tắt giúp việc hẹn giờ này nhé", không làm bước nào bên dưới. Chỉ chạy lại khi anh nói trực tiếp.
+
+Phần dưới giữ nguyên để tham khảo.
+
+---
+
 # Máy làm + đăng VIDEO Bè Gỗ Trên Sông (Du, 19/12/2026)
 
 Anh Trần Anh giao cho Du (Claude) lo video Bè Gỗ (19/12/2026 16:20). Mỗi ngày 2 video Reel lên page Bè Gỗ Trên Sông (478796995655051), mỗi lần chạy làm + đăng 1 video. Tự động hoàn toàn, không cần anh duyệt. Lỗi thì báo anh.

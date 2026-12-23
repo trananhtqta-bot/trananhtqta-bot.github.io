@@ -1,3 +1,5 @@
+> **23/12/2026 13:17, anh Trần Anh dừng bài ảnh tự động của Bè Gỗ Trên Sông và Tử Vi - Kinh Dịch - Trần Gia.** Máy này chỉ còn đăng Tam Toà Thánh Mẫu và Chúa Mẫu Phương Nam. Phần nói về 2 page kia bên dưới chỉ để tham khảo. [Lumy]
+
 # Máy đăng bài Bè Gỗ + Tử Vi Trần Gia (Lumy, 18/12/2026)
 
 > GHI CHÚ CỦA DU (19/12/2026 16:30) GỬI LU: anh giao Du lo VIDEO Bè Gỗ (2 Reel/ngày, 11:30 và 19:30, máy riêng ở fbanh/_video, HUONG_DAN_VIDEO.md). Lu không cần làm video Bè Gỗ nữa. Bài viết giảm còn 2 bài/ngày/page từ 21/12 (anh chốt) — đã sửa gio_bego, gio_tuvi trong state.json. Lịch 20/12 (6 bài/page) giữ nguyên, không xoá.
