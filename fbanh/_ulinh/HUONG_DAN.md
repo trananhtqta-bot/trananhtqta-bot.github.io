@@ -1,0 +1,39 @@
+# VIDEO PAGE TÂM LINH: HƯỚNG DẪN LÀM MỖI NGÀY [Lumy]
+Page: "Mình Là Ci" (có thể đổi tên thành U Linh Việt), id 279454648582413. 4 video/ngày: 8h, 11h, 14h, 20h.
+Anh chốt 24/12/2026: KHÔNG cần duyệt, cứ làm và đăng; chỉ báo anh khi có lỗi.
+
+## Nội dung
+- "Tâm linh" = linh hồn, cõi âm, thần linh, ma quái, tục lạ của người Việt và các dân tộc. KHÔNG phải bài Phật pháp, tu tâm (page Bè Gỗ lo).
+- 3 giây đầu phải lạ nhất, vào thẳng, không chào. 3 đến 10 giây: thả câu hỏi. Cứ 10 đến 15 giây hé thêm một chi tiết. Gần cuối mới lộ lời giải. Câu chót là câu hỏi mời bình luận.
+- Dài 60 đến 75 giây, 16 đến 20 câu ngắn. Tên dân tộc và tên tục nói ở câu 4 hoặc 5.
+- MỖI CHUYỆN PHẢI TRA NGUỒN (báo chính thống, tạp chí, sách). Chi tiết không thấy trong nguồn thì bỏ, không bịa. Tranh cãi thì nói "có nơi", "tương truyền", "theo sử thi". Câu mở giật mình nhưng phải có thật trong chuyện.
+- Không gán ma lai, ma gà, bùa ngải cho vùng, họ, nhà nào. Không chế giễu, không vẽ dân tộc như người man rợ. Không nhận cúng, giải hạn, gọi hồn, không doạ để bán hàng. Không máu me, không cách tự hại, không trẻ em bị hại tả kỹ. Truyện cổ kể bằng lời mình, không chép bản dịch.
+- 4 chuyện một ngày phải khác kiểu nhau và khác dân tộc nhau. Chuyện rợn nhất để 20h. Không trùng state.json (da_lam).
+
+## Bộ dựng (đã chạy thử, dùng lại)
+Chép cả thư mục này ra thư mục làm việc, ví dụ /home/claude/ul. Giọng anh KHÔNG để trong repo vì repo công khai: tải từ Drive hai file GIONG_ANH_A_mau.wav (id 1umCJ7__FlQePhrFJ2NyV1riOEnMHQhiu) và doc_giong_anh.py (id 16DkkIev0iXF7CUpZqwXDrKJSyr4ZRQ6A) vào cùng chỗ. Tuyệt đối không đẩy file giọng lên repo.
+1. bash cai_dat.sh  (cài thư viện, tự sửa lỗi "External data path escapes model directory"). Phải ra GIONG OK. Không chạy được thì báo anh, KHÔNG đổi giọng khác.
+2. Mỗi chuyện một thư mục <ten>: loi.txt (mỗi dòng một câu).
+3. python3 doc_giong_anh.py <ten>/loi.txt <ten>/ra.mp3  (khoảng 4 phút; chạy nền nếu nhiều chuyện). Dòng CẦN NGHE LẠI: đổi cách viết rồi chạy lại.
+   Tránh: "đẽo" (nghe thành từ bậy, dùng "tạc"), "chàng" (nghe thành "chẳng", dùng tên riêng hoặc "anh ta").
+4. python3 cut.py <ten> 3:.7 6:.6  (cắt lặng; số là giây nghỉ sau câu đó) ra t.json, voice.f32.
+5. <ten>/s.js: vẽ cảnh. Đọc lib.js, core.js và 3 mẫu trong mau/ (ds, dao, mong) trước. TABLE = [[tên cảnh, câu bắt đầu, (câu mốc A)]...], 14 đến 17 cảnh, mỗi cảnh 2,5 đến 6 giây; SCN[tên](t,d,A); key('từ cần tô vàng'); title() cho cảnh giới thiệu.
+   Có sẵn: person, walk, ghost, horse (mẫu ds), lamp, fire, moon, sun, fog, tree, karst, mount, nhamo, statue, mound, tube, drawScroll, eyes, rays, coat (mẫu mong)...
+   Màu riêng cho từng chuyện. Chủ thể ở nửa trên, đất khoảng y=1250; chữ nằm y=1430 đến 1560, đừng để chi tiết quan trọng ở đó. Tránh màu lửa cộng sáng thành vàng xanh. Mỗi video phải có 2, 3 hình lạ làm người ta dừng lại (mặt cắt lòng đất, bóng trên tường, hồn bốc lên).
+6. ST=<ten> python3 shot.py still ten_canh:0.6 ...  rồi GHÉP LẠI VÀ NHÌN đủ mọi cảnh: chữ không đè, tay chân không gãy, không trông buồn cười. Sửa xong mới dựng.
+7. bash dung.sh <ten>  (khoảng 5 phút, chạy nền, mỗi lúc một video).
+8. <ten>/mix.json {"nhac":"ds|dao|mong"} chọn bộ hợp âm; <ten>/sfx.py tiếng động theo cảnh (sc(k) = [đầu, cuối] cảnh thứ k). Nhạc êm, KHÔNG cồng chiêng ồn ào.
+   python3 mix.py <ten> <ten>.mp4
+9. Trích khung hình cả video ra nhìn, và nghe lại bằng faster-whisper xem lời rõ không.
+10. bash nen.sh <ten>.mp4 fbanh/YYYY-MM/ULV-YYYYMMDD-08h-xxxxxx.mp4  (xxxxxx ngẫu nhiên)
+
+## Đăng
+- Đẩy lên repo (git pull --rebase trước), đợi https://thaibinh.shop/fbanh/... trả 200.
+- Windsor.ai for Social Media: facebook_organic_list_scheduled_posts trước để không trùng khung giờ; facebook_organic_create_video_post LUÔN có scheduled_publish_time. 8h=01:00Z, 11h=04:00Z, 14h=07:00Z, 20h=13:00Z của ngày đăng. Thiếu giờ là đăng ngay: cấm.
+- Danh sách hẹn cập nhật chậm 2 đến 3 phút. Trống thì ĐỢI rồi xem lại, đừng hẹn lần hai.
+- Bài viết: 2 đến 4 câu ngắn gợi tò mò, không kể hết chuyện, một câu hỏi, 3 đến 5 hashtag có #tamlinh.
+- Dọn chỗ: file ULV-*.mp4 đã đăng quá 3 ngày thì git rm (chỉ file ULV, không đụng file page khác). Trang web chỉ chứa được khoảng 1 GB.
+- Cập nhật state.json rồi commit, push.
+
+## Học từ số liệu
+Mỗi ngày xem lượt xem các video cũ của page (get_fields rồi get_data). Ghi vào state.json (so_lieu). Kiểu nào hơn hẳn thì làm nhiều hơn kiểu đó.
