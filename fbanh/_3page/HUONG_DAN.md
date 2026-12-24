@@ -1,0 +1,32 @@
+# Video 8h và 20h cho 3 page: Bè Gỗ, Tử Vi, Nhà đất [Lumy]
+Anh Trần Anh chốt 22:08 ngày 24/12/2026: không cần anh duyệt nữa, có lỗi mới nhắn. Mỗi page 2 video/ngày.
+
+## Số hiệu
+| Page | id Facebook | TikTok (Buffer) | giờ TikTok |
+|---|---|---|---|
+| Bè Gỗ Trên Sông | 478796995655051 | 6adeffd82f1f5ed648d5cb02 | 8h15, 20h15 |
+| Tử Vi - Kinh Dịch - Trần Gia | 1422997534235423 | 6b2b695801be4a856cc2780e | 8h15, 20h15 |
+| Nhà Đất Trần Anh | 899162226820907 | 6b2b695801be4a856cc2780e | 8h45, 20h45 |
+
+Buffer organizationId 6acefc590d5449251e967771. KHÔNG nhầm với page Trân Trân 558854310879803 (tên cũ cũng là Nhà Đất Trần Anh).
+Bài 11h, 14h Bè Gỗ và 9h Tử Vi là của việc khác: không đụng.
+
+## Cài đặt
+1. Chép cả thư mục này ra ngoài repo, vd /home/claude/v/w, làm việc ở đó.
+2. pip install --break-system-packages "vieneu==3.9.0" "tokenizers<0.23" faster-whisper soundfile opencv-python-headless pillow numpy scipy. Lỗi "External data path escapes" thì thay symlink trong ~/.cache/huggingface/hub/*/snapshots bằng hardlink.
+3. Tải từ Google Drive (KHÔNG đưa file giọng lên repo): GIONG_ANH_A_mau.wav fileId 1umCJ7__FlQePhrFJ2NyV1riOEnMHQhiu; GIONG_CHI_mau.wav fileId 1qs4DJLb8OiaF748x2MoB-g-bD7B36wDv. Đặt cạnh các file py.
+4. Kho hình, giải nén vào /home/claude/v/kho: 1R2GqMnQCtrzl4eVhUrD1ImYZt2CTgeGc (12 con giáp), 1pUDmt_uM600xNyur9TDPEtEMQYJeCug6, 19cF1BbJ_mW_YQ--bCbsDYF6wXois9nAU, 1jmWQJ9J1gglj-ETrYc3CYEnQWvHwK0Cc (cảnh nền, gia đình, cảm xúc nam nữ, đồ vật).
+
+## Dựng một video
+1. Thêm vào loi_all.py: V["tên"]=("A" giọng anh | "C" giọng chị, [(cảnh, lời đọc, phụ đề hoặc None), ...]).
+2. Ghi l_ten.txt mỗi dòng một lời; python3 doc_giong_anh.py (hoặc doc_giong_chi.py) l_ten.txt gA_ten.mp3
+3. Câu khớp dưới 0.85: python3 lai4.py ten 0 3 (số thứ tự từ 0) đọc lại nhiều lượt. Vẫn kém thì viết lại câu cho dễ đọc. Noel viết "Nô en".
+4. Viết ten.py theo mẫu: bg3, bg4 (camera, tỉ số), tv4, tv5 (xếp hạng), nd3, nd4 (bản đồ, sổ). python3 ten.py x ra lưới khung hình x_ten.jpg, phải NHÌN. Đạt thì python3 ten.py xuất mp4.
+5. python3 kt.py ten: nghe lại và đo âm. Máy hay tự bịa câu "subscribe" ở cuối, bỏ qua.
+bg3, bg4 cần ảnh a25/ của Mi, không có trong này: chỉ đọc để học cách viết.
+
+## Nội dung
+**Bè Gỗ** (giọng anh, 45 đến 60 giây). Ăn khách: camera an ninh, màn hình điện thoại, có giờ chạy, vào thẳng cảnh nhà ai cũng gặp ngay giây đầu, có cú lật, dạy bằng câu chuyện. Kể ví von chậm thì người ta lướt. Bám Phật pháp nguyên thủy và tinh thần Thích Nhất Hạnh, không mê tín, không xưng thầy; trích kinh phải tra nguồn. Không có ảnh Mi thì dùng nhân vật trong kho và vẽ bằng code. Kết: logo BÈ GỖ TRÊN SÔNG, Soi tâm · Sửa mình. Bài viết có một dòng ý cùng Bè Gỗ và mọi người mỗi ngày một tấm thẻ soi tâm sửa mình, không lộ bán hàng. Hashtag #BeGoTrenSong #SoiTamSuaMinh.
+**Tử Vi** (giọng chị, 28 đến 36 giây). Xếp hạng 3 → 1 hoặc gây tò mò; chủ đề tâm linh, tiền, tình yêu; bỏ chuyện ai cũng biết. Hiện bóng hình dấu hỏi trước rồi mới lộ con giáp, phụ đề cũng chờ lúc lộ. Luân phiên con giáp cho đều. Khung, màu, cách bày KHÁC hẳn hôm trước. Không doạ, không hứa hẹn. Tránh trùng video phong thuỷ 9h. Bài viết: hạng, tuổi, năm sinh, một câu hỏi, "Xem lá số riêng: Zalo 0348 978 862." và "Theo quan niệm dân gian, mang tính tham khảo."
+**Nhà đất** (giọng anh, 35 đến 48 giây). Mở bằng câu đố hoặc tình huống, vẽ bằng code. Pháp lý, thuế phí phải tra nguồn mới, nói chừng mực, không bịa giá, không bịa tin bán. Kết 0974 074 069.
+Chung: chữ chạy theo lời, nhạc nền nhẹ. Bài viết chỉ hỏi tự nhiên, KHÔNG xin bình luận, tag, chia sẻ. Không dùng nhân vật có bản quyền, không dùng ảnh người thật.
