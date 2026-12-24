@@ -37,3 +37,13 @@ Chép cả thư mục này ra thư mục làm việc, ví dụ /home/claude/ul. 
 
 ## Học từ số liệu
 Mỗi ngày xem lượt xem các video cũ của page (get_fields rồi get_data). Ghi vào state.json (so_lieu). Kiểu nào hơn hẳn thì làm nhiều hơn kiểu đó.
+
+## Kinh nghiệm phiên 24/12/2026 (làm 4 video mất khoảng 2 giờ)
+- Máy có 8 GB: CHỈ chạy một tiến trình đọc giọng mỗi lúc. Chạy hai là bị tắt giữa chừng. Đọc giọng chạy cùng dung.sh thì được.
+- python3 luu_tung_cau.py tạo doc2.py: lưu từng câu, bị ngắt chạy lại đọc tiếp. Dùng doc2.py thay doc_giong_anh.py, nhớ PYTHONHASHSEED=0.
+- Câu hỏng: đọc lại riêng các câu đó ở thư mục khác rồi python3 va.py <ten> <ten_sua> 11:3="chữ hiện" 12:4. Dùng khi chữ hiện khác chữ đọc (Kút phải viết "cút" cho giọng đọc đúng).
+- Máy nghe nhầm tr/ch, r/d, thanh hỏi/ngã là thường. Chỉ đọc lại khi khớp dưới 0,75 hoặc sai hẳn từ.
+- bash nhin.sh <ten> 0.7 chụp mọi cảnh ghép thành nhin_1.jpg, nhin_2.jpg. bash xem.sh <ten> a1:0.02 a5:0.9 ... chụp vài cảnh thành x.jpg. python3 nghe.py <ten>.mp4 nghe lại.
+- Vẽ xong s.js trước khi có giọng cũng được: tạo t.json tạm (0,27 giây mỗi chữ) để xem hình.
+- Link thaibinh.shop ra 404 lâu: xem lượt "Deploy to Cloudflare" trong Actions. Một file trên 25 MB của bất kỳ page nào cũng làm hỏng cả lượt đưa lên. File mình luôn phải dưới 24 MB. File của page khác thì không sửa, chờ hoặc báo anh.
+- Hình mẫu mới trong mau/: ca (cá voi, thuyền, biển, bộ xương), lo (áo cỏ, mặt nạ, trống đồng), pa (than hồng, lửa không củi), ch (hộp klong, bia Kút, tháp Chăm, đồi cát).
