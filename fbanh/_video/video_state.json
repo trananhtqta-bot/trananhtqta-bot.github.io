@@ -507,6 +507,34 @@
    "chu_de": "Giúp người rồi buồn vì không ai ghi nhận",
    "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261224-r14-w4t9xe.mp4",
    "post_id": ""
+  },
+  {
+   "ngay": "2026-12-25",
+   "buoi": "11h",
+   "kieu": 2,
+   "anh": [
+    "fbanh/kho/bego_video/af03e59d41.jpg",
+    "fbanh/kho/bego/b44a5447fd.jpg",
+    "fbanh/kho/bego_video/e22c3a86a2.jpg"
+   ],
+   "cta": 0,
+   "chu_de": "Vợ chồng ngồi cạnh nhau mà mỗi người một điện thoại",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261225-r11-ovga96.mp4",
+   "post_id": "1420848223288317"
+  },
+  {
+   "ngay": "2026-12-25",
+   "buoi": "14h",
+   "kieu": 4,
+   "anh": [
+    "fbanh/kho/bego_video/0272b80809.jpg",
+    "fbanh/kho/bego_video/4ac75d9402.jpg",
+    "fbanh/kho/bego/49190d6f4a.jpg"
+   ],
+   "cta": 1,
+   "chu_de": "Nằm xuống rồi mà đầu vẫn lo việc ngày mai",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261225-r14-l92gpq.mp4",
+   "post_id": "1196465372781093"
   }
  ],
  "chu_de_da_dung": [
@@ -519,7 +547,9 @@
   "Cuối năm nhìn lại, thấy mình chưa làm được gì",
   "Nghe người khác mà chỉ chờ đến lượt mình nói",
   "Hứa với con rồi lần nào cũng khất",
-  "Giúp người rồi buồn vì không ai ghi nhận"
+  "Giúp người rồi buồn vì không ai ghi nhận",
+  "Vợ chồng ngồi cạnh nhau mà mỗi người một điện thoại",
+  "Nằm xuống rồi mà đầu vẫn lo việc ngày mai"
  ],
- "cta_gan_nhat": 3
+ "cta_gan_nhat": 1
 }
