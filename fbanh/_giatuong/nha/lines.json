@@ -1,0 +1,13 @@
+[["Bạn thuê được một căn nhà, giá không đồng.","Bạn thuê được một căn nhà, giá 0 đồng.",0.35],
+["Chỉ kèm một tờ giấy, ghi bảy điều cấm.","Chỉ kèm một tờ giấy ghi 7 điều cấm.",0.6],
+["Một, không mở rèm sau nửa đêm.","Một: không mở rèm sau nửa đêm.",0.6],
+["Hai, nghe tiếng trẻ con cười, cứ coi như không nghe.","Hai: nghe tiếng trẻ con cười, cứ coi như không nghe.",0.6],
+["Ba, nhà có bốn cái ghế. Thấy cái thứ năm, đừng ngồi.","Ba: nhà có 4 cái ghế. Thấy cái thứ 5, đừng ngồi.",0.6],
+["Bốn, gương trong nhà, phải luôn che kín.","Bốn: gương trong nhà phải luôn che kín.",0.6],
+["Năm, ba giờ sáng có người gọi tên bạn, đừng trả lời.","Năm: 3 giờ sáng có người gọi tên bạn, đừng trả lời.",0.6],
+["Sáu, không được làm mất tờ giấy này.","Sáu: không được làm mất tờ giấy này.",0.6],
+["Còn điều thứ bảy, đã bị ai đó xé mất.","Còn điều thứ bảy đã bị ai đó xé mất.",0.9],
+["Đêm đầu tiên, bạn đếm ghế. Vẫn là bốn cái. Bạn thở phào.","Đêm đầu tiên, bạn đếm ghế. Vẫn là 4 cái. Bạn thở phào.",0.6],
+["Bạn mở ngăn kéo để cất tờ giấy, và thấy mảnh giấy bị xé.","",0.8],
+["Điều bảy. Căn nhà này, không có ngăn kéo nào.","Điều bảy: căn nhà này không có ngăn kéo nào.",1.5],
+["Nếu là bạn, bạn ở lại, hay chạy?","Nếu là bạn, bạn ở lại hay chạy?",3.6]]
