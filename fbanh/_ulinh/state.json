@@ -8,8 +8,14 @@
   {"ngay": "2026-12-26", "gio": "08h", "chuyen": "Tục thờ cá Ông, để tang cá voi", "dan_toc": "Kinh (dân biển)", "video_id": "1203412482062087"},
   {"ngay": "2026-12-26", "gio": "11h", "chuyen": "Ma Cỏ, trống đồng trong lễ cúng tổ tiên", "dan_toc": "Lô Lô", "video_id": "3888458464644825"},
   {"ngay": "2026-12-26", "gio": "14h", "chuyen": "Lễ nhảy lửa", "dan_toc": "Pà Thẻn", "video_id": "1153950080747649"},
-  {"ngay": "2026-12-26", "gio": "20h", "chuyen": "Chín mảnh xương trán, lễ nhập Kút", "dan_toc": "Chăm Bà La Môn", "video_id": "2383896782400459"}
+  {"ngay": "2026-12-26", "gio": "20h", "chuyen": "Chín mảnh xương trán, lễ nhập Kút", "dan_toc": "Chăm Bà La Môn", "video_id": "2383896782400459"},
+  {"ngay": "2026-12-27", "gio": "08h", "chuyen": "Then vượt biển, tìm hồn người ốm", "dan_toc": "Tày", "video_id": "1076693548793405"},
+  {"ngay": "2026-12-27", "gio": "11h", "chuyen": "Đẻ đất đẻ nước, những quả trứng", "dan_toc": "Mường", "video_id": "@"},
+  {"ngay": "2026-12-27", "gio": "14h", "chuyen": "Ma trơi và lời giải khoa học", "dan_toc": "Kinh", "video_id": "1414976533880699"},
+  {"ngay": "2026-12-27", "gio": "20h", "chuyen": "Quan tài treo Suối Bàng, thi bắn tên", "dan_toc": "Thái và Xá (Sơn La)", "video_id": "1729875651814972"}
  ],
- "goi_y_chua_lam_phai_tra_nguon": ["Kinh: thần giữ của canh kho báu", "Mường: ma xó giữ góc nhà", "Chăm: nữ thần Po Nagar", "Khmer: thần Neak Ta giữ làng", "Mường: Đẻ đất đẻ nước", "Mường: mo đưa hồn lên Mường Trời", "Tày: hát Then đi lên trời", "Thái: gọi hồn, vía", "Thái: chuyện quả bầu mẹ", "Kinh: ma trơi và lời giải khoa học", "Kinh: ma da kéo chân dưới nước", "Kinh: hồn nhập cây đa", "Kinh: vì sao che gương khi nhà có tang", "Kinh: mở cửa mả", "Kinh: cúng cô hồn tháng Bảy", "Kinh: gọi hồn người chết đuối", "Kinh: Từ Thức gặp tiên", "Kinh: Chuyện chức phán sự đền Tản Viên", "Kinh: Tản Viên Sơn Thánh", "Kinh: Chử Đồng Tử", "Kinh: Thánh Gióng", "Kinh: Mẫu Liễu Hạnh", "Kinh: ông Hoàng Bảy Bảo Hà", "Kinh: Bà Chúa Kho", "Kinh: hồ ly Hồ Tây", "Kinh: thần Bạch Mã", "Kinh: chó đá canh làng", "Kinh: ông Địa, thần Tài", "Ba Na: tượng nhà mồ", "Ba Na: anh hùng Giông", "Xơ Đăng: nhà rông và Yàng", "Cơ Tu: cột lễ, tục nói lý với thần", "La Chí", "Hà Nhì: cúng rừng thiêng", "Sán Dìu", "Cao Lan", "Khơ Mú", "Hoa: Bà Thiên Hậu"],
- "so_lieu": []
+ "goi_y_chua_lam_phai_tra_nguon": ["Kinh: thần giữ của canh kho báu", "Mường: ma xó giữ góc nhà", "Chăm: nữ thần Po Nagar", "Khmer: thần Neak Ta giữ làng", "Mường: mo đưa hồn lên Mường Trời", "Thái: gọi hồn, vía", "Thái: chuyện quả bầu mẹ", "Kinh: ma da kéo chân dưới nước", "Kinh: hồn nhập cây đa", "Kinh: vì sao che gương khi nhà có tang", "Kinh: mở cửa mả", "Kinh: cúng cô hồn tháng Bảy", "Kinh: gọi hồn người chết đuối", "Kinh: Từ Thức gặp tiên", "Kinh: Chuyện chức phán sự đền Tản Viên", "Kinh: Tản Viên Sơn Thánh", "Kinh: Chử Đồng Tử", "Kinh: Thánh Gióng", "Kinh: Mẫu Liễu Hạnh", "Kinh: ông Hoàng Bảy Bảo Hà", "Kinh: Bà Chúa Kho", "Kinh: hồ ly Hồ Tây", "Kinh: thần Bạch Mã", "Kinh: chó đá canh làng", "Kinh: ông Địa, thần Tài", "Ba Na: tượng nhà mồ", "Ba Na: anh hùng Giông", "Xơ Đăng: nhà rông và Yàng", "Cơ Tu: cột lễ, tục nói lý với thần", "La Chí", "Hà Nhì: cúng rừng thiêng", "Sán Dìu", "Cao Lan", "Khơ Mú", "Hoa: Bà Thiên Hậu"],
+ "so_lieu": [
+  {"xem_luc": "2026-12-25 13:40", "ghi_chu": "mới đăng vài giờ, chưa đủ để kết luận", "Lễ bỏ mả 25/12 8h": {"hien_thi": 65, "luot_xem": 26}, "Đam San 25/12 11h": {"hien_thi": 40, "luot_xem": 2}}
+ ]
 }

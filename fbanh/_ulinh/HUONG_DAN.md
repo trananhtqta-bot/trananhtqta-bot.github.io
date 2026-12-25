@@ -47,3 +47,9 @@ Mỗi ngày xem lượt xem các video cũ của page (get_fields rồi get_data
 - Vẽ xong s.js trước khi có giọng cũng được: tạo t.json tạm (0,27 giây mỗi chữ) để xem hình.
 - Link thaibinh.shop ra 404 lâu: xem lượt "Deploy to Cloudflare" trong Actions. Một file trên 25 MB của bất kỳ page nào cũng làm hỏng cả lượt đưa lên. File mình luôn phải dưới 24 MB. File của page khác thì không sửa, chờ hoặc báo anh.
 - Hình mẫu mới trong mau/: ca (cá voi, thuyền, biển, bộ xương), lo (áo cỏ, mặt nạ, trống đồng), pa (than hồng, lửa không củi), ch (hộp klong, bia Kút, tháp Chăm, đồi cát).
+
+## Kinh nghiệm phiên 25/12/2026 (làm cho 27/12, 4 video mất khoảng 1 giờ)
+- Hình mẫu mới trong mau/: qt (vách đá, quan tài thuyền, cung tên, cửa hang), th (thầy Then ngồi đàn tính, nhạc xóc, thuyền nhiều người chèo, đoàn binh mã cầm cờ, cung trời), mt (ngọn lửa ma trơi, bãi tha ma, mặt cắt lòng đất, bong bóng tia sét), mu (trứng nứt, đôi chim, cây si, trâu bò, thầy mo).
+- Tạo lớp có lỗ (destination-out): đặt fillStyle đặc trước khi khoét, không thì lỗ bị mờ.
+- mix.py, nen.sh và nghe.py chạy cùng dung.sh dễ quá 10 phút: tách ra từng lệnh.
+- key() so từ đã bỏ dấu câu, đừng để dấu chấm phẩy trong key.
