@@ -133,6 +133,18 @@ def cho_web(tk, ds, xong):
     ra += [v for v in cu.values() if v["kenh"] not in tk]
     ghi("video.json", sorted(ra, key=lambda v: v["luc"], reverse=True))
 
+PHIM = "UC4gEiZWdeuO_AiNvc1kd6JQ"  # kênh Thái Bình Video, chỉ ĐỌC công khai, không đăng
+def doc_phim(tk):
+    """Ghi danh sách tập phim đang công khai cho trang Xem phim trên web tự điền."""
+    H = {"Authorization": "Bearer " + tk}; vid = []; trang = ""
+    while True:
+        j = json.loads(goi(G_API + "/youtube/v3/playlistItems?part=snippet&maxResults=50&playlistId=UU" + PHIM[2:] + trang, headers=H)[2])
+        vid += [[x["snippet"]["resourceId"]["videoId"], x["snippet"]["title"]] for x in j.get("items", [])]
+        if not j.get("nextPageToken"): break
+        trang = "&pageToken=" + j["nextPageToken"]
+    ds = {x["snippet"]["title"].split(" | ")[0]: x["id"] for x in json.loads(goi(G_API + "/youtube/v3/playlists?part=snippet&maxResults=50&channelId=" + PHIM, headers=H)[2]).get("items", [])}
+    ghi("phim_yt.json", {"video": vid, "danh_sach": ds})
+
 def main():
     ds, kenh, xong = doc("hang_doi.json", []), doc("kenh.json", {}), doc("da_dang.json", {})
     nhat = {"chay_luc": dt.datetime.now(dt.timezone(dt.timedelta(hours=7))).isoformat(timespec="seconds"), "kenh": {}, "loi": {}}
@@ -166,6 +178,9 @@ def main():
         except Exception as e:
             if "uploadLimitExceeded" in str(e): het.add(v["kenh"]); nhat.setdefault("cho", {})[v["kenh"]] = "hết lượt đăng hôm nay, lần chạy sau đăng tiếp: " + ", ".join(x["ma"] for x in ds if x["kenh"] == v["kenh"] and x["ma"] not in xong); print("hết lượt", v["kenh"]); continue
             hong = True; nhat["loi"][m] = str(e); print("LỖI", m, e)
+    try:
+        if tk: doc_phim(next(iter(tk.values())))
+    except Exception as e: print("chưa đọc được kênh phim", e)
     try: cho_web(tk, ds, xong)
     except Exception as e: hong = True; nhat["loi"]["web"] = str(e)
     ghi("da_dang.json", xong); ghi("trang_thai.json", nhat); sys.exit(1 if hong else 0)
