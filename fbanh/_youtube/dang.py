@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Máy đăng YouTube của anh Trần Anh [Lumy]. Đọc hang_doi.json, đăng cái nào chưa có trong da_dang.json.
 Khoá chỉ nằm ở GitHub Secrets, không ghi vào file, không in ra."""
-import re, json, os, sys, tempfile, datetime as dt, urllib.request, urllib.parse, urllib.error
+import re, json, subprocess, os, sys, tempfile, datetime as dt, urllib.request, urllib.parse, urllib.error
 D = os.path.dirname(os.path.abspath(__file__))
 G_TOKEN = os.environ.get("G_TOKEN", "https://oauth2.googleapis.com/token")
 G_API = os.environ.get("G_API", "https://www.googleapis.com")
@@ -89,7 +89,17 @@ def dang(tk, v):
             {"Authorization": "Bearer " + tk, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Length": str(len(tep)), "X-Upload-Content-Type": "video/mp4"}, "POST")[1]
     loc = next(x for k, x in h.items() if k.lower() == "location")
     j = json.loads(goi(loc, tep, {"Authorization": "Bearer " + tk, "Content-Type": "video/mp4"}, "PUT")[2])
+    try: lam_bia(tep, j["id"], v.get("bia_giay", 3))
+    except Exception as e: print("chưa làm được ảnh bìa", j["id"], e)
     return {"id": j["id"], "link": "https://youtu.be/" + j["id"], "che_do": j["status"]["privacyStatus"], "len_luc": j["status"].get("publishAt", "")}
+
+DAY = os.path.dirname(os.path.abspath(__file__))
+def lam_bia(tep, id, giay_bia):
+    """Cắt một khung hình làm ảnh bìa cho trang Video trên web."""
+    os.makedirs(os.path.join(DAY, "bia"), exist_ok=True)
+    with tempfile.NamedTemporaryFile(suffix=".mp4") as f:
+        f.write(tep); f.flush()
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(giay_bia), "-i", f.name, "-frames:v", "1", "-vf", "crop=iw:iw*10/9:0:0,scale=480:-2", "-q:v", "4", os.path.join(DAY, "bia", id + ".jpg")], check=True, timeout=120)
 
 def giay(x):
     m = re.match(r"P(?:\d+D)?T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", x or ""); return sum(int(a or 0) * b for a, b in zip(m.groups(), (3600, 60, 1))) if m else 0
@@ -104,7 +114,7 @@ def cho_web(tk, ds, xong):
                 st = x["status"]; luc = st.get("publishAt") or x["snippet"]["publishedAt"]
                 if st["privacyStatus"] != "public" and not st.get("publishAt"): continue
                 v = m[x["id"]]
-                ra.append({"id": x["id"], "kenh": k, "ten": x["snippet"]["title"], "tom": v.get("tom", ""), "luc": luc, "giay": giay(x["contentDetails"].get("duration")) or cu.get(x["id"], {}).get("giay", 0)})
+                ra.append({"id": x["id"], "kenh": k, "ten": x["snippet"]["title"], "tom": v.get("tom", ""), "bia": "bia/" + x["id"] + ".jpg", "luc": luc, "giay": giay(x["contentDetails"].get("duration")) or cu.get(x["id"], {}).get("giay", 0)})
     ra += [v for v in cu.values() if v["kenh"] not in tk]
     ghi("video.json", sorted(ra, key=lambda v: v["luc"], reverse=True))
 
