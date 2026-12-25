@@ -91,6 +91,23 @@ def dang(tk, v):
     j = json.loads(goi(loc, tep, {"Authorization": "Bearer " + tk, "Content-Type": "video/mp4"}, "PUT")[2])
     return {"id": j["id"], "link": "https://youtu.be/" + j["id"], "che_do": j["status"]["privacyStatus"], "len_luc": j["status"].get("publishAt", "")}
 
+def giay(x):
+    m = re.match(r"P(?:\d+D)?T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", x or ""); return sum(int(a or 0) * b for a, b in zip(m.groups(), (3600, 60, 1))) if m else 0
+
+def cho_web(tk, ds, xong):
+    """Danh sách cho trang Video trên web: bỏ bản riêng tư, giữ bản đã hẹn kèm giờ lên."""
+    cu = {v["id"]: v for v in doc("video.json", [])}; ra = []
+    for k, t in tk.items():
+        m = {xong[v["ma"]]["id"]: v for v in ds if v["kenh"] == k and v["ma"] in xong}; ids = list(m)
+        for i in range(0, len(ids), 50):
+            for x in json.loads(goi(G_API + "/youtube/v3/videos?part=snippet,status,contentDetails&id=" + ",".join(ids[i:i+50]), headers={"Authorization": "Bearer " + t})[2]).get("items", []):
+                st = x["status"]; luc = st.get("publishAt") or x["snippet"]["publishedAt"]
+                if st["privacyStatus"] != "public" and not st.get("publishAt"): continue
+                v = m[x["id"]]
+                ra.append({"id": x["id"], "kenh": k, "ten": x["snippet"]["title"], "tom": v.get("tom", ""), "luc": luc, "giay": giay(x["contentDetails"].get("duration")) or cu.get(x["id"], {}).get("giay", 0)})
+    ra += [v for v in cu.values() if v["kenh"] not in tk]
+    ghi("video.json", sorted(ra, key=lambda v: v["luc"], reverse=True))
+
 def main():
     ds, kenh, xong = doc("hang_doi.json", []), doc("kenh.json", {}), doc("da_dang.json", {})
     nhat = {"chay_luc": dt.datetime.now(dt.timezone(dt.timedelta(hours=7))).isoformat(timespec="seconds"), "kenh": {}, "loi": {}}
@@ -110,5 +127,7 @@ def main():
             nhat["loi"][m] = "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư"; continue
         try: xong[m] = dang(tk[v["kenh"]], v); ghi("da_dang.json", xong); print("đã đăng", m, xong[m]["link"], xong[m]["che_do"], xong[m]["len_luc"])
         except Exception as e: hong = True; nhat["loi"][m] = str(e); print("LỖI", m, e)
+    try: cho_web(tk, ds, xong)
+    except Exception as e: hong = True; nhat["loi"]["web"] = str(e)
     ghi("da_dang.json", xong); ghi("trang_thai.json", nhat); sys.exit(1 if hong else 0)
 if __name__ == "__main__": main()
