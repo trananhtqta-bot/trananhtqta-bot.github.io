@@ -113,7 +113,9 @@ def cho_web(tk, ds, xong):
             for x in json.loads(goi(G_API + "/youtube/v3/videos?part=snippet,status,contentDetails&id=" + ",".join(ids[i:i+50]), headers={"Authorization": "Bearer " + t})[2]).get("items", []):
                 st = x["status"]; luc = st.get("publishAt") or x["snippet"]["publishedAt"]
                 if st["privacyStatus"] != "public" and not st.get("publishAt"): continue
-                v = m[x["id"]]
+                v = m[x["id"]]; g = re.search(r"(\d{4})(\d\d)(\d\d)-(\d\d)$", v["ma"])
+                if g and not st.get("publishAt"):  # video đăng bù: xếp theo giờ đã lên page
+                    luc = min(luc, dt.datetime(*map(int, g.groups()), tzinfo=dt.timezone(dt.timedelta(hours=7))).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
                 ra.append({"id": x["id"], "kenh": k, "ten": x["snippet"]["title"], "tom": v.get("tom", ""), "bia": "bia/" + x["id"] + ".jpg", "luc": luc, "giay": giay(x["contentDetails"].get("duration")) or cu.get(x["id"], {}).get("giay", 0)})
     ra += [v for v in cu.values() if v["kenh"] not in tk]
     ghi("video.json", sorted(ra, key=lambda v: v["luc"], reverse=True))
