@@ -1,5 +1,5 @@
 {
- "chay_luc": "2026-12-25T12:24:07+07:00",
+ "chay_luc": "2026-12-25T12:26:22+07:00",
  "kenh": {
   "be_go": {
    "id": "UCIO8oqQBSMHJq-s5nIW4eLg",
@@ -19,10 +19,23 @@
    "id": "UCW43vxw7R8vMwk0MtE273UA",
    "ten": "Tử Vi Kinh Dịch Phong Thủy Trần Gia",
    "tay_cam": "@tuvikinhdichphongthuytrangia",
+   "mo_ta": "Tử Vi Kinh Dịch Phong Thủy Trần Gia: con giáp nào giỏi kiếm tiền, tuổi nào chung tình, kiểu nhà nào tiền vào rồi lại ra. Mỗi ngày vài chuyện ngắn, xem một phút là hiểu.\n\nCó gì trên kênh:\n- Tử vi và 12 con giáp: tiền bạc, tình yêu, vận hạn\n- Phong thủy nhà cửa, bàn làm việc, bếp, cổng\n- Kinh nghiệm mua bán nhà đất\n\nNội dung theo quan niệm dân gian, mang tính tham khảo.\n\nXem lá số tử vi miễn phí: https://thaibinh.shop/laso/\nTử vi, kinh dịch, chọn ngày: https://thaibinh.shop/gocnho/huyenhoc/\nZalo xem chi tiết lá số: 0348978862\nMua bán nhà đất tại Thái Bình: 0974074069\nTikTok: https://www.tiktok.com/@tuvikinhdichtrangia\n\n#tuvi #congiap #phongthuy #kinhdich #tuvitrangia",
+   "tu_khoa": "\"tử vi\" \"12 con giáp\" \"phong thủy nhà ở\" \"kinh dịch\" \"xem tử vi 2027\" \"con giáp may mắn\" \"tuổi hợp nhau\" \"mua nhà đất\" \"tử vi trần gia\" \"vận hạn\"",
+   "anh_bia": true,
+   "logo": "https://yt3.ggpht.com/iufpeqRKiEG8pdZY7mpnqa2qO6t741L2YHPzmH31vWukN8hS-Q6IoovSW5Rg96YKeDtovKSwXw=s240-c-k-c0x00ffffff-no-rj",
+   "so_video": "0",
+   "quyen": [
+    "youtube"
+   ]
+  },
+  "tong_hop": {
+   "id": "UCK1x2prY7yBK0prwgHVkQOA",
+   "ten": "Video Thái Bình",
+   "tay_cam": "@videothaibinh",
    "mo_ta": "",
    "tu_khoa": "",
    "anh_bia": false,
-   "logo": "https://yt3.ggpht.com/iufpeqRKiEG8pdZY7mpnqa2qO6t741L2YHPzmH31vWukN8hS-Q6IoovSW5Rg96YKeDtovKSwXw=s240-c-k-c0x00ffffff-no-rj",
+   "logo": "https://yt3.ggpht.com/QIKKhfFKkX8KJ3yj4YHTChjN-1k1eGCrx0VhGjd_epjAvhnY7An04fFsvDcqBWa4QCtWv5z9ug=s240-c-k-c0x00ffffff-no-rj",
    "so_video": "0",
    "quyen": [
     "youtube"
@@ -30,6 +43,32 @@
   }
  },
  "loi": {
-  "tong_hop": "chưa có khoá: YT_REFRESH_TONGHOP"
+  "tong_hop": "khoá đang vào kênh Video Thái Bình, chờ xác nhận",
+  "ulv-20261225-08": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "vtv-20261225-0845": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "ttt-20261225-09": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "ulv-20261225-11": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "ulv-20261225-14": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "ttt-20261225-15": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "vtv-20261225-15": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "vtv-20261225-1945": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "tvv-20261225-20": "400 uploadLimitExceeded: The user has exceeded the number of videos they may upload.",
+  "ttt-20261225-20": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "ulv-20261225-20": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "ttt-20261225-21": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "vtv-20261225-2130": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "ulv-20261226-08": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "vtv-20261226-0845": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "ttt-20261226-09": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "ptv-20261226-09": "400 uploadLimitExceeded: The user has exceeded the number of videos they may upload.",
+  "ulv-20261226-11": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "ulv-20261226-14": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "ttt-20261226-15": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "vtv-20261226-15": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "vtv-20261226-1945": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "ttt-20261226-20": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "ulv-20261226-20": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "ttt-20261226-21": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
+  "vtv-20261226-2130": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư"
  }
 }
