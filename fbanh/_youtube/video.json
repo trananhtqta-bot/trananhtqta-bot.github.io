@@ -1,5 +1,14 @@
 [
  {
+  "id": "-r2-6gG4RpU",
+  "kenh": "be_go",
+  "ten": "Vợ mua gì mà lắm thế? | Chuyện vợ chồng",
+  "tom": "Tháng này nhà có tám đơn hàng. Không có đơn nào cho chị. Có những tình thương không kể công, chỉ nằm im trong giỏ hàng.",
+  "bia": "bia/-r2-6gG4RpU.jpg",
+  "luc": "2026-12-27T01:00:00Z",
+  "giay": 0
+ },
+ {
   "id": "PHW6jhTdKxg",
   "kenh": "be_go",
   "ten": "Chiếc xe tạt đầu",
@@ -126,13 +135,22 @@
   "giay": 67
  },
  {
+  "id": "boKSnf_zz4o",
+  "kenh": "phim",
+  "ten": "Một Phần Trăm Pin - Tập 4: Trả ơn nhầm người suốt 5 năm | Phim ngắn trùng sinh",
+  "tom": "Một chữ \"ừ\" lấy đi của Hạ năm năm tuổi trẻ. Người thật sự cứu mẹ chị chưa bao giờ kể công.",
+  "bia": "bia/boKSnf_zz4o.jpg",
+  "luc": "2026-12-25T06:15:55Z",
+  "giay": 80
+ },
+ {
   "id": "UTBgpPw6qyc",
   "kenh": "phim",
   "ten": "Một Phần Trăm Pin - Tập 7: Con bé bán xôi là chủ một nửa gia tài | Phim ngắn trùng sinh",
   "tom": "Chiếc vòng bạc khắc số 17-7 và lá thư bị giấu suốt 19 năm lật lại thân phận của cô con dâu bị khinh thường.",
   "bia": "bia/UTBgpPw6qyc.jpg",
-  "luc": "2026-12-25T06:15:26Z",
-  "giay": 0
+  "luc": "2026-12-25T06:15:47Z",
+  "giay": 88
  },
  {
   "id": "JDu3PLmYL-k",
@@ -140,8 +158,8 @@
   "ten": "Một Phần Trăm Pin - Tập 6: Cha gọi 13 cuộc, con đứng ngay ngoài cửa | Phim ngắn trùng sinh",
   "tom": "Ông gục trong kho lạnh, gọi cho con trai cả mười ba cuộc. Người con ấy đứng cách ông đúng một cánh cửa.",
   "bia": "bia/JDu3PLmYL-k.jpg",
-  "luc": "2026-12-25T06:15:22Z",
-  "giay": 0
+  "luc": "2026-12-25T06:15:42Z",
+  "giay": 73
  },
  {
   "id": "kvNTnu_MCvk",
@@ -149,17 +167,8 @@
   "ten": "Một Phần Trăm Pin - Tập 5: Gọi công an đi, tôi cũng đang định gọi | Phim ngắn trùng sinh",
   "tom": "Hai tỷ của công ty bay mất trong đêm, từ đúng tài khoản của Hạ. Nhưng lần này chị đã chuẩn bị trước.",
   "bia": "bia/kvNTnu_MCvk.jpg",
-  "luc": "2026-12-25T06:15:19Z",
-  "giay": 0
- },
- {
-  "id": "boKSnf_zz4o",
-  "kenh": "phim",
-  "ten": "Một Phần Trăm Pin - Tập 4: Trả ơn nhầm người suốt 5 năm | Phim ngắn trùng sinh",
-  "tom": "Một chữ \"ừ\" lấy đi của Hạ năm năm tuổi trẻ. Người thật sự cứu mẹ chị chưa bao giờ kể công.",
-  "bia": "bia/boKSnf_zz4o.jpg",
-  "luc": "2026-12-25T06:15:15Z",
-  "giay": 0
+  "luc": "2026-12-25T06:15:39Z",
+  "giay": 79
  },
  {
   "id": "72lHyNfEMdo",
