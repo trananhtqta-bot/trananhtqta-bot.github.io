@@ -42,4 +42,6 @@ Mỗi mục trong hang_doi.json thêm: `tom` (1 đến 2 câu, hiện trên web)
 Đăng xong máy tự ghi video.json và ảnh bìa; mục Video trên web (thaibinh.shop/gocnho/xemvideo/, repo gocnho, thư mục xemvideo) tự hiện video mới đúng giờ, dựng lại lúc khoảng 8h19 và 20h19. Kênh mới (Tử Vi): thêm vào kenh.json của máy đăng; web đã có sẵn mục tu_vi. Mục này khác Xem phim (xemphim), không trộn.
 Khoá hiện chỉ có quyền đăng và đọc, không sửa được mô tả kênh hay video đã đăng.
 
-Kênh YouTube Tử Vi Kinh Dịch Phong Thủy Trần Gia (tu_vi) nhận TVV, PTV, NDV; kênh Video Tổng Hợp Thái Bình (tong_hop) nhận VTV, TTT, ULV (anh chốt 12h06 25/12/2026). Gom bằng `fbanh/_youtube/gom.py` (đọc phần đầu file). Các việc làm video không phải tự thêm vào hang_doi.json, trừ Bè Gỗ.
+Kênh YouTube Tử Vi Kinh Dịch Phong Thủy Trần Gia (tu_vi) nhận TVV, PTV, NDV; kênh Video Thái Bình (tong_hop, khác kênh phim Thái Bình Video) nhận VTV, TTT, ULV (anh chốt 12h06 25/12/2026). Gom bằng `fbanh/_youtube/gom.py` (đọc phần đầu file). Các việc làm video không phải tự thêm vào hang_doi.json, trừ Bè Gỗ.
+
+Kênh mới bị YouTube giới hạn khoảng 10 video/ngày/kênh. Hết lượt thì trang_thai.json có mục `cho`, máy tự đăng tiếp ở lần chạy sau (3 giờ một lần), bài sắp tới giờ được ưu tiên. Không phải lỗi. File TVV-20261224-s-... là bản "Không có 30 Tết" anh đã bỏ, không đăng.
