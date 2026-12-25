@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Máy đăng YouTube của anh Trần Anh [Lumy]. Đọc hang_doi.json, đăng cái nào chưa có trong da_dang.json.
 Khoá chỉ nằm ở GitHub Secrets, không ghi vào file, không in ra."""
-import re, json, subprocess, os, sys, tempfile, datetime as dt, urllib.request, urllib.parse, urllib.error
+import re, unicodedata, hashlib, json, subprocess, os, sys, tempfile, datetime as dt, urllib.request, urllib.parse, urllib.error
 D = os.path.dirname(os.path.abspath(__file__))
 G_TOKEN = os.environ.get("G_TOKEN", "https://oauth2.googleapis.com/token")
 G_API = os.environ.get("G_API", "https://www.googleapis.com")
@@ -101,6 +101,19 @@ def lam_bia(tep, id, giay_bia):
         f.write(tep); f.flush()
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(giay_bia), "-i", f.name, "-frames:v", "1", "-vf", "crop=iw:iw*10/9:0:0,scale=480:-2", "-q:v", "4", os.path.join(DAY, "bia", id + ".jpg")], check=True, timeout=120)
 
+def trang_tri(tk, k, c, id):
+    """Điền mô tả, từ khoá, quốc gia, ảnh bìa cho kênh. Chỉ làm một lần, đổi nội dung trong kenh.json thì làm lại."""
+    t = c["trang_tri"]; dau = hashlib.sha256(json.dumps(t, sort_keys=True).encode()).hexdigest()[:12]; da = doc("trang_tri.json", {})
+    if da.get(k) == dau: return
+    J = {"Authorization": "Bearer " + tk, "Content-Type": "application/json; charset=UTF-8"}
+    b = json.loads(goi(G_API + "/youtube/v3/channels?part=brandingSettings&id=" + id, headers={"Authorization": "Bearer " + tk})[2])["items"][0]["brandingSettings"]
+    b.setdefault("channel", {}).update({"description": t["mo_ta"], "keywords": t["tu_khoa"], "country": "VN"})
+    if t.get("anh_bia"):
+        anh = open(os.path.join(DAY, t["anh_bia"]), "rb").read()
+        b["image"] = {"bannerExternalUrl": json.loads(goi(G_API + "/upload/youtube/v3/channelBanners/insert?uploadType=media", anh, {"Authorization": "Bearer " + tk, "Content-Type": "image/jpeg"}, "POST")[2])["url"]}
+    goi(G_API + "/youtube/v3/channels?part=brandingSettings", json.dumps({"id": id, "brandingSettings": b}).encode(), J, "PUT")
+    da[k] = dau; ghi("trang_tri.json", da); print("đã trang trí kênh", k)
+
 def giay(x):
     m = re.match(r"P(?:\d+D)?T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", x or ""); return sum(int(a or 0) * b for a, b in zip(m.groups(), (3600, 60, 1))) if m else 0
 
@@ -113,7 +126,7 @@ def cho_web(tk, ds, xong):
             for x in json.loads(goi(G_API + "/youtube/v3/videos?part=snippet,status,contentDetails&id=" + ",".join(ids[i:i+50]), headers={"Authorization": "Bearer " + t})[2]).get("items", []):
                 st = x["status"]; luc = st.get("publishAt") or x["snippet"]["publishedAt"]
                 if st["privacyStatus"] != "public" and not st.get("publishAt"): continue
-                v = m[x["id"]]; g = re.search(r"(\d{4})(\d\d)(\d\d)-(\d\d)$", v["ma"])
+                v = m[x["id"]]; g = re.search(r"(\d{4})(\d\d)(\d\d)-(\d\d)(?:\d\d)?$", v["ma"])
                 if g and not st.get("publishAt"):  # video đăng bù: xếp theo giờ đã lên page
                     luc = min(luc, dt.datetime(*map(int, g.groups()), tzinfo=dt.timezone(dt.timedelta(hours=7))).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"))
                 ra.append({"id": x["id"], "kenh": k, "ten": x["snippet"]["title"], "tom": v.get("tom", ""), "bia": "bia/" + x["id"] + ".jpg", "luc": luc, "giay": giay(x["contentDetails"].get("duration")) or cu.get(x["id"], {}).get("giay", 0)})
@@ -132,10 +145,19 @@ def main():
         except LookupError as e: nhat["loi"][k] = str(e)
         except Exception as e: hong = True; nhat["loi"][k] = str(e)
         print(k, nhat["kenh"].get(k, ""), nhat["loi"].get(k, "sẵn sàng"))
+    # Kênh được nhận khi khớp id, hoặc (kênh mới) khớp đúng tên.
+    chuan = lambda x: " ".join(unicodedata.normalize("NFC", x).lower().split())
+    def dung(k): r, c = nhat["kenh"].get(k), kenh[k]; return bool(r) and (r["id"] == c["id"] if c.get("id") else bool(c.get("ten")) and chuan(c["ten"]) == chuan(r["ten"]))
+    for k in tk:
+        if not dung(k): nhat["loi"][k] = f"khoá đang vào kênh {nhat['kenh'][k]['ten']}, chờ xác nhận"; continue
+        if kenh[k].get("trang_tri"):
+            if "youtube" not in nhat["kenh"][k]["quyen"]: nhat["loi"][k + "_trang_tri"] = "khoá chưa có quyền youtube nên chưa trang trí được kênh"; continue
+            try: trang_tri(tk[k], k, kenh[k], nhat["kenh"][k]["id"])
+            except Exception as e: nhat["loi"][k + "_trang_tri"] = str(e)
     for v in ds:
         m = v["ma"]
         if m in xong or v["kenh"] not in tk: continue
-        if not kenh[v["kenh"]].get("id") and v.get("che_do") != "private":
+        if not dung(v["kenh"]) and v.get("che_do") != "private":
             nhat["loi"][m] = "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư"; continue
         try: xong[m] = dang(tk[v["kenh"]], v); ghi("da_dang.json", xong); print("đã đăng", m, xong[m]["link"], xong[m]["che_do"], xong[m]["len_luc"])
         except Exception as e: hong = True; nhat["loi"][m] = str(e); print("LỖI", m, e)

@@ -41,3 +41,5 @@ Sau khi đẩy mp4 Bè Gỗ lên repo và hẹn page, thêm một mục vào `fb
 Mỗi mục trong hang_doi.json thêm: `tom` (1 đến 2 câu, hiện trên web), `bia_giay` (giây nào lấy làm ảnh bìa, mặc định 3), `ma` dạng `bg-YYYYMMDD-HH` theo giờ lên page. Tiêu đề kiểu "Tên chuyện | Chủ đề người ta hay tìm". Mô tả chép khung của các mục có sẵn (link Bến Bè Gỗ, page, TikTok, ghi có dùng AI). `file` có thể là link raw GitHub theo commit cũ nếu mp4 đã gỡ. File đã có trong da_dang.json thì gỡ khỏi fbanh được.
 Đăng xong máy tự ghi video.json và ảnh bìa; mục Video trên web (thaibinh.shop/gocnho/xemvideo/, repo gocnho, thư mục xemvideo) tự hiện video mới đúng giờ, dựng lại lúc khoảng 8h19 và 20h19. Kênh mới (Tử Vi): thêm vào kenh.json của máy đăng; web đã có sẵn mục tu_vi. Mục này khác Xem phim (xemphim), không trộn.
 Khoá hiện chỉ có quyền đăng và đọc, không sửa được mô tả kênh hay video đã đăng.
+
+Kênh YouTube Tử Vi Kinh Dịch Phong Thủy Trần Gia (tu_vi) nhận TVV, PTV, NDV; kênh Video Tổng Hợp Thái Bình (tong_hop) nhận VTV, TTT, ULV (anh chốt 12h06 25/12/2026). Gom bằng `fbanh/_youtube/gom.py` (đọc phần đầu file). Các việc làm video không phải tự thêm vào hang_doi.json, trừ Bè Gỗ.
