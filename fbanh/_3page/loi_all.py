@@ -174,7 +174,7 @@ V["bg7"]=("A",[
 V["bg8"]=("A",[
 ("mo","Con gấu bông này biết nhại. Nghe câu nào, nó giữ lại câu ấy.",None),
 ("dem","Mười một giờ đêm. Anh dọn đồ chơi, lỡ tay bấm vào bụng gấu.","11 giờ đêm. Anh dọn đồ chơi, lỡ tay bấm vào bụng gấu."),
-("c1","Có thế mà cũng không làm được à? Anh đứng sững. Đó là giọng của anh.",None),
+("c1","Có thế mà cũng không làm được à? Anh đứng sững. Đó chính là giọng nói của anh.",None),
 ("c2","Anh bấm lần nữa. Nhanh lên, bố không có thời gian.",None),
 ("c3","Bấm lần thứ ba. Lần này, là tiếng con gái thì thầm.",None),
 ("c3","Gấu đừng sợ. Bố chỉ mệt thôi.",None),
