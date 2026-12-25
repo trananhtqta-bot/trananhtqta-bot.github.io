@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Máy đăng YouTube của anh Trần Anh [Lumy]. Đọc hang_doi.json, đăng cái nào chưa có trong da_dang.json.
 Khoá chỉ nằm ở GitHub Secrets, không ghi vào file, không in ra."""
-import json, os, sys, tempfile, datetime as dt, urllib.request, urllib.parse, urllib.error
+import re, json, os, sys, tempfile, datetime as dt, urllib.request, urllib.parse, urllib.error
 D = os.path.dirname(os.path.abspath(__file__))
 G_TOKEN = os.environ.get("G_TOKEN", "https://oauth2.googleapis.com/token")
 G_API = os.environ.get("G_API", "https://www.googleapis.com")
@@ -30,6 +30,11 @@ def goi(url, data=None, headers=None, method=None, timeout=900):
             b = b[:300]
         raise RuntimeError(f"{e.code} {b}") from None
 
+def loc(x):
+    """Lỡ dán cả đoạn JSON của Playground thì tự nhặt đúng refresh token."""
+    m = re.search(r"1//[A-Za-z0-9_\-]{40,}", x.replace("\\/", "/"))
+    return m.group(0) if m else x.strip()
+
 def loai(x):
     """Chỉ nói dán nhầm loại mã nào, không để lộ mã."""
     if x.startswith("1//"): l = "đúng loại refresh token"
@@ -38,6 +43,8 @@ def loai(x):
     elif x.startswith("GOCSPX"): l = "đây là client secret"
     elif x.endswith("googleusercontent.com"): l = "đây là client id"
     else: l = "không giống refresh token (phải bắt đầu bằng 1//)"
+    if "access_token" in x: l += ", có chữ access_token"
+    if "refresh_token" in x: l += ", có chữ refresh_token"
     if any(c.isspace() for c in x): l += ", có khoảng trắng ở giữa"
     if any(c in x for c in "\"',:{}"): l += ", dính dấu ngoặc kép hoặc dấu phẩy"
     if x.startswith("1//") and len(x) < 60: l += ", nhưng ngắn quá, có thể chép thiếu"
@@ -48,9 +55,10 @@ def ve(kenh):
     cid, cs = os.environ.get("YT_CLIENT_ID", "").strip(), os.environ.get("YT_CLIENT_SECRET", "").strip()
     thieu = [n for n, v in (("YT_CLIENT_ID", cid), ("YT_CLIENT_SECRET", cs), (bien, rt)) if not v]
     if thieu: raise LookupError("chưa có khoá: " + ", ".join(thieu))
+    goc, rt = rt, loc(rt)
     b = urllib.parse.urlencode(dict(client_id=cid, client_secret=cs, refresh_token=rt, grant_type="refresh_token")).encode()
     try: return json.loads(goi(G_TOKEN, b, {"Content-Type": "application/x-www-form-urlencoded"})[2])["access_token"]
-    except RuntimeError as e: raise RuntimeError(f"{e} | {bien}: {loai(rt)}") from None
+    except RuntimeError as e: raise RuntimeError(f"{e} | {bien}: {loai(goc)}") from None
 
 def hoi_kenh(tk):
     j = json.loads(goi(G_API + "/youtube/v3/channels?part=snippet&mine=true", headers={"Authorization": "Bearer " + tk})[2])
