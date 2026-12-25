@@ -1,13 +1,13 @@
 {
- "chay_luc": "2026-12-25T11:44:52+07:00",
+ "chay_luc": "2026-12-25T12:09:53+07:00",
  "kenh": {
   "be_go": {
    "id": "UCIO8oqQBSMHJq-s5nIW4eLg",
    "ten": "Bè Gỗ Trên Sông",
    "tay_cam": "@begotrensong.thaibinh",
-   "mo_ta": "",
+   "mo_ta": "Bè Gỗ Trên Sông kể những chuyện nhỏ trong nhà: một câu quát con, một tin nhắn giận, ba cuộc gọi nhỡ của mẹ. Mỗi chuyện là một lần soi tâm, sửa mình.\n\nPhật pháp ứng dụng, chánh niệm trong đời thường, lời Phật dạy kể bằng chuyện hôm nay. Gần gũi, không mê tín.\n\nVideo mới mỗi ngày: 8h sáng và 8h tối.\n\nRút một lá soi tâm miễn phí: https://thaibinh.shop/gocnho/bego/\nFacebook: https://www.facebook.com/begotrensong\nTikTok: https://www.tiktok.com/@begotrensong\n\n#BeGoTrenSong #SoiTamSuaMinh #PhatPhapUngDung #ChanhNiem\n",
    "tu_khoa": "",
-   "anh_bia": false,
+   "anh_bia": true,
    "logo": "https://yt3.ggpht.com/eBMNwQCb7U_GYa0vhyuXb89SS7mOxek9o9wf_ElRIrhkotvn1wxh1G45fL8vastTpBSp9R-Psw=s240-c-k-c0x00ffffff-no-rj",
    "so_video": "5",
    "quyen": [
@@ -16,5 +16,8 @@
    ]
   }
  },
- "loi": {}
+ "loi": {
+  "tu_vi": "chưa có khoá: YT_REFRESH_TUVI",
+  "tong_hop": "chưa có khoá: YT_REFRESH_TONGHOP"
+ }
 }
