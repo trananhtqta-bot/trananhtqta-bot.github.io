@@ -45,15 +45,6 @@
   "giay": 72
  },
  {
-  "id": "0RHE2kySgFg",
-  "kenh": "tong_hop",
-  "ten": "Con ốc muốn về nhà. Nó phải qua sáu cái vòng",
-  "tom": "Con ốc muốn về nhà. Nó phải qua sáu cái vòng. 🚪",
-  "bia": "bia/0RHE2kySgFg.jpg",
-  "luc": "2026-12-25T14:30:00Z",
-  "giay": 34
- },
- {
   "id": "V73mDXj-FWU",
   "kenh": "tong_hop",
   "ten": "2 giờ sáng, tin nhắn từ số của chính bạn, gửi từ ngày mai",
@@ -61,6 +52,15 @@
   "bia": "bia/V73mDXj-FWU.jpg",
   "luc": "2026-12-25T14:00:00Z",
   "giay": 56
+ },
+ {
+  "id": "0RHE2kySgFg",
+  "kenh": "tong_hop",
+  "ten": "Con ốc muốn về nhà. Nó phải qua sáu cái vòng",
+  "tom": "Con ốc muốn về nhà. Nó phải qua sáu cái vòng. 🚪",
+  "bia": "bia/0RHE2kySgFg.jpg",
+  "luc": "2026-12-25T14:00:00Z",
+  "giay": 34
  },
  {
   "id": "qNwCAKShexA",
