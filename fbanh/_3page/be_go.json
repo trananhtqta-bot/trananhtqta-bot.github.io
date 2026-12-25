@@ -1,4 +1,9 @@
 {
- "da_gui_lenh": {},
- "da_hen": ["2026-12-25 8h, 20h", "2026-12-26 8h, 20h"]
+ "da_gui_lenh": {
+  "2026-12-27": "8h bg7 Gio hang cua vo, 20h bg8 Con gau biet nhai: gui 25/12, cho anh gui anh (loi doc va lenh ve trong loi_all.py: V, LENH)"
+ },
+ "da_hen": [
+  "2026-12-25 8h, 20h",
+  "2026-12-26 8h, 20h"
+ ]
 }

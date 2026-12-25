@@ -158,3 +158,61 @@ V["bg6"]=("A",[
 ("sung","Mắt anh chỉ thấy một chiếc xe. Phần còn lại, là anh tự nghĩ ra.",None),
 ("dung","Anh xuống xe, dựng lại chiếc xe máy. Cơn giận đi lúc nào không hay.",None),
 ("ket","Hôm nay, bạn đang giận điều mình thấy, hay điều mình nghĩ ra?",None)])
+
+# ---- 27/12/2026: 8h giỏ hàng của vợ, 20h con gấu biết nhại ----
+V["bg7"]=("A",[
+("mo","Lại có hàng giao tới. Kiện thứ tám, trong tháng này.","Lại có hàng giao tới. Kiện thứ 8 trong tháng này."),
+("cau","Anh cau mày. Em mua gì mà lắm thế?",None),
+("bep","Chị không cãi. Chị lặng lẽ vào bếp, rửa nốt chồng bát.",None),
+("don","Tối, chị nhờ anh xem hộ đơn hàng. Anh mở ra, kéo từ trên xuống.",None),
+("don","Áo ấm cho mẹ anh. Giày cho con. Đai lưng, cho anh.",None),
+("don","Tám đơn hàng. Không có đơn nào, cho chị.","8 đơn hàng. Không có đơn nào cho chị."),
+("vay","Dưới cùng, có một chiếc váy xanh. Nằm trong mục mua sau, đã hai trăm ngày.","Dưới cùng, có một chiếc váy xanh. Nằm trong mục Mua sau, đã 200 ngày."),
+("lung","Anh ngồi lặng. Cái đai lưng ấy, anh đang đeo trên người.",None),
+("rua","Anh ra bếp, đứng rửa bát cạnh vợ. Mãi mới nói được một câu: anh xin lỗi.",None),
+("ket","Hôm nay, bạn có thấy điều người nhà vẫn lặng lẽ làm cho mình không?",None)])
+V["bg8"]=("A",[
+("mo","Con gấu bông này biết nhại. Nghe câu nào, nó giữ lại câu ấy.",None),
+("dem","Mười một giờ đêm. Anh dọn đồ chơi, lỡ tay bấm vào bụng gấu.","11 giờ đêm. Anh dọn đồ chơi, lỡ tay bấm vào bụng gấu."),
+("c1","Có thế mà cũng không làm được à? Anh đứng sững. Đó là giọng của anh.",None),
+("c2","Anh bấm lần nữa. Nhanh lên, bố không có thời gian.",None),
+("c3","Bấm lần thứ ba. Lần này, là tiếng con gái thì thầm.",None),
+("c3","Gấu đừng sợ. Bố chỉ mệt thôi.",None),
+("ngoi","Anh ngồi bệt xuống sàn, ôm con gấu rất lâu.",None),
+("giay","Sáng ra, con buộc dây giày mãi không xong. Con bé cuống lên, nhìn trộm bố.",None),
+("giay2","Anh quỳ xuống bên con. Cứ từ từ thôi, bố chờ được.",None),
+("toi","Tối ấy, gấu lại nhại. Cứ từ từ thôi, bố chờ được.",None),
+("ket","Nếu nhà bạn có con gấu này, tối nay, nó sẽ nói câu gì?",None)])
+
+_PC="""PHONG CÁCH CHUNG (mọi ảnh giống nhau): ảnh DỌC 9:16. Tranh màu nước vẽ tay trên giấy, chi tiết, ấm, có không khí điện ảnh, ánh đèn vàng. Cảnh vẽ nằm ở 2/3 phía trên, phía dưới loang dần thành nền giấy be #F8E8CE TRỐNG hoàn toàn (chừa 1/3 dưới để đặt chữ). Người Việt Nam, gương mặt Á Đông, quần áo đời thường kín đáo, nhà cửa đồ đạc Việt Nam. Không chữ, không số, không logo, không khung viền. Màn hình điện thoại để sáng trắng TRỐNG. Bàn tay đúng năm ngón."""
+_DAU="""Vẽ 8 ảnh cho video "%s". MỖI ẢNH VẼ RIÊNG thành một file, KHÔNG ghép lưới, KHÔNG chia khung. Vẽ lần lượt từ ảnh 1 đến ảnh 8, xong ảnh này tự vẽ tiếp ảnh sau, không cần hỏi lại.
+
+"""+_PC+"\n\n"
+LENH={}   # lệnh vẽ gửi Mi, ảnh đặt tên theo số thứ tự
+LENH["bg7"]=_DAU%"Giỏ hàng của vợ"+"""NHÂN VẬT (giữ y hệt ở mọi ảnh):
+CHỒNG: khoảng 38 tuổi, tóc đen ngắn, hơi gầy, áo phông xám đậm, quần dài đen, đeo một đai lưng vải màu đen bản to bên ngoài áo.
+VỢ: khoảng 35 tuổi, tóc đen dài buộc thấp sau gáy, áo cộc tay màu nâu nhạt đã cũ, quần dài đen, gương mặt hiền, hơi mệt.
+NHÀ: nhà ống Việt Nam bình dân, tường vàng nhạt, bàn gỗ nâu, bếp nhỏ ốp gạch trắng có cửa sổ.
+
+ẢNH 1: Ban ngày, trước cửa nhà. Nhìn từ trong nhà ra: vợ đứng ở cửa, hai tay ôm một thùng giấy nâu trơn vừa nhận. Trên nền nhà cạnh cửa còn mấy thùng giấy nâu trơn khác xếp chồng. Nắng sớm hắt vào.
+ẢNH 2: Cận nửa người, chồng ngồi bên bàn gỗ, cau mày khó chịu, một tay chỉ về thùng giấy nâu trên bàn. Phía sau mờ là vợ đứng cúi mặt, không nói gì. Thấy rõ đai lưng đen của chồng.
+ẢNH 3: Trong bếp buổi tối, nhìn từ phía sau lưng vợ: chị đứng một mình rửa chồng bát ở bồn, vai hơi chùng xuống, ánh đèn vàng nhỏ, ngoài cửa sổ trời tối.
+ẢNH 4: Buổi tối, chồng ngồi một mình bên bàn gỗ, cầm điện thoại màn hình sáng trắng trống, ánh sáng hắt lên mặt, vẻ mặt bắt đầu ngạc nhiên. Góc ngang, thấy từ ngực trở lên và cả điện thoại.
+ẢNH 5: Cận cảnh nhìn qua vai chồng: bàn tay cầm điện thoại dựng đứng, màn hình to rõ, sáng trắng trống hoàn toàn, chiếm giữa cảnh. Nền bàn gỗ mờ phía sau, có một cốc nước.
+ẢNH 6: Một chiếc váy liền dài qua gối màu xanh da trời, kín đáo, giản dị, treo trên móc gỗ bên cửa sổ, nắng nhẹ chiếu qua, không có người. Cảm giác đẹp và hơi buồn.
+ẢNH 7: Chồng ngồi lặng bên bàn, đầu cúi, một bàn tay đặt lên đai lưng đen đang đeo, mắt đỏ hoe, vẻ hối hận. Điện thoại úp trên bàn. Đèn vàng ấm.
+ẢNH 8: Trong bếp buổi tối, chồng và vợ đứng cạnh nhau rửa bát, nhìn chếch từ phía trước: chồng tay đầy bọt xà phòng, nhìn sang vợ với vẻ hối lỗi, vợ cúi mặt mỉm cười rất nhẹ, mắt hơi ướt. Ánh đèn ấm hơn ảnh 3."""
+LENH["bg8"]=_DAU%"Con gấu biết nhại"+"""NHÂN VẬT (giữ y hệt ở mọi ảnh):
+BỐ: khoảng 36 tuổi, tóc đen ngắn hơi rối, râu lún phún. Ảnh 2, 3, 4, 5, 8 mặc áo phông xanh rêu, quần dài xám. Ảnh 6, 7 mặc áo sơ mi trắng, quần dài đen đi làm.
+CON GÁI: 6 tuổi, tóc đen ngắn ngang vai có mái. Ảnh 1, 8 mặc bộ đồ ngủ dài tay màu vàng nhạt. Ảnh 6, 7 mặc áo sơ mi trắng, quần dài xanh đậm đi học, đeo cặp màu đỏ.
+GẤU BÔNG: gấu nhồi bông kiểu tự nghĩ ra, lông nâu mật ong hơi sờn, bụng tròn màu kem, trên bụng khâu một miếng vải hình tròn màu đỏ, mắt cúc đen, cổ buộc khăn kẻ xanh lá. Không giống nhân vật hoạt hình nào.
+NHÀ: nhà bình dân Việt Nam, phòng trẻ nhỏ, sàn gạch nâu, tường kem, giường gỗ thấp.
+
+ẢNH 1: Buổi tối, con gái ngồi trên sàn, hai tay ôm con gấu bông trước ngực, ghé miệng thì thầm vào tai gấu. Gấu quay mặt ra người xem, thấy rõ miếng vải đỏ trên bụng. Đèn ngủ vàng.
+ẢNH 2: Đêm khuya, phòng tối, một ngọn đèn ngủ. Bố cúi người nhặt đồ chơi vương vãi trên sàn, một tay cầm gấu bông, ngón cái ấn vào miếng vải đỏ trên bụng gấu. Trên giường phía sau, con gái đang ngủ, đắp chăn kín.
+ẢNH 3: Cận mặt bố, sững sờ, mắt mở to, nhìn xuống con gấu bông cầm ngang ngực. Nửa mặt sáng đèn vàng, nửa mặt chìm trong bóng tối.
+ẢNH 4: Cận cảnh chính diện con gấu bông được hai bàn tay người lớn nâng giữa cảnh, thấy đủ đầu và bụng, một ngón tay chạm miếng vải đỏ. Nền tối mờ, chỉ gấu được chiếu sáng ấm.
+ẢNH 5: Bố ngồi bệt trên sàn, lưng tựa thành giường, ôm chặt con gấu bông vào ngực, cúi đầu, mắt ướt. Con gái ngủ yên trên giường phía sau. Ánh trăng xanh ngoài cửa sổ, đèn ngủ vàng.
+ẢNH 6: Buổi sáng, ở bậc cửa nhà, con gái ngồi cúi xuống lóng ngóng buộc dây giày thể thao trắng, mặt cuống, mắt lo lắng nhìn trộm lên. Phía sau là đôi chân và tay của bố đang đứng chờ, tay cầm chìa khoá xe.
+ẢNH 7: Cùng bậc cửa buổi sáng, nắng ấm, bố đã quỳ một gối xuống ngang tầm mắt con, mỉm cười hiền, hai tay để yên trên gối mình, chờ. Con gái tự buộc dây giày, nét mặt nhẹ nhõm, bắt đầu cười.
+ẢNH 8: Buổi tối, trên giường nhỏ, con gái ngồi giữa ôm gấu bông cười tươi, bố ngồi cạnh nghiêng đầu nghe con gấu, cũng cười, mắt hơi ướt. Đèn ngủ vàng ấm, rất bình yên."""
