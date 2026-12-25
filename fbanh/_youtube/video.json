@@ -9,6 +9,15 @@
   "giay": 44
  },
  {
+  "id": "iT76eELf1t4",
+  "kenh": "tong_hop",
+  "ten": "Bữa sáng của bạn đang bỏ trốn. Chọn một món đi",
+  "tom": "Bữa sáng của bạn đang bỏ trốn. Chọn một món đi. 🏁",
+  "bia": "bia/iT76eELf1t4.jpg",
+  "luc": "2026-12-26T01:45:00Z",
+  "giay": 0
+ },
+ {
   "id": "HGdJkxemuwI",
   "kenh": "be_go",
   "ten": "Ba cuộc gọi nhỡ của mẹ",
@@ -16,6 +25,33 @@
   "bia": "bia/HGdJkxemuwI.jpg",
   "luc": "2026-12-26T01:00:00Z",
   "giay": 42
+ },
+ {
+  "id": "7sCRSPUIyyk",
+  "kenh": "tong_hop",
+  "ten": "Người để tang ba năm cho một con cá",
+  "tom": "Có người để tang ba năm, đủ ngày giỗ, đủ nén hương, cho một con cá.",
+  "bia": "bia/7sCRSPUIyyk.jpg",
+  "luc": "2026-12-26T01:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "0RHE2kySgFg",
+  "kenh": "tong_hop",
+  "ten": "Con ốc muốn về nhà. Nó phải qua sáu cái vòng",
+  "tom": "Con ốc muốn về nhà. Nó phải qua sáu cái vòng. 🚪",
+  "bia": "bia/0RHE2kySgFg.jpg",
+  "luc": "2026-12-25T14:30:00Z",
+  "giay": 0
+ },
+ {
+  "id": "V73mDXj-FWU",
+  "kenh": "tong_hop",
+  "ten": "2 giờ sáng, tin nhắn từ số của chính bạn, gửi từ ngày mai",
+  "tom": "2 giờ sáng, bạn nhận được tin nhắn từ số của chính mình. Ngày gửi: ngày mai.",
+  "bia": "bia/V73mDXj-FWU.jpg",
+  "luc": "2026-12-25T14:00:00Z",
+  "giay": 0
  },
  {
   "id": "qNwCAKShexA",
@@ -33,7 +69,61 @@
   "tom": "Sổ 4 người đứng tên, 3 người muốn bán. Bán được không?",
   "bia": "bia/DHnLQOdmeio.jpg",
   "luc": "2026-12-25T13:00:00Z",
-  "giay": 0
+  "giay": 45
+ },
+ {
+  "id": "QTwp1X_ew74",
+  "kenh": "tong_hop",
+  "ten": "Nhà cho thuê 0 đồng, kèm 7 điều cấm",
+  "tom": "Nhà cho thuê 0 đồng, kèm 7 điều cấm. Điều thứ 7 bị ai đó xé mất.",
+  "bia": "bia/QTwp1X_ew74.jpg",
+  "luc": "2026-12-25T13:00:00Z",
+  "giay": 48
+ },
+ {
+  "id": "vaZeLR-qMYk",
+  "kenh": "tong_hop",
+  "ten": "Chiếc áo chôn dưới nền nhà, chết rồi mới về lấy",
+  "tom": "Dưới nền nhà có chôn một chiếc áo. Chủ của nó chỉ về lấy sau khi đã chết.",
+  "bia": "bia/vaZeLR-qMYk.jpg",
+  "luc": "2026-12-25T13:00:00Z",
+  "giay": 64
+ },
+ {
+  "id": "Q48Q8e9nyIs",
+  "kenh": "tong_hop",
+  "ten": "Tối nay ăn gì? Để quả trứng quyết định",
+  "tom": "Tối nay ăn gì? Để quả trứng quyết định. 🎯",
+  "bia": "bia/Q48Q8e9nyIs.jpg",
+  "luc": "2026-12-25T12:45:00Z",
+  "giay": 28
+ },
+ {
+  "id": "gHoYaV4iFp4",
+  "kenh": "tong_hop",
+  "ten": "Đồng hồ đếm ngược tới lúc gặp người của đời mình",
+  "tom": "Đồng hồ trên tay bạn đếm tới lúc gặp người của đời mình. Nó về 0, và người đứng cạnh là...",
+  "bia": "bia/gHoYaV4iFp4.jpg",
+  "luc": "2026-12-25T08:00:00Z",
+  "giay": 47
+ },
+ {
+  "id": "jkitZpqwl6Y",
+  "kenh": "tong_hop",
+  "ten": "Tám đứa trong một cái vòng. Chỉ một đứa được ở lại",
+  "tom": "Tám đứa trong một cái vòng. Chỉ một đứa được ở lại. 🌀",
+  "bia": "bia/jkitZpqwl6Y.jpg",
+  "luc": "2026-12-25T08:00:00Z",
+  "giay": 32
+ },
+ {
+  "id": "WN65SZEw94g",
+  "kenh": "tong_hop",
+  "ten": "Vì sao tóc bạc rồi cả làng vẫn coi là trẻ con?",
+  "tom": "Tóc đã bạc mà cả làng vẫn coi là trẻ con, chỉ vì thiếu một cái tên. Cái tên ấy dành cho cõi bên kia.",
+  "bia": "bia/WN65SZEw94g.jpg",
+  "luc": "2026-12-25T07:00:00Z",
+  "giay": 67
  },
  {
   "id": "72lHyNfEMdo",
@@ -42,7 +132,7 @@
   "tom": "Tuổi bạn nên đặt bàn làm việc phía nào trong nhà? Tìm tuổi mình nhé. Bạn tuổi gì, bàn đang đặt phía nào?",
   "bia": "bia/72lHyNfEMdo.jpg",
   "luc": "2026-12-25T02:00:00Z",
-  "giay": 0
+  "giay": 19
  },
  {
   "id": "d6LbDb1UXM8",
@@ -60,7 +150,7 @@
   "tom": "Hai căn giống hệt nhau, cùng một ngõ, căn trong rẻ hơn hẳn.",
   "bia": "bia/pRenGNiLE8s.jpg",
   "luc": "2026-12-25T01:00:00Z",
-  "giay": 0
+  "giay": 47
  },
  {
   "id": "eZq-JkGt1hc",
@@ -69,7 +159,7 @@
   "tom": "3 con giáp trẻ thì vất vả, càng về già càng có của.",
   "bia": "bia/eZq-JkGt1hc.jpg",
   "luc": "2026-12-25T01:00:00Z",
-  "giay": 0
+  "giay": 32
  },
  {
   "id": "CdUrVOEF8Fs",
@@ -87,7 +177,7 @@
   "tom": "3 con giáp miệng gắt mà bụng tốt, thương ai là lo tới nơi tới chốn.",
   "bia": "bia/t0svoeQ2DlE.jpg",
   "luc": "2026-12-24T13:00:00Z",
-  "giay": 0
+  "giay": 36
  },
  {
   "id": "pYHfo89LHfc",
@@ -96,7 +186,7 @@
   "tom": "Nhà hướng Tây hay bị chê nóng, nên dễ thương lượng giá hơn. Trước khi bỏ qua, ghé xem lúc 3 giờ chiều.",
   "bia": "bia/pYHfo89LHfc.jpg",
   "luc": "2026-12-24T13:00:00Z",
-  "giay": 0
+  "giay": 57
  },
  {
   "id": "WytOcV4mFnA",

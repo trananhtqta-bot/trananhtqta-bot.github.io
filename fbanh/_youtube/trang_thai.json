@@ -1,5 +1,5 @@
 {
- "chay_luc": "2026-12-25T12:26:22+07:00",
+ "chay_luc": "2026-12-25T12:28:08+07:00",
  "kenh": {
   "be_go": {
    "id": "UCIO8oqQBSMHJq-s5nIW4eLg",
@@ -23,7 +23,7 @@
    "tu_khoa": "\"tử vi\" \"12 con giáp\" \"phong thủy nhà ở\" \"kinh dịch\" \"xem tử vi 2027\" \"con giáp may mắn\" \"tuổi hợp nhau\" \"mua nhà đất\" \"tử vi trần gia\" \"vận hạn\"",
    "anh_bia": true,
    "logo": "https://yt3.ggpht.com/iufpeqRKiEG8pdZY7mpnqa2qO6t741L2YHPzmH31vWukN8hS-Q6IoovSW5Rg96YKeDtovKSwXw=s240-c-k-c0x00ffffff-no-rj",
-   "so_video": "0",
+   "so_video": "9",
    "quyen": [
     "youtube"
    ]
@@ -42,33 +42,9 @@
    ]
   }
  },
- "loi": {
-  "tong_hop": "khoá đang vào kênh Video Thái Bình, chờ xác nhận",
-  "ulv-20261225-08": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "vtv-20261225-0845": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "ttt-20261225-09": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "ulv-20261225-11": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "ulv-20261225-14": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "ttt-20261225-15": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "vtv-20261225-15": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "vtv-20261225-1945": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "tvv-20261225-20": "400 uploadLimitExceeded: The user has exceeded the number of videos they may upload.",
-  "ttt-20261225-20": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "ulv-20261225-20": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "ttt-20261225-21": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "vtv-20261225-2130": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "ulv-20261226-08": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "vtv-20261226-0845": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "ttt-20261226-09": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "ptv-20261226-09": "400 uploadLimitExceeded: The user has exceeded the number of videos they may upload.",
-  "ulv-20261226-11": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "ulv-20261226-14": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "ttt-20261226-15": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "vtv-20261226-15": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "vtv-20261226-1945": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "ttt-20261226-20": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "ulv-20261226-20": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "ttt-20261226-21": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư",
-  "vtv-20261226-2130": "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư"
+ "loi": {},
+ "cho": {
+  "tu_vi": "hết lượt đăng hôm nay, lần chạy sau đăng tiếp: tvv-20261225-20, ptv-20261226-09",
+  "tong_hop": "hết lượt đăng hôm nay, lần chạy sau đăng tiếp: ulv-20261225-08, vtv-20261225-0845, ttt-20261225-09, ulv-20261225-11, ttt-20261226-09, ulv-20261226-11, ulv-20261226-14, ttt-20261226-15, vtv-20261226-15, vtv-20261226-1945, ttt-20261226-20, ulv-20261226-20, ttt-20261226-21, vtv-20261226-2130"
  }
 }
