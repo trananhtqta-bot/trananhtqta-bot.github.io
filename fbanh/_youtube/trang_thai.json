@@ -1,5 +1,5 @@
 {
- "chay_luc": "2026-12-25T12:28:08+07:00",
+ "chay_luc": "2026-12-25T12:37:44+07:00",
  "kenh": {
   "be_go": {
    "id": "UCIO8oqQBSMHJq-s5nIW4eLg",
@@ -10,6 +10,7 @@
    "anh_bia": true,
    "logo": "https://yt3.ggpht.com/eBMNwQCb7U_GYa0vhyuXb89SS7mOxek9o9wf_ElRIrhkotvn1wxh1G45fL8vastTpBSp9R-Psw=s240-c-k-c0x00ffffff-no-rj",
    "so_video": "5",
+   "xac_minh": "eligible",
    "quyen": [
     "youtube.readonly",
     "youtube.upload"
@@ -24,6 +25,7 @@
    "anh_bia": true,
    "logo": "https://yt3.ggpht.com/iufpeqRKiEG8pdZY7mpnqa2qO6t741L2YHPzmH31vWukN8hS-Q6IoovSW5Rg96YKeDtovKSwXw=s240-c-k-c0x00ffffff-no-rj",
    "so_video": "9",
+   "xac_minh": "allowed",
    "quyen": [
     "youtube"
    ]
@@ -32,11 +34,12 @@
    "id": "UCK1x2prY7yBK0prwgHVkQOA",
    "ten": "Video Thái Bình",
    "tay_cam": "@videothaibinh",
-   "mo_ta": "",
-   "tu_khoa": "",
-   "anh_bia": false,
+   "mo_ta": "Video Thái Bình: mệt thì vào đây xả hơi. Ngày nào cũng có video mới.\n\nCó gì trên kênh:\n- Vô tri: giải đua cục đá, bánh bao, quả trứng. Chọn một đứa rồi xem nó về thứ mấy\n- Giả tưởng: nếu sáng nay con mèo nhà bạn mở miệng đòi họp thì sao?\n- Chuyện lạ kể đêm: tục lạ, chuyện linh hồn và thần linh của các dân tộc\n\nHình và giọng đọc có dùng AI hỗ trợ.\n\nChơi game và xem thêm: https://thaibinh.shop/gocnho/\nTất cả video: https://thaibinh.shop/gocnho/xemvideo/\n\n#votri #giatuong #chuyenla #giaitri",
+   "tu_khoa": "\"video vô tri\" \"giải đua vô tri\" \"giết thời gian\" \"chuyện giả tưởng\" \"nếu bạn là\" \"chuyện lạ\" \"chuyện tâm linh\" \"tục lạ các dân tộc\" \"video giải trí\"",
+   "anh_bia": true,
    "logo": "https://yt3.ggpht.com/QIKKhfFKkX8KJ3yj4YHTChjN-1k1eGCrx0VhGjd_epjAvhnY7An04fFsvDcqBWa4QCtWv5z9ug=s240-c-k-c0x00ffffff-no-rj",
    "so_video": "0",
+   "xac_minh": "eligible",
    "quyen": [
     "youtube"
    ]
