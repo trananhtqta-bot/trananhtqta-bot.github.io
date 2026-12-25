@@ -61,9 +61,15 @@ def ve(kenh):
     except RuntimeError as e: raise RuntimeError(f"{e} | {bien}: {loai(goc)}") from None
 
 def hoi_kenh(tk):
-    j = json.loads(goi(G_API + "/youtube/v3/channels?part=snippet&mine=true", headers={"Authorization": "Bearer " + tk})[2])
+    j = json.loads(goi(G_API + "/youtube/v3/channels?part=snippet,brandingSettings,statistics&mine=true", headers={"Authorization": "Bearer " + tk})[2])
     if not j.get("items"): raise RuntimeError("tài khoản này không có kênh YouTube")
-    i = j["items"][0]; return {"id": i["id"], "ten": i["snippet"]["title"]}
+    i = j["items"][0]; s = i["snippet"]; b = i.get("brandingSettings", {})
+    return {"id": i["id"], "ten": s["title"], "tay_cam": s.get("customUrl", ""), "mo_ta": s.get("description", ""), "tu_khoa": b.get("channel", {}).get("keywords", ""), "anh_bia": bool(b.get("image", {}).get("bannerExternalUrl")), "logo": s.get("thumbnails", {}).get("medium", {}).get("url", ""), "so_video": i.get("statistics", {}).get("videoCount", ""), "quyen": quyen(tk)}
+
+def quyen(tk):
+    """Khoá được phép làm gì (chỉ tên quyền, không phải mã)."""
+    try: return [x.rsplit("/", 1)[-1] for x in json.loads(goi(G_API + "/oauth2/v3/tokeninfo", urllib.parse.urlencode({"access_token": tk}).encode(), {"Content-Type": "application/x-www-form-urlencoded"})[2]).get("scope", "").split()]
+    except Exception as e: return ["không hỏi được"]
 
 def dang(tk, v):
     nay = dt.datetime.now(dt.timezone.utc)
