@@ -27,7 +27,7 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_BEGO: ${{ secrets.YT_REFRESH_BEGO }}
           YT_REFRESH_TUVI: ${{ secrets.YT_REFRESH_TUVI }}
-          YT_REFRESH_TONGHOP: ${{ secrets.YT_REFRESH_TONGHOP }}
+          YT_REFRESH_TONGHOP: ${{ secrets.YT_REFRESH_VIDEOTHAIBINHTONGHOP }}
         run: python3 fbanh/_youtube/dang.py
       - name: Ghi ket qua
         if: always()
