@@ -34,3 +34,6 @@ Chung: chữ chạy theo lời, nhạc nền nhẹ. Bài viết chỉ hỏi tự
 
 ## Dọn chỗ (anh duyệt 24/12/2026)
 hẹn xong, bài đã hiện trong facebook_organic_list_scheduled_posts, và (nếu có TikTok) Buffer đã nhận bài thì git rm file mp4 đó luôn trong lần chạy này, không đợi 3 ngày. Facebook và Buffer giữ bản riêng (đã thử 25/12/2026: gỡ file trước giờ đăng, video vẫn lên đủ). Bài chưa hiện trong lịch thì giữ file. Chỉ gỡ file của chính page mình; file PTV do việc "TikTok phong thuỷ" lo. Chỉ file BGV-*-08h/20h, TVV-*, NDV-*.
+
+## YouTube kênh Bè Gỗ (máy đăng riêng, chạy từ 25/12/2026)
+Sau khi đẩy mp4 Bè Gỗ lên repo và hẹn page, thêm một mục vào `fbanh/_youtube/hang_doi.json` (ma, kenh "be_go", file, tieu_de tối đa 100 ký tự, mo_ta, the, gio cùng giờ page dạng 2026-12-26T08:00:00+07:00, che_do "public") rồi push. GitHub tự tải lên và hẹn giờ, 1 phút sau xem `trang_thai.json` (loi phải rỗng) và `da_dang.json` (len_luc là giờ UTC). `ma` không được trùng. Không gỡ mp4 trước khi có trong da_dang. Khoá nằm trong GitHub Secrets, không in ra, không ghi vào file. Kênh "Thái Bình Video" là của phim, không đụng.
