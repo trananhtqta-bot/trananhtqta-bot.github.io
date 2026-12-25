@@ -1,0 +1,26 @@
+let EPN=4;
+const NDEN=()=>nlua(870,1210,1,Z.t),xam=()=>grade('#aab4c0',.35);
+EP=[
+["B","Đây không phải con tôi. Nhưng tôi vẫn gật đầu nhận.",.5,'d',()=>{Z.S(bg('bosong'),()=>man(540,740,1.75,{...op('B',{m:'cry'},0)}));xam();HK('KHÔNG PHẢI CON TÔI','NHƯNG TÔI VẪN NHẬN!')},'H'],
+["R","Bảy năm trước, người ta vớt được một người phụ nữ, mặc chiếc áo mưa vàng của Thắm.",.4,'s',()=>{PR('bosong',()=>{for(let i=0;i<4;i++)bong(180+i*240,820+(i%2)*30,.62,'rgba(40,44,52,.9)');aomua(540,1090,.8,-.06)});xam();NH('7 NĂM TRƯỚC','#4a5462',.1,330)},''],
+["R","Bà Mận chạy ra bờ sông. Nhìn xuống bàn tay người ấy, bà biết ngay, không phải con mình.",.45,'t',()=>{S1('bosong','B',{m:Z.u>2.8?'shock':'fear',ly:.7},{z:1.16});xam()},'Q H@e'],
+["B","Tay con Thắm thì chai sần, vì chèo đò. Còn bàn tay kia thì trắng, lại đeo vòng ngọc.",.5,'d',()=>PR('den',()=>{o2(540,760,700,'rgba(255,200,110,.25)');ban(290,760,1.25,PTHAM.skin,1);ban(800,760,1.25,['#ffeadf','#e0b4a4'],0);G(790,880,.62,0,()=>{O(0,0,200,56,null,48,'#1c6a4c');O(0,0,200,56,null,36,'#7fe0b0')});G(290,410,1,0,()=>{B(-170,-46,340,92,20,'#2f7a6e');T('TAY THẮM',0,3,48,'#fff')});if(Z.u>2.4)G(800,410,bk((Z.u-2.4)/.3)+.001,0,()=>{B(-170,-46,340,92,20,'#a02020');T('TAY AI?',0,3,48,'#fff')})}),'H@2.4'],
+["R","Bà vừa định nói, thì ông Lực đã đứng ngay sau lưng.",.4,'t',()=>{Z.S(bg('bosong'),()=>{luc(700,600,1.25,{...Z.o,m:'cold',lx:-.6,ly:.4});man(400,860,1.5,{...Z.o,m:'fear',lx:.9})},{z1:1.14});xam()},'H@e'],
+["L","Có phải cái Thắm không, bà?",.5,'d',()=>{S1('bosong','L',{m:'cold'},{z:1.18});xam()},''],
+["R","Ông ta hỏi, mà mặt không buồn. Ông ta chỉ đang chờ, một câu trả lời.",.5,'q',()=>{S1('bosong','L',{m:'smirk'},{z:1.26,s:2.05});xam()},'Q'],
+["B","Mẹ hiểu ngay. Phải chắc là con chết rồi, thì nó mới thôi đi tìm con.",.5,'d',()=>S2('nghiadia','B',{m:'sad'},'H',{m:'cry'}),''],
+["B","Đúng rồi. Con tôi đấy. Con ơi là con ơi!",.5,'s',()=>{S1('bosong','B',{m:'cry'},{z:1.16});xam()},''],
+["R","Bà khóc cho con nhà người khác, để giữ mạng cho con mình.",.6,'s',()=>PR('bantho',()=>man(540,1050,1.15,{...Z.o,m:'cry',ly:.4}),1.12),'H@e'],
+["H","Hôm làng đưa tang, con có về. Con đứng ở bên kia sông.",.45,'s',()=>{Z.S(bg('benkia'),()=>tham(540,760,1.6,{...op('H',{m:'cry',d:'xua',non:1},0)}));xam()},''],
+["B","Mẹ thấy chứ. Mẹ lắc đầu, là để bảo con, đi đi.",.45,'s',()=>{Z.S(bg('benkia'),()=>man(540+26*Math.sin(Z.t*4),740,1.75,{...op('B',{m:'cry'},0),r:.05*Math.sin(Z.t*4)}));xam()},''],
+["H","Con cứ tưởng, mẹ lắc đầu vì mẹ khóc.",.55,'s',()=>S1('nghiadia','H',{m:'cry'},{z:1.14}),''],
+["R","Hai mẹ con, giấu nhau cùng một chuyện, suốt bảy năm trời.",.5,'w',()=>S2('nghiadia','H',{m:'cry'},'B',{m:'cry'},{f:NDEN}),''],
+["B","Áo len con gửi cho cái Na, mẹ nhận ra từng mũi đan.",.5,'w',()=>S1('nghiadia','B',{m:'soft'},{f:NDEN}),''],
+["R","Rồi bà rút trong túi ra, một chiếc vòng ngọc. Bảy năm, bà không dám đưa ai xem.",.45,'d',()=>PR('nghiadia',()=>{o2(540,700,520,'rgba(120,240,180,.35)');vongngoc(540,690,1.3,.04*Math.sin(Z.t*2));hand(540,1200,1.2,0)}),'B@1.2'],
+["P","Vòng này, tôi mua cho cái Duyên, hôm nó đi lấy chồng.",.55,'s',()=>S1('nghiadia','P',{m:'sad',ly:.5},{f:NDEN}),''],
+["H","Vậy người nằm dưới này, là chị Duyên thật sao?",.5,'q',()=>S1('nghiadia','H',{m:'shock'},{z:1.18}),'H@e'],
+["R","Ông Thuần không khóc. Cũng không hề ngạc nhiên. Ông chỉ im lặng, nhìn ngôi mộ.",.6,'q',()=>Z.S(bg('nghiadia'),()=>{mo(770,1010,.95);thuan(330,760,1.35,{...Z.o,m:'cold',lx:.9,ly:.5});nlua(560,1200,.7,Z.t)},{z1:1.14}),'Q'],
+["B","Nhưng sao con lại về lúc này? Nguy hiểm lắm con ơi.",.4,'t',()=>S1('nghiadia','B',{m:'fear'}),''],
+["H","Con về vì cái này. Thiệp cưới của anh Tùng, với cái Lụa.",.45,'t',()=>Z.S(bg('nghiadia'),()=>{tham(330,760,1.45,{...op('H',{m:'cold'},.6)});thiep(810,860,.6,.06)}),'P'],
+["B","Thiệp nào? Nhà này, có ai cưới xin gì đâu!",.9,'q',()=>S1('nghiadia','B',{m:'shock'},{z:1.22,s:2}),'H@e'],
+["R","Vậy ai đã gửi tấm thiệp, để dụ chị về? Người chồng, hay kẻ thù?",3.4,'e',()=>END('AI GỬI TẤM THIỆP?','NGƯỜI CHỒNG','KẺ THÙ','TẬP 5: TẤM THIỆP GIẢ',E1('K','cold'),E2('L','smirk')),'']];

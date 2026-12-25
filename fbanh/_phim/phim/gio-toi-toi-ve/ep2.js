@@ -1,0 +1,26 @@
+let EPN=2;
+const KN={k:1,non:1};
+EP=[
+["R","Mẹ ruột nhìn thẳng mặt con gái. Rồi bảo, đuổi nó đi.",.45,'t',()=>{Z.S(bg('sanco'),()=>{man(300,740,1.45,{...Z.o,m:'angry',lx:.8});tham(790,820,1.4,{...Z.o,k:1,m:'cry',lx:-.7})});HK('MẸ NHÌN MẶT CON','RỒI ĐUỔI ĐI!')},'H'],
+["B","Người ăn xin thôi mà. Gói cho nó nắm xôi, rồi bảo nó đi đi.",.4,'t',()=>S1('sanco','B',{m:'cold'}),''],
+["N","Nhưng mà bà ơi, cô ấy giống mẹ cháu lắm.",.35,'s',()=>S1('sanco','N',{m:'sad',ly:-.5},{y:780,s:1.7}),''],
+["B","Mẹ cháu chết rồi. Vào nhà ngay.",.6,'d',()=>S2('sanco','B',{m:'angry'},'N',{m:'cry'}),'H@e'],
+["R","Thắm chết lặng. Mẹ không nhận ra chị. Hay là, mẹ không muốn nhận?",.5,'s',()=>S1('sanco','H',{k:1,m:'cry'},{z:1.18}),''],
+["R","Chị ôm gói xôi ra ngõ, thì nghe hai bà hàng xóm thì thầm.",.35,'d',()=>Z.S(bg('ngo'),()=>{tham(540,780,1.7,{...Z.o,...KN,m:'sad',ly:.4});goixoi(540,1170,1.1);for(const k of[-1,1])hand2(540+k*165,1220,.95,k*-.5)}),''],
+["G","Bảy năm rồi, mà bà ấy vẫn không cho bốc mộ con. Lạ nhỉ?",.45,'d',()=>Z.S(bg('ngo'),()=>{dan(330,790,1.45,{...Z.o,lx:.8,m:'n',o:Z.X('G')});dan2(760,810,1.4,{...Z.o,lx:-.8,m:'shock'})}),'M'],
+["R","Ở quê chị, mất chừng ba bốn năm, là gia đình sang cát. Riêng mộ chị, ai nhắc đến, bà Mận cũng gạt đi.",.5,'d',()=>PR('mongay',()=>{mo(540,900,1.35);if(Z.u>3.2)G(540,430,bk((Z.u-3.2)/.3)+.001,-.03,()=>{B(-385,-62,770,124,18,'#a02020',6,'#fff');T('7 NĂM KHÔNG BỐC MỘ',0,3,54,'#fff')})}),'H@3.2'],
+["H","Phải rồi. Vì người nằm dưới đó, đâu phải là tôi.",.5,'d',()=>S1('ngo','H',{...KN,m:'cold'},{z:1.16}),'H@e'],
+["H","Vậy thì, ai đang nằm trong mộ của tôi?",.6,'q',()=>S1('ngo','H',{...KN,m:'fear'},{z:1.22,s:2.05}),'Q'],
+["R","Một chiếc ô tô đen đỗ xịch trước cổng. Thắm vội nép vào sau bụi chuối.",.4,'t',()=>Z.S(bg('cong2'),()=>xeden(540-1100*(1-ez(Z.u/1.1)),1090,1.2,Z.u<1.1?Z.t:0)),'P C@1.2'],
+["R","Ông Lực. Chủ bãi cát lớn nhất vùng này. Năm nào cũng đến thắp hương cho chị.",.4,'t',()=>S1('cong2','L',{m:'smirk'},{f:()=>NH('CHỦ BÃI CÁT','#8a1a1c',.3,330)}),'H'],
+["L","Bà Mận này. Tuần sau tôi làm đường ra bến. Ngôi mộ ấy, phải dời.",.4,'t',()=>S2('sanco','L',{m:'smirk'},'B',{m:'cold'}),''],
+["B","Không ai được động vào mộ con tôi.",.4,'t',()=>S1('sanco','B',{m:'angry'},{z:1.16}),'H@e'],
+["L","Sao thế? Bà sợ người ta thấy cái gì, ở dưới đó à?",.6,'d',()=>S1('sanco','L',{m:'smirk'},{z:1.2,s:2}),'H@e'],
+["R","Nghe giọng nói ấy, hai bàn tay Thắm run lên bần bật.",.4,'d',()=>S1('ngo','H',{...KN,m:'fear',sweat:1},{f:()=>{for(const k of[-1,1])hand2(540+k*140+Math.sin(Z.t*45+k)*5,1240,1.05,k*-.35)}}),'Q'],
+["R","Chị đã nghe giọng này một lần. Đúng vào đêm đò chìm.",.6,'t',()=>{BG.song2(Z.t);taucat(700,780,.62,1);dona(300,1010,.5,.12*Math.sin(Z.t*2.4));if(Z.u<.18)flash(.8-Z.u*4)},'T R'],
+["R","Tối đó, chị mở gói xôi. Giữa nắm xôi, có một mẩu giấy gấp nhỏ.",.4,'q',()=>PR('nhangoi',()=>{G(540,900,1.7,0,()=>goixoi(0,0,1,1));const q=ez((Z.u-2)/.8);if(q>0)G(540,850-240*q,.25+.35*q,-.1,()=>maugiay(0,0,1,0,'','') )}),'B@2'],
+["R","Nét chữ của mẹ. Nửa đêm, ra mộ.",.6,'q',()=>PR('nhangoi',()=>{nlua(860,1060,.9,Z.t);maugiay(520,700,1.3,-.04,'Nửa đêm,','ra mộ.')}),'H@e'],
+["R","Mười hai giờ đêm. Thắm đi tới ngôi mộ, mang chính tên mình.",.45,'d',()=>PR('nghiadia',()=>{mo(540,980,1.3)},1.16),'X'],
+["R","Nhưng ở đó, đã có người ngồi chờ sẵn. Không phải mẹ chị.",.5,'d',()=>PR('nghiadia',()=>{mo(330,1010,.95);bong(780,800,.95);nlua(620,1180,.7,Z.t)},1.14),'H@e'],
+["P","Tôi biết. Thế nào rồi cô cũng về.",.8,'q',()=>PR('nghiadia',()=>{bong(540,760,1.75);nlua(850,1240,1.1,Z.t)},1.12),'H@e'],
+["R","Người ngồi bên mộ là ai? Là người giúp chị, hay là kẻ hại chị?",3.4,'e',()=>END('NGƯỜI ĐÓ LÀ AI?','NGƯỜI GIÚP','KẺ HẠI CHỊ','TẬP 3: ĐÊM ĐÒ CHÌM',()=>{nghien();bong(280,760,1.5)},()=>bong(800,760,1.5)),'']];

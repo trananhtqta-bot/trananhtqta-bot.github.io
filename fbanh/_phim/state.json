@@ -1,10 +1,39 @@
 {
  "ghi_chu": "phim_dang_lam = null thi mo phim moi. Tap da hen dang moi tinh vao da_lam.",
- "phim_dang_lam": null,
+ "phim_dang_lam": {
+  "ten": "Giỗ Tôi, Tôi Về",
+  "ma": "gio-toi-toi-ve",
+  "loai": "chuyện làng quê bí ẩn, gia đình",
+  "so_tap": 12,
+  "da_lam": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "tom": "Cô lái đò tưởng đã chết 7 năm về ăn giỗ của chính mình; ai nằm trong mộ mang tên chị"
+ },
  "da_xong": [
-  {"ten": "Một Phần Trăm Pin", "loai": "trùng sinh, gia đình, mẹ chồng nàng dâu", "so_tap": 10, "tom": "Hạ bị nhà chồng vu lấy 2 tỷ, tỉnh lại 30 ngày trước, điện thoại cũ báo trước tương lai, pin cạn dần"},
-  {"ten": "Cuộc gọi lúc 2 giờ 13", "loai": "phá án rùng rợn", "so_tap": 10, "tom": "Bé gái mất tích 20 năm gọi báo án, thám tử Khải, mâm cơm năm bát"},
-  {"ten": "Trùng Sinh", "loai": "trùng sinh, hôn nhân", "so_tap": 10, "tom": "Hạ An, Khôi, Vy: cốt truyện gần giống Một Phần Trăm Pin, KHÔNG đăng page này, không làm lại motip"}
+  {
+   "ten": "Một Phần Trăm Pin",
+   "loai": "trùng sinh, gia đình, mẹ chồng nàng dâu",
+   "so_tap": 10,
+   "tom": "Hạ bị nhà chồng vu lấy 2 tỷ, tỉnh lại 30 ngày trước, điện thoại cũ báo trước tương lai, pin cạn dần"
+  },
+  {
+   "ten": "Cuộc gọi lúc 2 giờ 13",
+   "loai": "phá án rùng rợn",
+   "so_tap": 10,
+   "tom": "Bé gái mất tích 20 năm gọi báo án, thám tử Khải, mâm cơm năm bát"
+  },
+  {
+   "ten": "Trùng Sinh",
+   "loai": "trùng sinh, hôn nhân",
+   "so_tap": 10,
+   "tom": "Hạ An, Khôi, Vy: cốt truyện gần giống Một Phần Trăm Pin, KHÔNG đăng page này, không làm lại motip"
+  }
  ],
- "ngay_da_lam": []
+ "ngay_da_lam": [
+  "2026-12-26"
+ ]
 }
