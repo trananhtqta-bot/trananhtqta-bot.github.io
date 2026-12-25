@@ -37,3 +37,7 @@ hẹn xong, bài đã hiện trong facebook_organic_list_scheduled_posts, và (n
 
 ## YouTube kênh Bè Gỗ (máy đăng riêng, chạy từ 25/12/2026)
 Sau khi đẩy mp4 Bè Gỗ lên repo và hẹn page, thêm một mục vào `fbanh/_youtube/hang_doi.json` (ma, kenh "be_go", file, tieu_de tối đa 100 ký tự, mo_ta, the, gio cùng giờ page dạng 2026-12-26T08:00:00+07:00, che_do "public") rồi push. GitHub tự tải lên và hẹn giờ, 1 phút sau xem `trang_thai.json` (loi phải rỗng) và `da_dang.json` (len_luc là giờ UTC). `ma` không được trùng. Không gỡ mp4 trước khi có trong da_dang. Khoá nằm trong GitHub Secrets, không in ra, không ghi vào file. Kênh "Thái Bình Video" là của phim, không đụng.
+
+Mỗi mục trong hang_doi.json thêm: `tom` (1 đến 2 câu, hiện trên web), `bia_giay` (giây nào lấy làm ảnh bìa, mặc định 3), `ma` dạng `bg-YYYYMMDD-HH` theo giờ lên page. Tiêu đề kiểu "Tên chuyện | Chủ đề người ta hay tìm". Mô tả chép khung của các mục có sẵn (link Bến Bè Gỗ, page, TikTok, ghi có dùng AI). `file` có thể là link raw GitHub theo commit cũ nếu mp4 đã gỡ. File đã có trong da_dang.json thì gỡ khỏi fbanh được.
+Đăng xong máy tự ghi video.json và ảnh bìa; mục Video trên web (thaibinh.shop/gocnho/xemvideo/, repo gocnho, thư mục xemvideo) tự hiện video mới đúng giờ, dựng lại lúc khoảng 8h19 và 20h19. Kênh mới (Tử Vi): thêm vào kenh.json của máy đăng; web đã có sẵn mục tu_vi. Mục này khác Xem phim (xemphim), không trộn.
+Khoá hiện chỉ có quyền đăng và đọc, không sửa được mô tả kênh hay video đã đăng.
