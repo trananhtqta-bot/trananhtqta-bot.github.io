@@ -133,7 +133,20 @@ def cho_web(tk, ds, xong):
     ra += [v for v in cu.values() if v["kenh"] not in tk]
     ghi("video.json", sorted(ra, key=lambda v: v["luc"], reverse=True))
 
-PHIM = "UC4gEiZWdeuO_AiNvc1kd6JQ"  # kênh Thái Bình Video, chỉ ĐỌC công khai, không đăng
+PHIM = "UC4gEiZWdeuO_AiNvc1kd6JQ"  # kênh Thái Bình Video
+def tap(t):
+    """Một Phần Trăm Pin - Tập 4: ... -> ("Một Phần Trăm Pin", 4)"""
+    m = re.match(r"(.+?) - Tập (\d+)", unicodedata.normalize("NFC", t)); return (m[1].strip(), int(m[2])) if m else None
+
+def vao_danh_sach(tk, vid, ds):
+    """Cho tập phim vào danh sách phát của phim, chưa có thì tạo. ds: {"ten":..., "mo_ta":...}"""
+    H = {"Authorization": "Bearer " + tk, "Content-Type": "application/json; charset=UTF-8"}; phim = ds["ten"].split(" | ")[0]
+    l = json.loads(goi(G_API + "/youtube/v3/playlists?part=snippet&maxResults=50&mine=true", headers=H)[2]).get("items", [])
+    i = next((x["id"] for x in l if x["snippet"]["title"].split(" | ")[0] == phim), None)
+    if not i: i = json.loads(goi(G_API + "/youtube/v3/playlists?part=snippet,status", json.dumps({"snippet": {"title": ds["ten"], "description": ds.get("mo_ta", ""), "defaultLanguage": "vi"}, "status": {"privacyStatus": "public"}}).encode(), H, "POST")[2])["id"]
+    goi(G_API + "/youtube/v3/playlistItems?part=snippet", json.dumps({"snippet": {"playlistId": i, "resourceId": {"kind": "youtube#video", "videoId": vid}}}).encode(), H, "POST")
+    return i
+
 def doc_phim(tk):
     """Ghi danh sách tập phim đang công khai cho trang Xem phim trên web tự điền."""
     H = {"Authorization": "Bearer " + tk}; vid = []; trang = ""
@@ -166,18 +179,28 @@ def main():
             if "youtube" not in nhat["kenh"][k]["quyen"]: nhat["loi"][k + "_trang_tri"] = "khoá chưa có quyền youtube nên chưa trang trí được kênh"; continue
             try: trang_tri(tk[k], k, kenh[k], nhat["kenh"][k]["id"])
             except Exception as e: nhat["loi"][k + "_trang_tri"] = str(e)
+    try:
+        if tk: doc_phim(next(iter(tk.values())))
+    except Exception as e: print("chưa đọc được kênh phim", e)
     # Kênh mới chỉ được đăng khoảng 10 video mỗi ngày: bài sắp tới giờ đi trước, bài bù đi sau (mới trước, cũ sau).
     luc = lambda v: dt.datetime.fromisoformat(v["gio"]).timestamp() if v.get("gio") else 0
     gio_nay = dt.datetime.now().timestamp(); het = set()
+    co_tap = {tap(t): i for i, t in doc("phim_yt.json", {}).get("video", []) if tap(t)}
     for v in sorted(ds, key=lambda v: (0, luc(v)) if luc(v) > gio_nay else (1, -luc(v))):
         m = v["ma"]
         if m in xong or v["kenh"] not in tk or v["kenh"] in het: continue
         if not dung(v["kenh"]) and v.get("che_do") != "private":
             nhat["loi"][m] = "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư"; continue
+        if v["kenh"] == "phim" and tap(v["tieu_de"]) in co_tap:  # anh đã tự đăng tập này
+            xong[m] = {"id": co_tap[tap(v["tieu_de"])], "link": "https://youtu.be/" + co_tap[tap(v["tieu_de"])], "che_do": "public", "len_luc": "", "ghi_chu": "đã có sẵn trên kênh"}; ghi("da_dang.json", xong); continue
         try: xong[m] = dang(tk[v["kenh"]], v); ghi("da_dang.json", xong); print("đã đăng", m, xong[m]["link"], xong[m]["che_do"], xong[m]["len_luc"])
         except Exception as e:
             if "uploadLimitExceeded" in str(e): het.add(v["kenh"]); nhat.setdefault("cho", {})[v["kenh"]] = "hết lượt đăng hôm nay, lần chạy sau đăng tiếp: " + ", ".join(x["ma"] for x in ds if x["kenh"] == v["kenh"] and x["ma"] not in xong); print("hết lượt", v["kenh"]); continue
             hong = True; nhat["loi"][m] = str(e); print("LỖI", m, e)
+            continue
+        if v.get("danh_sach"):
+            try: xong[m]["danh_sach"] = vao_danh_sach(tk[v["kenh"]], xong[m]["id"], v["danh_sach"]); ghi("da_dang.json", xong)
+            except Exception as e: nhat["loi"][m + "_danh_sach"] = str(e)
     try:
         if tk: doc_phim(next(iter(tk.values())))
     except Exception as e: print("chưa đọc được kênh phim", e)
