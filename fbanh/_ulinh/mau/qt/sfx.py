@@ -1,0 +1,15 @@
+whoosh(.4,2,.22);noise(*sc(1),200,900,.05,.5);boom(sc(2)[0]+.3,.4);boom(sc(3)[0]+.05,.55);whoosh(sc(3)[0]+.4,2,.2)
+cricket(*sc(5));boom(sc(5)[0]+.5,.45)
+a,b=sc(6)
+for i in range(18): thud(a+(b-a)*(.14+i*.037),.1,170)
+a,b=sc(7)
+for i in range(4): thud(a+.3+i*.36,.3,95)
+crackle(a+1.6,a+2.6,.05);whoosh(sc(8)[0]+.2,1.6,.2);noise(*sc(9),300,1200,.03,.6);whoosh(sc(9)[0]+.6,2.4,.16)
+a,b=sc(10)
+for i in range(7): add(mus,a+(b-a)*(.52+i*.03),pl(sca[i%7]+12,'bell'),.07)
+a,b=sc(11);x=a
+while x<b-.8: whoosh(x+.7,.7,.2);x+=1.9
+a=sc(12)[0];whoosh(a,.6,.25);thud(a+.55,.5,120);thud(a+2.1,.25,130);thud(a+2.4,.25,130);thud(a+2.7,.25,130)
+a=sc(13)[0];whoosh(a,.5,.25);thud(a+.5,.5,260);boom(a+.5,.2)
+boom(sc(14)[0]+.3,.35);whoosh(sc(14)[0]+.6,2,.18);bub(*sc(15),14,.035);crackle(*sc(16),.03);cricket(*sc(18));noise(*sc(18),300,1100,.025,.5)
+flute(sc(4)[0]+.2,74,2.6);flute(sc(9)[0]+.5,79,2.4);flute(sc(14)[0]+.6,70,2.6);flute(sc(17)[0]+.3,77,2.8);flute(sc(18)[0]+.2,72,3)
