@@ -1,9 +1,19 @@
 {
- "chay_luc": "2026-12-25T11:31:33+07:00",
+ "chay_luc": "2026-12-25T11:38:17+07:00",
  "kenh": {
   "be_go": {
    "id": "UCIO8oqQBSMHJq-s5nIW4eLg",
-   "ten": "Bè Gỗ Trên Sông"
+   "ten": "Bè Gỗ Trên Sông",
+   "tay_cam": "@begotrensong.thaibinh",
+   "mo_ta": "",
+   "tu_khoa": "",
+   "anh_bia": false,
+   "logo": "https://yt3.ggpht.com/eBMNwQCb7U_GYa0vhyuXb89SS7mOxek9o9wf_ElRIrhkotvn1wxh1G45fL8vastTpBSp9R-Psw=s240-c-k-c0x00ffffff-no-rj",
+   "so_video": "0",
+   "quyen": [
+    "youtube.readonly",
+    "youtube.upload"
+   ]
   }
  },
  "loi": {}
