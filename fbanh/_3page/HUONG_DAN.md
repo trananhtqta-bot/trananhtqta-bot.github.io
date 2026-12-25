@@ -31,3 +31,6 @@ bg3, bg4 cần ảnh a25/ của Mi, không có trong này: chỉ đọc để h�
 **Tử Vi** (giọng chị, 28 đến 36 giây). Xếp hạng 3 → 1 hoặc gây tò mò; chủ đề tâm linh, tiền, tình yêu; bỏ chuyện ai cũng biết. Hiện bóng hình dấu hỏi trước rồi mới lộ con giáp, phụ đề cũng chờ lúc lộ. Luân phiên con giáp cho đều. Khung, màu, cách bày KHÁC hẳn hôm trước. Không doạ, không hứa hẹn. Tránh trùng video phong thuỷ 9h. Bài viết: hạng, tuổi, năm sinh, một câu hỏi, "Xem lá số riêng: Zalo 0348 978 862." và "Theo quan niệm dân gian, mang tính tham khảo."
 **Nhà đất** (giọng anh, 35 đến 48 giây). Mở bằng câu đố hoặc tình huống, vẽ bằng code. Pháp lý, thuế phí phải tra nguồn mới, nói chừng mực, không bịa giá, không bịa tin bán. Kết 0974 074 069.
 Chung: chữ chạy theo lời, nhạc nền nhẹ. Bài viết chỉ hỏi tự nhiên, KHÔNG xin bình luận, tag, chia sẻ. Không dùng nhân vật có bản quyền, không dùng ảnh người thật.
+
+## Dọn chỗ (anh duyệt 24/12/2026)
+hẹn xong, bài đã hiện trong facebook_organic_list_scheduled_posts, và (nếu có TikTok) Buffer đã nhận bài thì git rm file mp4 đó luôn trong lần chạy này, không đợi 3 ngày. Facebook và Buffer giữ bản riêng (đã thử 25/12/2026: gỡ file trước giờ đăng, video vẫn lên đủ). Bài chưa hiện trong lịch thì giữ file. Chỉ gỡ file của chính page mình; file PTV do việc "TikTok phong thuỷ" lo. Chỉ file BGV-*-08h/20h, TVV-*, NDV-*.

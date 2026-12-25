@@ -8,6 +8,7 @@ Khác với phần cũ bên dưới:
 - Mỗi lần chạy làm CẢ 2 video cho NGÀY HÔM SAU (tên file BGV-YYYYMMDD-r11-xxxxxx.mp4 và -r14-).
 - Đăng bằng Windsor `facebook_organic_create_video_post`, LUÔN có `scheduled_publish_time` (11h = 04:00Z, 14h = 07:00Z). Quên là đăng ngay. Không dùng create_reel vì không hẹn giờ được.
 - Trước khi hẹn, xem `facebook_organic_list_scheduled_posts` của page: khung nào đã có bài thì bỏ qua.
+- Dọn chỗ (anh duyệt 24/12/2026): hẹn xong, bài đã hiện trong facebook_organic_list_scheduled_posts, và (nếu có TikTok) Buffer đã nhận bài thì git rm file mp4 đó luôn trong lần chạy này, không đợi 3 ngày. Facebook và Buffer giữ bản riêng (đã thử 25/12/2026: gỡ file trước giờ đăng, video vẫn lên đủ). Bài chưa hiện trong lịch thì giữ file. Chỉ gỡ file của chính page mình; file PTV do việc "TikTok phong thuỷ" lo. Chỉ file BGV-*-r11-* và BGV-*-r14-*.
 - Không dùng ảnh chân dung người thật (đã bỏ loại "nguoi"). Chủ đề cũng không trùng các video 8h, 20h.
 
 ---

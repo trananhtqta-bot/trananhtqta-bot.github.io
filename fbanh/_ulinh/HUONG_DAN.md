@@ -32,7 +32,7 @@ Chép cả thư mục này ra thư mục làm việc, ví dụ /home/claude/ul. 
 - Windsor.ai for Social Media: facebook_organic_list_scheduled_posts trước để không trùng khung giờ; facebook_organic_create_video_post LUÔN có scheduled_publish_time. 8h=01:00Z, 11h=04:00Z, 14h=07:00Z, 20h=13:00Z của ngày đăng. Thiếu giờ là đăng ngay: cấm.
 - Danh sách hẹn cập nhật chậm 2 đến 3 phút. Trống thì ĐỢI rồi xem lại, đừng hẹn lần hai.
 - Bài viết: 2 đến 4 câu ngắn gợi tò mò, không kể hết chuyện, một câu hỏi, 3 đến 5 hashtag có #tamlinh.
-- Dọn chỗ: file ULV-*.mp4 đã đăng quá 3 ngày thì git rm (chỉ file ULV, không đụng file page khác). Trang web chỉ chứa được khoảng 1 GB.
+- Dọn chỗ (anh duyệt 24/12/2026): hẹn xong, bài đã hiện trong facebook_organic_list_scheduled_posts, và (nếu có TikTok) Buffer đã nhận bài thì git rm file mp4 đó luôn trong lần chạy này, không đợi 3 ngày. Facebook và Buffer giữ bản riêng (đã thử 25/12/2026: gỡ file trước giờ đăng, video vẫn lên đủ). Bài chưa hiện trong lịch thì giữ file. Chỉ gỡ file của chính page mình; file PTV do việc "TikTok phong thuỷ" lo. Chỉ file ULV-*.mp4.
 - Cập nhật state.json rồi commit, push.
 
 ## Học từ số liệu
