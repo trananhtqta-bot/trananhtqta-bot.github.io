@@ -535,6 +535,36 @@
    "chu_de": "Nằm xuống rồi mà đầu vẫn lo việc ngày mai",
    "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261225-r14-l92gpq.mp4",
    "post_id": "1196465372781093"
+  },
+  {
+   "ngay": "2026-12-26",
+   "buoi": "11h",
+   "kieu": 3,
+   "anh": [
+    "fbanh/kho/bego_video/61a1ae527a.jpg",
+    "fbanh/kho/bego_video/89d87634eb.jpg",
+    "fbanh/kho/bego_video/ccbd46e106.jpg"
+   ],
+   "cta": 2,
+   "chu_de": "Cho bạn thân vay tiền rồi ngại, không dám nhắc",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261226-r11-h3v8dn.mp4",
+   "post_id": "1029434956904069",
+   "buffer_id": "6b2e26801444d0e1aa35d4ad"
+  },
+  {
+   "ngay": "2026-12-26",
+   "buoi": "14h",
+   "kieu": 0,
+   "anh": [
+    "fbanh/kho/bego_video/d9c1a0b37c.jpg",
+    "fbanh/kho/bego_video/12e2952a21.jpg",
+    "fbanh/kho/bego_video/76b821660c.jpg"
+   ],
+   "cta": 3,
+   "chu_de": "Dọn nhà cuối năm, món gì cũng tiếc không nỡ bỏ",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261226-r14-p6c2ut.mp4",
+   "post_id": "2143854462930390",
+   "buffer_id": "6b2e268120526577bb4252e6"
   }
  ],
  "chu_de_da_dung": [
@@ -549,7 +579,9 @@
   "Hứa với con rồi lần nào cũng khất",
   "Giúp người rồi buồn vì không ai ghi nhận",
   "Vợ chồng ngồi cạnh nhau mà mỗi người một điện thoại",
-  "Nằm xuống rồi mà đầu vẫn lo việc ngày mai"
+  "Nằm xuống rồi mà đầu vẫn lo việc ngày mai",
+  "Cho bạn thân vay tiền rồi ngại, không dám nhắc",
+  "Dọn nhà cuối năm, món gì cũng tiếc không nỡ bỏ"
  ],
- "cta_gan_nhat": 1
+ "cta_gan_nhat": 3
 }
