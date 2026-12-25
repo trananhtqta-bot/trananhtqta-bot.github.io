@@ -1,5 +1,5 @@
 {
- "chay_luc": "2026-12-25T12:09:53+07:00",
+ "chay_luc": "2026-12-25T12:24:07+07:00",
  "kenh": {
   "be_go": {
    "id": "UCIO8oqQBSMHJq-s5nIW4eLg",
@@ -14,10 +14,22 @@
     "youtube.readonly",
     "youtube.upload"
    ]
+  },
+  "tu_vi": {
+   "id": "UCW43vxw7R8vMwk0MtE273UA",
+   "ten": "Tử Vi Kinh Dịch Phong Thủy Trần Gia",
+   "tay_cam": "@tuvikinhdichphongthuytrangia",
+   "mo_ta": "",
+   "tu_khoa": "",
+   "anh_bia": false,
+   "logo": "https://yt3.ggpht.com/iufpeqRKiEG8pdZY7mpnqa2qO6t741L2YHPzmH31vWukN8hS-Q6IoovSW5Rg96YKeDtovKSwXw=s240-c-k-c0x00ffffff-no-rj",
+   "so_video": "0",
+   "quyen": [
+    "youtube"
+   ]
   }
  },
  "loi": {
-  "tu_vi": "chưa có khoá: YT_REFRESH_TUVI",
   "tong_hop": "chưa có khoá: YT_REFRESH_TONGHOP"
  }
 }
