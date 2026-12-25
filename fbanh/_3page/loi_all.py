@@ -163,11 +163,11 @@ V["bg6"]=("A",[
 V["bg7"]=("A",[
 ("mo","Lại có hàng giao tới. Kiện thứ tám, trong tháng này.","Lại có hàng giao tới. Kiện thứ 8 trong tháng này."),
 ("cau","Anh cau mày. Em mua gì mà lắm thế?",None),
-("bep","Chị không cãi. Chị lặng lẽ vào bếp, rửa nốt chồng bát.",None),
+("bep","Chị không cãi. Chị vào bếp, lặng lẽ rửa bát một mình.",None),
 ("don","Tối, chị nhờ anh xem hộ đơn hàng. Anh mở ra, kéo từ trên xuống.",None),
 ("don","Áo ấm cho mẹ anh. Giày cho con. Đai lưng, cho anh.",None),
 ("don","Tám đơn hàng. Không có đơn nào, cho chị.","8 đơn hàng. Không có đơn nào cho chị."),
-("vay","Dưới cùng, có một chiếc váy xanh. Nằm trong mục mua sau, đã hai trăm ngày.","Dưới cùng, có một chiếc váy xanh. Nằm trong mục Mua sau, đã 200 ngày."),
+("vay","Dưới cùng, là một chiếc váy xanh. Chị lưu lại để mua sau, đã hai trăm ngày.","Dưới cùng là một chiếc váy xanh. Chị lưu lại để mua sau, đã 200 ngày."),
 ("lung","Anh ngồi lặng. Cái đai lưng ấy, anh đang đeo trên người.",None),
 ("rua","Anh ra bếp, đứng rửa bát cạnh vợ. Mãi mới nói được một câu: anh xin lỗi.",None),
 ("ket","Hôm nay, bạn có thấy điều người nhà vẫn lặng lẽ làm cho mình không?",None)])
@@ -178,7 +178,7 @@ V["bg8"]=("A",[
 ("c2","Anh bấm lần nữa. Nhanh lên, bố không có thời gian.",None),
 ("c3","Bấm lần thứ ba. Lần này, là tiếng con gái thì thầm.",None),
 ("c3","Gấu đừng sợ. Bố chỉ mệt thôi.",None),
-("ngoi","Anh ngồi bệt xuống sàn, ôm con gấu rất lâu.",None),
+("ngoi","Anh ngồi xuống sàn nhà, ôm con gấu rất lâu.",None),
 ("giay","Sáng ra, con buộc dây giày mãi không xong. Con bé cuống lên, nhìn trộm bố.",None),
 ("giay2","Anh quỳ xuống bên con. Cứ từ từ thôi, bố chờ được.",None),
 ("toi","Tối ấy, gấu lại nhại. Cứ từ từ thôi, bố chờ được.",None),
