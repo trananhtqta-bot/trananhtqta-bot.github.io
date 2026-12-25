@@ -46,7 +46,18 @@ def slam(a):
     x=tt(.5);add(F(nz(x),60,1500)*np.exp(-x*18),a,.6);thump(a,.75,60);add(F(nz(x),80,700)*np.exp(-x*9),a+.12,.10,-.4)
 def low(a):
     x=tt(2.4);add((S(P*55*x)+S(P*58.3*x)+.5*S(P*82*x))*S(np.pi*x/2.4)**2,a,.08)
-fn=dict(press=press,cash=cash,pop=pop,horn=horn,whoosh=whoosh,boom=boom,tick=tick,chime=chime,step=step,paper=paper,ball=ball,musicbox=musicbox,whisper=whisper,creak=creak,slam=slam,low=low,thump=lambda a:thump(a,.42),thumpl=lambda a:(thump(a,.32),thump(a+.26,.2)))
+def clap(a):
+    for i in range(34):
+        x=tt(.05);add(F(nz(x),900,3800)*np.exp(-x*90),a+rs.rand()*1.5,.07*(.5+rs.rand()*.6),rs.rand()*1.4-.7)
+def knock(a):
+    for o in(0,.26,.52):
+        x=tt(.2);add((S(P*165*x)+.6*S(P*310*x))*np.exp(-x*38)+F(nz(x),200,1800)*np.exp(-x*90)*.5,a+o,.3)
+def ding(a):bell(a,1318,.09,1.3);bell(a+.32,1046,.09,1.3)
+def splash(a):
+    x=tt(.7);add(F(nz(x),700,5000)*np.minimum(1,x*60)*np.exp(-x*7),a,.08)
+def crowd(a):
+    x=tt(3.2);n=F(nz(x),250,1100);e=np.abs(F(nz(x),3,9))*4;add(n*np.minimum(1.5,e)*S(np.pi*x/3.2),a,.05)
+fn=dict(clap=clap,knock=knock,ding=ding,splash=splash,crowd=crowd,press=press,cash=cash,pop=pop,horn=horn,whoosh=whoosh,boom=boom,tick=tick,chime=chime,step=step,paper=paper,ball=ball,musicbox=musicbox,whisper=whisper,creak=creak,slam=slam,low=low,thump=lambda a:thump(a,.42),thumpl=lambda a:(thump(a,.32),thump(a+.26,.2)))
 for k,l in E.items():
     for a in l:fn[k](a)
 if M['RAIN']:

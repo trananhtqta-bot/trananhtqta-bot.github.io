@@ -1,0 +1,13 @@
+[["Bạn mua một bức tranh cũ, vẽ một cô gái ngồi quay lưng.","",0.5],
+["Người bán chỉ dặn một câu: đừng để cô ấy buồn.","",0.7],
+["Đêm đầu tiên, cô ấy hơi nghiêng đầu.","",0.8],
+["Đêm thứ hai, cô ấy đã quay nửa khuôn mặt.","",0.8],
+["Đêm thứ ba, cô ấy nhìn thẳng vào bạn.","",1.0],
+["Bạn úp bức tranh vào tường. Sáng ra, nó lại treo ngay ngắn.","",0.7],
+["Đêm thứ tư, cô ấy không nhìn bạn nữa.","",0.5],
+["Cô ấy nhìn ra phía sau lưng bạn.","",1.0],
+["Rồi cô ấy đưa một ngón tay lên môi. Suỵt.","Rồi cô ấy đưa một ngón tay lên môi: suỵt.",1.2],
+["Bạn từ từ quay lại. Sau lưng, là một bức tranh khác, to bằng cả bức tường.","Bạn từ từ quay lại. Sau lưng là một bức tranh khác, to bằng cả bức tường.",0.7],
+["Trong tranh là một đám đông, đang đứng ngắm bạn.","Trong tranh là một đám đông đang đứng ngắm bạn.",0.7],
+["Hoá ra, bạn mới là người ở trong tranh.","Hoá ra bạn mới là người ở trong tranh.",1.1],
+["Nếu là bạn, bạn đứng yên, hay bước ra ngoài?","Nếu là bạn, bạn đứng yên hay bước ra ngoài?",3.6]]
