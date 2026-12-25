@@ -216,3 +216,37 @@ NHÀ: nhà bình dân Việt Nam, phòng trẻ nhỏ, sàn gạch nâu, tường
 ẢNH 6: Buổi sáng, ở bậc cửa nhà, con gái ngồi cúi xuống lóng ngóng buộc dây giày thể thao trắng, mặt cuống, mắt lo lắng nhìn trộm lên. Phía sau là đôi chân và tay của bố đang đứng chờ, tay cầm chìa khoá xe.
 ẢNH 7: Cùng bậc cửa buổi sáng, nắng ấm, bố đã quỳ một gối xuống ngang tầm mắt con, mỉm cười hiền, hai tay để yên trên gối mình, chờ. Con gái tự buộc dây giày, nét mặt nhẹ nhõm, bắt đầu cười.
 ẢNH 8: Buổi tối, trên giường nhỏ, con gái ngồi giữa ôm gấu bông cười tươi, bố ngồi cạnh nghiêng đầu nghe con gấu, cũng cười, mắt hơi ướt. Đèn ngủ vàng ấm, rất bình yên."""
+
+# ---- 26/12/2026 Tử Vi 8h, 20h ----
+V["tv6"]=("C",[
+("mo","Ba con giáp, mất của rồi, của lại tìm về.","3 con giáp mất của rồi, của lại tìm về."),
+("h3","Hạng ba, tuổi Hợi. Cho vay thì nhiều, đòi thì ngại. Vậy mà hụt chỗ này, lại có chỗ khác bù vào.","Hạng 3, tuổi Hợi. Cho vay thì nhiều, đòi thì ngại. Vậy mà hụt chỗ này, lại có chỗ khác bù vào."),
+("h2","Hạng nhì, tuổi Tý. Mất một đồng là nhớ cả năm. Nên lần sau, giữ chắc hơn người ta.","Hạng 2, tuổi Tý. Mất một đồng là nhớ cả năm. Nên lần sau giữ chắc hơn người ta."),
+("h1","Hạng nhất, tuổi Thân. Trắng tay vẫn còn cái đầu. Ngã chỗ nào, là đứng lên từ chỗ ấy.","Hạng 1, tuổi Thân. Trắng tay vẫn còn cái đầu. Ngã chỗ nào là đứng lên từ chỗ ấy."),
+("dan","Của mất, thì còn làm lại được. Miễn là mình còn sức khoẻ.",None),
+("ket","Bạn đã lần nào mất của, rồi lại có chưa?",None)])
+V["tv7"]=("C",[
+("mo","Ba tuổi này, duyên thì đến muộn, mà cưới xong lại rất bền.","3 tuổi này duyên thì đến muộn, mà cưới xong lại rất bền."),
+("h3","Hạng ba, tuổi Ngọ. Hồi trẻ ham bay nhảy. Đến lúc chịu dừng chân, là dừng hẳn một nơi.","Hạng 3, tuổi Ngọ. Hồi trẻ ham bay nhảy. Đến lúc chịu dừng chân là dừng hẳn một nơi."),
+("h2","Hạng nhì, tuổi Mão. Ngoài mặt thì cười, trong lòng xét rất kỹ. Chậm gật đầu, nên ít khi hối hận.","Hạng 2, tuổi Mão. Ngoài mặt thì cười, trong lòng xét rất kỹ. Chậm gật đầu nên ít khi hối hận."),
+("h1","Hạng nhất, tuổi Dậu. Kén nhất, nên hay bị giục nhất. Vậy mà cưới rồi, lo cho nhà không ai bằng.","Hạng 1, tuổi Dậu. Kén nhất nên hay bị giục nhất. Vậy mà cưới rồi, lo cho nhà không ai bằng."),
+("dan","Duyên đến muộn một chút, còn hơn vội mà sai người.",None),
+("ket","Nhà bạn có ai đang bị giục cưới không?",None)])
+
+# ---- 26/12/2026 Nhà đất 8h (đất dư so với sổ), 20h (đất không đường vào) ----
+V["nd5"]=("A",[
+("mo","Sổ ghi một trăm mét. Đo thực tế, được một trăm linh tám. Tám mét thừa ra ấy, có phải của mình không?","Sổ ghi 100 mét. Đo thực tế được 108. 8 mét thừa ra ấy có phải của mình không?"),
+("yen","Nếu ranh đất vẫn y như lúc cấp sổ, hàng xóm không ai tranh chấp, thì khi cấp đổi sổ, sẽ tính theo số đo thực tế.",None),
+("lan","Còn nếu ranh đã xê dịch, lấn ra mương, lấn sang nhà bên, thì chỗ thừa ấy chưa chắc được công nhận.",None),
+("ban","Nên người bán đòi tính tiền cả phần thừa, thì khoan trả vội.",None),
+("do","Mời đơn vị đo đạc tới đo lại. Gọi nhà bên ra chỉ ranh, rồi cùng ký.",None),
+("do","Hỏi văn phòng đăng ký đất đai, phần thừa có vào sổ được không. Rồi hãy chốt giá.",None),
+CTA_ND])
+V["nd6"]=("A",[
+("mo","Mảnh đất vuông vắn, rẻ hơn hẳn xung quanh. Nhìn kỹ mà xem, nó thiếu một thứ.",None),
+("thieu","Nó không có đường vào. Bốn bề đều là đất nhà người ta.",None),
+("mieng","Người bán bảo: cứ đi nhờ, xưa nay vẫn thế. Nhưng nói miệng thì mai đổi chủ, là đổi ý.",None),
+("luat","Luật cho mình yêu cầu mở một lối đi hợp lý. Nhưng thường phải đền bù, còn rộng bao nhiêu, là do hai bên thoả thuận.",None),
+("giay","Nên trước khi đặt cọc, xin thoả thuận lối đi bằng giấy. Rồi đăng ký với văn phòng đăng ký đất đai.",None),
+("that","Có lối đi trên giấy, lúc ấy đất rẻ mới là rẻ thật.",None),
+CTA_ND])
