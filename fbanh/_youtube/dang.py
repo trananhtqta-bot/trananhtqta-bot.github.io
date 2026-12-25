@@ -30,13 +30,27 @@ def goi(url, data=None, headers=None, method=None, timeout=900):
             b = b[:300]
         raise RuntimeError(f"{e.code} {b}") from None
 
+def loai(x):
+    """Chỉ nói dán nhầm loại mã nào, không để lộ mã."""
+    if x.startswith("1//"): l = "đúng loại refresh token"
+    elif x.startswith("4/"): l = "đây là authorization code, không phải refresh token"
+    elif x.startswith("ya29"): l = "đây là access token, không phải refresh token"
+    elif x.startswith("GOCSPX"): l = "đây là client secret"
+    elif x.endswith("googleusercontent.com"): l = "đây là client id"
+    else: l = "không giống refresh token (phải bắt đầu bằng 1//)"
+    if any(c.isspace() for c in x): l += ", có khoảng trắng ở giữa"
+    if any(c in x for c in "\"',:{}"): l += ", dính dấu ngoặc kép hoặc dấu phẩy"
+    if x.startswith("1//") and len(x) < 60: l += ", nhưng ngắn quá, có thể chép thiếu"
+    return l
+
 def ve(kenh):
     bien = kenh["bi_mat"]; rt = os.environ.get(bien, "").strip()
     cid, cs = os.environ.get("YT_CLIENT_ID", "").strip(), os.environ.get("YT_CLIENT_SECRET", "").strip()
     thieu = [n for n, v in (("YT_CLIENT_ID", cid), ("YT_CLIENT_SECRET", cs), (bien, rt)) if not v]
     if thieu: raise LookupError("chưa có khoá: " + ", ".join(thieu))
     b = urllib.parse.urlencode(dict(client_id=cid, client_secret=cs, refresh_token=rt, grant_type="refresh_token")).encode()
-    return json.loads(goi(G_TOKEN, b, {"Content-Type": "application/x-www-form-urlencoded"})[2])["access_token"]
+    try: return json.loads(goi(G_TOKEN, b, {"Content-Type": "application/x-www-form-urlencoded"})[2])["access_token"]
+    except RuntimeError as e: raise RuntimeError(f"{e} | {bien}: {loai(rt)}") from None
 
 def hoi_kenh(tk):
     j = json.loads(goi(G_API + "/youtube/v3/channels?part=snippet&mine=true", headers={"Authorization": "Bearer " + tk})[2])
