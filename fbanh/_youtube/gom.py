@@ -14,7 +14,7 @@ def gio(k, s):
     if k == "PTV": return "0900"
     m = re.fullmatch(r"(\d{4})|(\d\d)h|r(\d\d)", s)
     if m: return m[1] or (m[2] or m[3]) + "00"
-    return {"s": "0800", "t": "2000"}.get(s)
+    return {"s": "0800", "s2": "0800", "t": "2000"}.get(s)
 def rut(bai):
     x = re.sub(r"\s+", " ", re.sub(r"[^\w\s.,;:!?…%/()\"“”'’–-]", "", bai.split("#")[0].split("\n")[0])).strip(); c = re.split(r"(?<=[.!?…])\s", x); t = c[0]
     for y in c[1:]:
