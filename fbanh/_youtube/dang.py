@@ -186,7 +186,7 @@ def main():
     luc = lambda v: dt.datetime.fromisoformat(v["gio"]).timestamp() if v.get("gio") else 0
     gio_nay = dt.datetime.now().timestamp(); het = set()
     co_tap = {tap(t): i for i, t in doc("phim_yt.json", {}).get("video", []) if tap(t)}
-    for v in sorted(ds, key=lambda v: (0, luc(v)) if luc(v) > gio_nay else (1, -luc(v))):
+    for v in sorted(ds, key=lambda v: (0, luc(v)) if luc(v) > gio_nay else (1, luc(v) if v["kenh"] == "phim" else -luc(v))):  # phim: tập nhỏ lên trước
         m = v["ma"]
         if m in xong or v["kenh"] not in tk or v["kenh"] in het: continue
         if not dung(v["kenh"]) and v.get("che_do") != "private":

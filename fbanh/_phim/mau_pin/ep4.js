@@ -1,0 +1,27 @@
+let EPN=4;PIN=[80,70,17];
+const THn=()=>{BG.vp(0);thi(540,620,1.35,{...Z.o,m:'smirk',ly:.6});B(230,1010,620,400,16,'#20242c',8,'#5a6470');B(250,1030,580,340,8,'#dff1fb');T('CHUYỂN KHOẢN',540,1100,52,'#1c2c78');T('2.000.000.000',540,1200,66,'#c8283c');B(400,1270,280,70,30,'#2f8a58');T('GỬI',540,1307,40,'#fff')};
+EP=[
+["R","Hạ trả ơn bằng cả tuổi trẻ. Nhưng, trả nhầm người.",.4,'s',()=>{Z.S(bg('bv'),()=>{kai(780,720,1.4,{...Z.o,m:'smirk',lx:-.6});min(220,640,1.1,{...Z.o,m:'sad',lx:.8});ha(480,900,1.4,{...Z.o,m:'soft',lx:.9})});HK('TRẢ ƠN BẰNG CẢ TUỔI TRẺ','NHẦM NGƯỜI!')},'H'],
+["R","Năm năm trước, mẹ nuôi của Hạ phải mổ gấp. Bốn mươi triệu.",.4,'s',()=>{S1('bv','H',{m:'cry',ly:.4});NH('CẦN 40 TRIỆU','#c8283c',1.8,1130)},''],
+["R","Nửa đêm, có người đóng đủ tiền, rồi lặng lẽ bỏ đi.",.35,'s',()=>PR('bv',()=>bong(540+Z.u*40,760,1.5-Z.u*.08,'rgba(40,60,90,.92)')),''],
+["N","Cậu ấy không để lại tên, chỉ bảo là bạn của em.",.35,'s',()=>S1('bv','N',{m:'soft'}),''],
+["R","Đúng lúc ấy, Khải ôm bó hoa bước vào.",.35,'s',()=>S1('bv','K',{m:'smile'},{y:640,f:()=>bouq(540,1180,2.4,0)}),''],
+["H","Là anh giúp mẹ em ạ?",.7,'q',()=>S1('bv','H',{m:'cry'}),''],
+["K","Ừ. Em đừng nghĩ ngợi.",.5,'q',()=>S1('bv','K',{m:Z.v>0?'smirk':'soft',lx:Z.u<.6?.9:0},{z:1.16}),''],
+["R","Một chữ ừ, lấy đi của chị năm năm.",.6,'s',()=>S1('phong','H',{m:'soft'},{z:1.14}),'H@e'],
+["R","Hạ chạy về hỏi mẹ Tám.",.3,'w',()=>S2('nt','H',{m:'sad'},'A',{m:'soft'}),''],
+["A","Thằng Minh đấy con. Nó bán cả cái xe máy để cứu mẹ.",.4,'w',()=>S1('nt','A',{m:'soft'}),''],
+["H","Sao mẹ không nói cho con?",.35,'w',()=>S1('nt','H',{m:'cry'}),''],
+["A","Lúc mẹ biết, con đã mặc áo cưới rồi.",.6,'s',()=>S1('nt','A',{m:'sad',ly:.4}),''],
+["R","Trời mưa. Hạ đứng trước hiên tiệm sửa máy.",.35,'s',()=>{S1('mua','H',{m:'sad',d:'wet'});rain(Z.t,90,.45)},'R'],
+["H","Anh Minh, sao ngày ấy anh không nói?",.4,'s',()=>{S2('mua','H',{m:'cry',d:'wet'},'M',{m:'sad'});rain(Z.t,80,.4)},'R'],
+["M","Nói ra thì em mang ơn. Anh không cần em mang ơn.",.6,'s',()=>{S1('mua','M',{m:'soft'},{z:1.14});rain(Z.t,60,.3)},'R'],
+["H","Em còn một việc chưa xong. Xong rồi, em sẽ quay lại trả lời anh.",.35,'s',()=>{S1('mua','H',{m:'soft',d:'wet'});rain(Z.t,60,.3)},'R'],
+["M","Ừ. Cần gì thì gọi anh. Máy móc gì anh cũng sửa được.",.5,'s',()=>{S1('mua','M',{m:'smile'});rain(Z.t,60,.3)},'R'],
+["R","Đêm ấy, điện thoại báo tiếp. Thịnh, đang ngồi trước máy tính của Hạ.",.4,'d',()=>DTA(THn,{p:Z.u>.6?70:80}),'V H@1.6'],
+["R","Hai tỷ. Cái bẫy đã giết chị ở kiếp trước, lại sắp giăng ra.",.4,'t',()=>S1('vp','H',{m:'fear'}),''],
+["R","Trong phòng có một chiếc camera. Nhưng nó đã hỏng từ lâu.",.4,'t',()=>PR('vp',()=>cam(540,700,2,0,Z.t)),''],
+["H","Anh Minh ơi, tối nay sửa giúp em một chiếc camera.",.6,'t',()=>S1('vp','H',{m:'cold'},{f:()=>G(750,800,.42,.15,()=>B(-120,-230,240,460,40,'#15151d',8,'#3b3b4a'))}),''],
+["R","Các bạn hỏi, vì sao tôi biết rõ chuyện này đến thế?",.6,'q',()=>PR('vp',()=>{cam(540,700,2,Z.v>.1,Z.t)},1.2),'D@e.1'],
+["M","Vì người sửa camera đêm ấy, chính là tôi.",1,'w',()=>{S1('vp','M',{m:'smile'},{z:1.16,f:()=>{B(110,900,30,1200,6,'#c9a066');B(940,900,30,1200,6,'#c9a066');for(let k=0;k<4;k++)B(110,1500+k*140,860,24,6,'#c9a066')}});NH('NGƯỜI KỂ CHUYỆN','#2f6fae',.2)},'H@.1 B@.3'],
+["R","Theo bạn, Hạ nên tha cho Khải, hay bắt anh ta trả giá?",3.4,'e',()=>END('KHẢI ĐÁNG BỊ GÌ?','THA','TRẢ GIÁ','TẬP 5: CÁI BẪY 2 TỶ',E1('H','soft'),E2('K','fear')),'']];

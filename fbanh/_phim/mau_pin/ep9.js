@@ -1,0 +1,27 @@
+let EPN=9;PIN=[10,1,21];
+const ch=()=>{BG.toi(Z.t);grade('#ffb0c8',.35)};
+EP=[
+["R","Hắn cầm chữ ký của cha. Nhưng lúc ấy, tim cha đã ngừng đập.",.4,'t',()=>{Z.S(bg('ht'),()=>{thi(330,740,1.45,{...Z.o,m:'smirk'});giay(770,820,.62,.08,'CHUYỂN NHƯỢNG',['TOÀN BỘ CÔNG TY'],1)});HK('CHA ĐANG NGỪNG TIM','SAO KÝ ĐƯỢC GIẤY?')},'H'],
+["R","Đêm sinh nhật Vân, Khải mở cửa bằng chìa khóa riêng.",.35,'d',()=>S1(ch,'K',{m:'smile'},{y:640,f:()=>banh(540,1200,1.5,0)}),'K@.6'],
+["Y","Anh Khải thì được cái gì? Em lấy anh ta, chỉ vì tiệm hoa thôi.",.5,'d',()=>S2(ch,'Y',{m:'smirk'},'T',{m:'smirk'}),''],
+["R","Chiếc bánh, rơi xuống sàn.",.7,'q',()=>PR(ch,()=>{const q=cl(Z.u/.5);if(q<1)banh(540,500+800*q*q,1.6,0);else banh(540,1290,1.7,1)}),'H@.5'],
+["R","Anh ta từng lừa Hạ, bằng tờ giấy kết hôn. Nay, chính tờ giấy ấy lừa lại anh ta.",.6,'s',()=>{S1(ch,'K',{m:'cry'},{z:1.16});NH('NHÂN QUẢ','#6a2f8a',2.6)},'H@2.6'],
+["R","Trời vừa sáng, Khải đến tìm Hạ.",.3,'d',()=>S2('nt','H',{m:'cold'},'K',{m:'sad'}),''],
+["K","Anh không xin em tha thứ. Ba bị nhốt ở nhà vườn ngoại ô. Em cứu ba đi.",.5,'t',()=>S1('nt','K',{m:'cry'}),''],
+["R","Sáng đó, Thịnh đứng trước cả công ty.",.3,'t',()=>{S1('ht','T',{m:'smirk'},{y:760,s:1.5});BG.khach()},'M'],
+["T","Ba tôi không còn minh mẫn. Ông đã ký, giao toàn bộ công ty cho tôi!",.4,'t',()=>S1('ht','T',{m:'smirk'},{f:()=>giay(850,900,.42,.12,'CHUYỂN NHƯỢNG',[],1)}),''],
+["Y","Bảo vệ đâu? Ai cho con bán xôi vào đây?",.4,'t',()=>S1('ht','Y',{m:'angry'}),''],
+["H","Tôi vào nhà mình. Cần ai cho?",.7,'t',()=>S1('ht','H',{m:'cold'},{z:1.18}),'H'],
+["R","Hạ cầm tờ giấy lên, soi dưới ánh đèn.",.3,'t',()=>PR('ht',()=>{giay(540,760,1.2,-.03,'CHUYỂN NHƯỢNG',['KÝ LÚC: 21 GIỜ 30','NGÀY 8 THÁNG 7'],1)}),'H'],
+["H","Chín rưỡi tối, ngày mùng tám. Giờ đó ba đang ngừng tim, tôi là người cấp cứu cho ba.",.6,'t',()=>S1('ht','H',{m:'angry'}),'H@e'],
+["H","Anh Thịnh. Ba ký, bằng tay nào?",.8,'q',()=>S2('ht','H',{m:'cold'},'T',{m:'fear',sweat:1}),'Q'],
+["T","Mày có bằng chứng gì? Ông ấy đâu mà làm chứng?",.5,'t',()=>S1('ht','T',{m:'angry',sweat:1}),''],
+["P","Ba ở đây.",.8,'h',()=>{Z.S(bg('den'),()=>{const q=ez(Z.u/.6);B(540-330*q,120,660*q,1300,0,'#fff6d8');o2(540,700,760*q,'rgba(255,246,210,.8)');ngh(540,760,1.6,op('P',{m:'cold'}));ha(180,860,1.1,{...Z.o,m:'smile',lx:.6});min(910,800,1.15,{...Z.o,m:'smile',lx:-.6})})},'H B@.2'],
+["R","Cả hội trường đứng bật dậy.",.4,'h',()=>{S1('ht','T',{m:'shock'},{z:1.2});BG.khach()},'M'],
+["P","Ba gọi con mười ba cuộc, Thịnh à. Con đứng ngay ngoài cửa.",.6,'s',()=>S1('ht','P',{m:'cry'}),''],
+["P","Giới thiệu với mọi người. Đây là Hạ, con gái ông Lâm. Một nửa công ty này, là của nó.",.5,'h',()=>{S2('ht','P',{m:'smile'},'H',{m:'smile'});gold(Z.t,24);NH('CÔ CHỦ THẬT SỰ','#b8862c',2.6,430)},'B@2.6'],
+["Y","Nó, nó là cô chủ sao?",.7,'h',()=>S1('ht','Y',{m:'shock',sweat:1}),'G@e.1'],
+["R","Ngoài cổng, còi xe công an vang lên. Thịnh lao ra cửa sau.",.5,'t',()=>{Z.S(bg('hl'),()=>thi(540+Z.u*70,760-Math.abs(Math.sin(Z.t*9))*26,1.6-.12*Z.u,{...Z.o,m:'fear',lx:.9,sweat:1}));grade(Math.sin(Z.t*9)>0?'#ff9090':'#90a8ff',.45)},'S'],
+["R","Tưởng đã xong. Nhưng điện thoại lại rung. Còn đúng, một phần trăm.",.4,'d',()=>PR('th',()=>G(540,720,1,Math.sin(Z.t*60)*(Z.u>1&&Z.u<2?.03:0),()=>dt(0,0,1.15,0,1,()=>{pinI(0,-60,2.2,Z.u>1.6?1:10);T(Z.u>1.6?'1%':'10%',0,110,150,'#ff5a5a')}))),'V@1 H@1.6'],
+["R","Trong ảnh, là ngã tư đêm mưa. Một chiếc xe tải. Và, chín giờ bốn mươi bảy phút.",.9,'d',()=>DTA(()=>{BG.nga(0);taixe(.95,0);T('21:47',540,330,220,'#ff5a5a')},{p:1}),'H@e'],
+["R","Vụ tai nạn ở kiếp trước, vẫn còn ở phía trước. Lần này, ai sẽ gặp nạn?",3.4,'e',()=>END('AI SẼ GẶP NẠN?','HẠ','THỊNH','TẬP 10: TẬP CUỐI',E1('H','fear'),E2('T','fear')),'']];

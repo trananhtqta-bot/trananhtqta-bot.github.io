@@ -1,0 +1,26 @@
+let EPN=2;PIN=[100,90,16];
+const cua=()=>{BG.den();vy(540,820,1.5,{...Z.o,m:'n'})};
+EP=[
+["R","Kiếp trước, Hạ quỳ xin lỗi vì một chiếc lọ chị không hề làm vỡ.",.4,'t',()=>{S1('nha','H',{m:'cry',ly:.5},{y:640,s:1.6,f:()=>manh(540,1330,1.6)});HK('KIẾP TRƯỚC TÔI QUỲ','KIẾP NÀY TÔI NGỒI!')},'G'],
+["P","Con làm sao thế? Nhìn ba như nhìn thấy ma.",.35,'w',()=>S1('san','P',{m:'smile'}),''],
+["H","Dạ không. Con mừng quá thôi ạ!",.5,'w',()=>S1('san','H',{m:Z.v>0?'smile':'cry',d:'ngu'}),''],
+["R","Chị muốn nói hết. Nhưng nói ra, ai mà tin?",.4,'w',()=>S2('san','H',{m:'sad',d:'ngu'},'P',{m:'smile'}),''],
+["R","Hôm nay nhà có giỗ. Và chị nhớ rõ, sắp có chuyện gì.",.9,'t',()=>PR('nha',()=>{B(-60,1080,1200,60,20,'#8a5a34');lo(540,860,1.35);if(Z.v>.1)G(850,700,1.3,-.5,()=>{B(-46,60,92,500,30,'#ee86a6');B(-50,-60,100,150,40,'#ffe0cd',3,'#b87c64')})},1.2),'G@e'],
+["Y","Trời ơi Hạ! Sao mày làm vỡ lọ cổ của bà nội?",.35,'t',()=>S1('nha','Y',{m:'shock',d:'pink'},{f:()=>manh(540,1420,1.2)}),''],
+["B","Quỳ xuống! Xin lỗi tổ tiên ngay!",.5,'t',()=>S1('nha','B',{m:'angry'}),'H'],
+["R","Kiếp trước chị đã quỳ. Kiếp này, chị kéo ghế ngồi xuống.",.45,'t',()=>{S1('nha','H',{m:'cold'},{z:1.18});NH('KHÔNG QUỲ!','#2f8a58',1.6)},''],
+["H","Con bưng mâm, hai tay đều bận. Vậy con làm vỡ bằng gì ạ?",.5,'t',()=>S2('nha','H',{m:'cold'},'B',{m:Z.v>-.8?'shock':'angry'}),''],
+["R","Cả nhà im phăng phắc. Hạ cầm tay Vân, giơ lên cao.",.35,'q',()=>S2('nha','H',{m:'cold'},'Y',{m:'fear',d:'pink'}),''],
+["H","Lắc tay của mày, còn dính men gốm kìa Vân.",.4,'t',()=>PR('nha',()=>{G(540,900,1.9,-.15,()=>{B(-70,30,140,700,50,'#ffe0cd',3,'#b87c64');tay(0,-60,.86,0);G(0,110,1,0,()=>{O(0,0,100,34,null,18,'#d9a52c');O(0,0,100,34,null,8,'#ffe58a');G(34,34,1,.4,()=>D('M-26-14L20-24 30 12-6 28Z','#5fc0a4',4,'#1f5546'));star4(40,24,20+10*Math.sin(Z.t*7),'#fff')})})}),'H B@.6'],
+["Y","Tao, tao chỉ lỡ tay thôi mà!",.35,'t',()=>S1('nha','Y',{m:'fear',d:'pink',sweat:1}),''],
+["H","Lỡ tay thì xin lỗi đi. Mẹ vẫn dạy con thế, đúng không mẹ?",.4,'h',()=>S1('nha','H',{m:Z.v>-1.4?'smirk':'cold',lx:Z.v>-1.4?.8:0}),''],
+["R","Khách khứa xì xào. Bà Lệ tím mặt, không nói được câu nào.",.5,'h',()=>{S1('nha','B',{m:'angry',sweat:1},{z:1.15});BG.khach()},'M'],
+["R","Chiều đó, chiếc điện thoại cũ bỗng rung lên.",.4,'d',()=>{S1('bep','H',{m:'shock',ly:.6},{y:640,f:()=>G(540+Math.sin(Z.t*60)*5,1210,.5,0,()=>dt(0,0,1,0,1))})},'V@.8'],
+["R","Nó hiện một tấm ảnh. Túi của Vân, và một tờ giấy kết hôn.",.4,'d',()=>DTA(()=>{BG.kt(0);G(540,900,1.6,-.1,()=>{cert(60,-230,.42,.15,0,0);D('M-120-150C-120-330 120-330 120-150',null,22,'#6a0f22');D('M-200-150H200L230 190H-230Z',lg(0,-150,0,190,'#c4203a','#7a0f22'),5,'#3a0510')})}),'H'],
+["R","Pin tụt xuống chín mươi. Cắm sạc thế nào, cũng không vào.",.35,'d',()=>PR('bep',()=>dt(540,740,1.1,0,1,()=>{pinI(0,-60,2.2,Z.u>1?90:100);T(Z.u>1?'90%':'100%',0,110,120,'#58e08a')})),'D@1'],
+["R","Mỗi lần báo trước tương lai, nó lại cạn đi một ít.",.5,'d',()=>S1('bep','H',{m:'sad',ly:.4}),''],
+["R","Tối hôm ấy, Hạ hỏi chồng một câu rất nhẹ.",.3,'q',()=>S2('com','H',{m:'soft'},'K',{m:'n'},{f:()=>batv(765,1370,.8)}),''],
+["H","Mình cưới hai năm rồi, mai ra phường đăng ký nhé anh?",.4,'q',()=>S1('com','H',{m:'smile'},{z:1.14}),''],
+["R","Bát cơm trên tay Khải, rơi xuống.",.9,'q',()=>{S1('com','K',{m:'shock'},{y:640,f:()=>{const q=Math.max(0,Z.v+.25);if(q<.3)batv(540,1220+q*q*4200,1,q*3);else{for(let i=0;i<9;i++)G(540+Math.cos(i*.7)*(120+i*16),1590+Math.sin(i*.7)*44,1,i,()=>D('M-40-16L30-34 44 20-10 34Z','#eef3fb',4,'#8a9ab0'));O(540,1600,120,26,'#fffdf2')}}})},'G@e.05'],
+["K","Đăng, đăng ký làm gì hả em?",.6,'q',()=>S1('com','K',{m:'fear',sweat:1,lx:.7}),'H'],
+["R","Chồng tử tế, sao lại sợ tờ giấy kết hôn? Theo bạn, Hạ nên hỏi thẳng, hay gài bẫy?",3.4,'e',()=>END('HẠ NÊN LÀM GÌ?','HỎI THẲNG','GÀI BẪY','TẬP 3: GIẤY KẾT HÔN',E1('H','sad'),E2('H','smirk')),'']];
