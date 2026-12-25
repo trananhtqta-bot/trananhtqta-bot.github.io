@@ -4,6 +4,7 @@
   "kenh": "be_go",
   "ten": "Chiếc xe tạt đầu",
   "tom": "Anh bám theo để nói cho ra nhẽ. Tới cổng bệnh viện, anh mới hiểu. Bạn đang giận điều mình thấy, hay điều mình nghĩ ra?",
+  "bia": "bia/PHW6jhTdKxg.jpg",
   "luc": "2026-12-26T13:00:00Z",
   "giay": 44
  },
@@ -12,6 +13,7 @@
   "kenh": "be_go",
   "ten": "Ba cuộc gọi nhỡ của mẹ",
   "tom": "Mẹ gõ một dòng: con ăn cơm chưa? Rồi lại xoá đi, sợ làm phiền con. Hôm nay, bạn gọi về nhà chưa?",
+  "bia": "bia/HGdJkxemuwI.jpg",
   "luc": "2026-12-26T01:00:00Z",
   "giay": 42
  },
@@ -20,47 +22,53 @@
   "kenh": "be_go",
   "ten": "Cãi thắng rồi, sao vẫn thấy buồn? | Chuyện gia đình",
   "tom": "Cãi nhau với người nhà, thắng mười câu, mất một bữa cơm. Có khi người ta không cần mình đúng. Người ta cần mình nghe.",
+  "bia": "bia/qNwCAKShexA.jpg",
   "luc": "2026-12-25T13:00:00Z",
-  "giay": 0
- },
- {
-  "id": "d6LbDb1UXM8",
-  "kenh": "be_go",
-  "ten": "Món quà nặng nhất đêm Noel | Con chỉ cần bố về nhà",
-  "tom": "Con hỏi bố về chưa, chứ đâu có hỏi quà đâu. Có những hôm mình mang về đủ thứ, chỉ quên mang mình về.",
-  "luc": "2026-12-25T04:39:51Z",
-  "giay": 0
- },
- {
-  "id": "CdUrVOEF8Fs",
-  "kenh": "be_go",
-  "ten": "Nắm muối và dòng sông | Phật dạy cách buông lỗi cũ",
-  "tom": "Lỗi cũ như nắm muối. Lòng hẹp như chén nước thì mặn cả đời. Không ai lấy lại được nắm muối đã tan, nhưng ai cũng có thể làm lòng mình rộng thêm.",
-  "luc": "2026-12-25T04:39:49Z",
-  "giay": 0
- },
- {
-  "id": "WytOcV4mFnA",
-  "kenh": "be_go",
-  "ten": "Kiện hàng mang tên cơn giận | Phật dạy khi bị mắng",
-  "tom": "Người ta trao cho mình cơn giận. Nhận hay không là ở mình. Hôm nay bạn có lỡ ký nhận điều gì không phải của mình?",
-  "luc": "2026-12-25T04:39:47Z",
-  "giay": 0
- },
- {
-  "id": "u7ix-PQ295g",
-  "kenh": "be_go",
-  "ten": "Trước khi bấm gửi tin nhắn giận | Chuyện vợ chồng",
-  "tom": "Có những tin nhắn gõ mất năm giây, xin lỗi mất cả tuần. Trước khi bấm gửi, thở một hơi. Biết đâu người ấy đang dắt xe dưới mưa.",
-  "luc": "2026-12-25T04:39:45Z",
-  "giay": 0
+  "giay": 51
  },
  {
   "id": "t3ixNsKOHk8",
   "kenh": "be_go",
   "ten": "Ba giây trước khi quát con | Chánh niệm khi nóng giận",
   "tom": "Cái cốc vỡ mất chưa đầy một giây. Câu mình quát ra, con có thể nhớ rất lâu. Ở giữa hai điều ấy có một khe hở, vừa đủ cho một hơi thở.",
-  "luc": "2026-12-25T04:39:43Z",
-  "giay": 0
+  "bia": "bia/t3ixNsKOHk8.jpg",
+  "luc": "2026-12-25T04:40:36Z",
+  "giay": 89
+ },
+ {
+  "id": "WytOcV4mFnA",
+  "kenh": "be_go",
+  "ten": "Kiện hàng mang tên cơn giận | Phật dạy khi bị mắng",
+  "tom": "Người ta trao cho mình cơn giận. Nhận hay không là ở mình. Hôm nay bạn có lỡ ký nhận điều gì không phải của mình?",
+  "bia": "bia/WytOcV4mFnA.jpg",
+  "luc": "2026-12-25T04:40:16Z",
+  "giay": 60
+ },
+ {
+  "id": "d6LbDb1UXM8",
+  "kenh": "be_go",
+  "ten": "Món quà nặng nhất đêm Noel | Con chỉ cần bố về nhà",
+  "tom": "Con hỏi bố về chưa, chứ đâu có hỏi quà đâu. Có những hôm mình mang về đủ thứ, chỉ quên mang mình về.",
+  "bia": "bia/d6LbDb1UXM8.jpg",
+  "luc": "2026-12-25T04:40:13Z",
+  "giay": 47
+ },
+ {
+  "id": "u7ix-PQ295g",
+  "kenh": "be_go",
+  "ten": "Trước khi bấm gửi tin nhắn giận | Chuyện vợ chồng",
+  "tom": "Có những tin nhắn gõ mất năm giây, xin lỗi mất cả tuần. Trước khi bấm gửi, thở một hơi. Biết đâu người ấy đang dắt xe dưới mưa.",
+  "bia": "bia/u7ix-PQ295g.jpg",
+  "luc": "2026-12-25T04:40:09Z",
+  "giay": 91
+ },
+ {
+  "id": "CdUrVOEF8Fs",
+  "kenh": "be_go",
+  "ten": "Nắm muối và dòng sông | Phật dạy cách buông lỗi cũ",
+  "tom": "Lỗi cũ như nắm muối. Lòng hẹp như chén nước thì mặn cả đời. Không ai lấy lại được nắm muối đã tan, nhưng ai cũng có thể làm lòng mình rộng thêm.",
+  "bia": "bia/CdUrVOEF8Fs.jpg",
+  "luc": "2026-12-25T04:40:09Z",
+  "giay": 55
  }
 ]
