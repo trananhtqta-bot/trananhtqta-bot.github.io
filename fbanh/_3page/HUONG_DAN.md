@@ -1,5 +1,6 @@
 # Video 8h và 20h cho 3 page: Bè Gỗ, Tử Vi, Nhà đất [Lumy]
 Anh Trần Anh chốt 22:08 ngày 24/12/2026: không cần anh duyệt nữa, có lỗi mới nhắn. Mỗi page 2 video/ngày.
+Sáng 25/12 anh chốt thêm: Bè Gỗ để anh nhờ Mi vẽ ảnh, Lumy dựng ở cuộc chat riêng. Việc tự chạy hằng ngày chỉ làm Tử Vi và Nhà đất.
 
 ## Số hiệu
 | Page | id Facebook | TikTok (Buffer) | giờ TikTok |
