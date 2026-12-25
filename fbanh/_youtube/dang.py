@@ -61,10 +61,10 @@ def ve(kenh):
     except RuntimeError as e: raise RuntimeError(f"{e} | {bien}: {loai(goc)}") from None
 
 def hoi_kenh(tk):
-    j = json.loads(goi(G_API + "/youtube/v3/channels?part=snippet,brandingSettings,statistics&mine=true", headers={"Authorization": "Bearer " + tk})[2])
+    j = json.loads(goi(G_API + "/youtube/v3/channels?part=snippet,brandingSettings,statistics,status&mine=true", headers={"Authorization": "Bearer " + tk})[2])
     if not j.get("items"): raise RuntimeError("tài khoản này không có kênh YouTube")
     i = j["items"][0]; s = i["snippet"]; b = i.get("brandingSettings", {})
-    return {"id": i["id"], "ten": s["title"], "tay_cam": s.get("customUrl", ""), "mo_ta": s.get("description", ""), "tu_khoa": b.get("channel", {}).get("keywords", ""), "anh_bia": bool(b.get("image", {}).get("bannerExternalUrl")), "logo": s.get("thumbnails", {}).get("medium", {}).get("url", ""), "so_video": i.get("statistics", {}).get("videoCount", ""), "quyen": quyen(tk)}
+    return {"id": i["id"], "ten": s["title"], "tay_cam": s.get("customUrl", ""), "mo_ta": s.get("description", ""), "tu_khoa": b.get("channel", {}).get("keywords", ""), "anh_bia": bool(b.get("image", {}).get("bannerExternalUrl")), "logo": s.get("thumbnails", {}).get("medium", {}).get("url", ""), "so_video": i.get("statistics", {}).get("videoCount", ""), "xac_minh": i.get("status", {}).get("longUploadsStatus", ""), "quyen": quyen(tk)}
 
 def quyen(tk):
     """Khoá được phép làm gì (chỉ tên quyền, không phải mã)."""
