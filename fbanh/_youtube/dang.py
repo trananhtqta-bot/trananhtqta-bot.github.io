@@ -1,0 +1,86 @@
+#!/usr/bin/env python3
+"""Máy đăng YouTube của anh Trần Anh [Lumy]. Đọc hang_doi.json, đăng cái nào chưa có trong da_dang.json.
+Khoá chỉ nằm ở GitHub Secrets, không ghi vào file, không in ra."""
+import json, os, sys, tempfile, datetime as dt, urllib.request, urllib.parse, urllib.error
+D = os.path.dirname(os.path.abspath(__file__))
+G_TOKEN = os.environ.get("G_TOKEN", "https://oauth2.googleapis.com/token")
+G_API = os.environ.get("G_API", "https://www.googleapis.com")
+KHO = os.environ.get("KHO", "https://raw.githubusercontent.com/trananhtqta-bot/trananhtqta-bot.github.io/" + os.environ.get("GITHUB_SHA", "main") + "/")
+KEEP = 5 * 1024 * 1024 * 1024
+
+def doc(p, md):
+    p = os.path.join(D, p)
+    return json.load(open(p, encoding="utf-8")) if os.path.exists(p) else md
+
+def ghi(p, x):
+    json.dump(x, open(os.path.join(D, p), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+def goi(url, data=None, headers=None, method=None, timeout=900):
+    r = urllib.request.Request(url, data=data, headers=headers or {}, method=method)
+    try:
+        with urllib.request.urlopen(r, timeout=timeout) as f:
+            return f.status, dict(f.headers), f.read()
+    except urllib.error.HTTPError as e:
+        b = e.read().decode("utf-8", "replace")
+        try:
+            j = json.loads(b); er = j.get("error")
+            b = er if isinstance(er, str) else (er.get("errors", [{}])[0].get("reason", "") + ": " + er.get("message", ""))
+            if isinstance(er, str): b += ": " + j.get("error_description", "")
+        except Exception:
+            b = b[:300]
+        raise RuntimeError(f"{e.code} {b}") from None
+
+def ve(kenh):
+    bien = kenh["bi_mat"]; rt = os.environ.get(bien, "").strip()
+    cid, cs = os.environ.get("YT_CLIENT_ID", "").strip(), os.environ.get("YT_CLIENT_SECRET", "").strip()
+    thieu = [n for n, v in (("YT_CLIENT_ID", cid), ("YT_CLIENT_SECRET", cs), (bien, rt)) if not v]
+    if thieu: raise LookupError("chưa có khoá: " + ", ".join(thieu))
+    b = urllib.parse.urlencode(dict(client_id=cid, client_secret=cs, refresh_token=rt, grant_type="refresh_token")).encode()
+    return json.loads(goi(G_TOKEN, b, {"Content-Type": "application/x-www-form-urlencoded"})[2])["access_token"]
+
+def hoi_kenh(tk):
+    j = json.loads(goi(G_API + "/youtube/v3/channels?part=snippet&mine=true", headers={"Authorization": "Bearer " + tk})[2])
+    if not j.get("items"): raise RuntimeError("tài khoản này không có kênh YouTube")
+    i = j["items"][0]; return {"id": i["id"], "ten": i["snippet"]["title"]}
+
+def dang(tk, v):
+    nay = dt.datetime.now(dt.timezone.utc)
+    st = {"privacyStatus": v.get("che_do", "public"), "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}
+    if v.get("gio"):
+        g = dt.datetime.fromisoformat(v["gio"])
+        if g.tzinfo is None: raise ValueError("gio phải có múi giờ, vd 2026-12-26T08:00:00+07:00")
+        if g > nay + dt.timedelta(minutes=10):
+            st["privacyStatus"] = "private"; st["publishAt"] = g.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    tde = v["tieu_de"]
+    if len(tde) > 100 or "<" in tde or ">" in tde: raise ValueError("tiêu đề quá 100 chữ hoặc có dấu < >")
+    meta = {"snippet": {"title": tde, "description": v.get("mo_ta", "").replace("<", "").replace(">", ""), "tags": v.get("the", []), "categoryId": v.get("muc", "22"), "defaultLanguage": "vi", "defaultAudioLanguage": "vi"}, "status": st}
+    p = v["file"]; url = p if p.startswith("http") else KHO + urllib.parse.quote(p)
+    _, h, tep = goi(url)
+    if len(tep) < 50000: raise RuntimeError("file video quá nhỏ, có thể tải hỏng")
+    h = goi(G_API + "/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", json.dumps(meta).encode(),
+            {"Authorization": "Bearer " + tk, "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Length": str(len(tep)), "X-Upload-Content-Type": "video/mp4"}, "POST")[1]
+    loc = next(x for k, x in h.items() if k.lower() == "location")
+    j = json.loads(goi(loc, tep, {"Authorization": "Bearer " + tk, "Content-Type": "video/mp4"}, "PUT")[2])
+    return {"id": j["id"], "link": "https://youtu.be/" + j["id"], "che_do": j["status"]["privacyStatus"], "len_luc": j["status"].get("publishAt", "")}
+
+def main():
+    ds, kenh, xong = doc("hang_doi.json", []), doc("kenh.json", {}), doc("da_dang.json", {})
+    nhat = {"chay_luc": dt.datetime.now(dt.timezone(dt.timedelta(hours=7))).isoformat(timespec="seconds"), "kenh": {}, "loi": {}}
+    tk = {}; hong = False
+    for k, c in kenh.items():
+        try:
+            tk[k] = ve(c); r = hoi_kenh(tk[k]); nhat["kenh"][k] = r
+            if c.get("id") and c["id"] != r["id"]:
+                tk.pop(k); hong = True; nhat["loi"][k] = f"khoá đang trỏ nhầm kênh {r['ten']}, không đăng"
+        except LookupError as e: nhat["loi"][k] = str(e)
+        except Exception as e: hong = True; nhat["loi"][k] = str(e)
+        print(k, nhat["kenh"].get(k, ""), nhat["loi"].get(k, "sẵn sàng"))
+    for v in ds:
+        m = v["ma"]
+        if m in xong or v["kenh"] not in tk: continue
+        if not kenh[v["kenh"]].get("id") and v.get("che_do") != "private":
+            nhat["loi"][m] = "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư"; continue
+        try: xong[m] = dang(tk[v["kenh"]], v); ghi("da_dang.json", xong); print("đã đăng", m, xong[m]["link"], xong[m]["che_do"], xong[m]["len_luc"])
+        except Exception as e: hong = True; nhat["loi"][m] = str(e); print("LỖI", m, e)
+    ghi("da_dang.json", xong); ghi("trang_thai.json", nhat); sys.exit(1 if hong else 0)
+if __name__ == "__main__": main()

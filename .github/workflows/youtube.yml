@@ -1,0 +1,37 @@
+name: Dang YouTube
+on:
+  push:
+    branches: [main]
+    paths: ["fbanh/_youtube/hang_doi.json", "fbanh/_youtube/kenh.json"]
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: youtube
+  cancel-in-progress: false
+jobs:
+  dang:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: fbanh/_youtube
+      - name: Dang video
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_BEGO: ${{ secrets.YT_REFRESH_BEGO }}
+        run: python3 fbanh/_youtube/dang.py
+      - name: Ghi ket qua
+        if: always()
+        run: |
+          git config user.name "may-dang-youtube"
+          git config user.email "actions@users.noreply.github.com"
+          git add fbanh/_youtube/da_dang.json fbanh/_youtube/trang_thai.json || exit 0
+          git diff --cached --quiet && exit 0
+          git commit -qm "YouTube: cap nhat trang thai"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && exit 0; sleep $((i*4)); done
+          exit 1
