@@ -154,13 +154,18 @@ def main():
             if "youtube" not in nhat["kenh"][k]["quyen"]: nhat["loi"][k + "_trang_tri"] = "khoá chưa có quyền youtube nên chưa trang trí được kênh"; continue
             try: trang_tri(tk[k], k, kenh[k], nhat["kenh"][k]["id"])
             except Exception as e: nhat["loi"][k + "_trang_tri"] = str(e)
-    for v in ds:
+    # Kênh mới chỉ được đăng khoảng 10 video mỗi ngày: bài sắp tới giờ đi trước, bài bù đi sau (mới trước, cũ sau).
+    luc = lambda v: dt.datetime.fromisoformat(v["gio"]).timestamp() if v.get("gio") else 0
+    gio_nay = dt.datetime.now().timestamp(); het = set()
+    for v in sorted(ds, key=lambda v: (0, luc(v)) if luc(v) > gio_nay else (1, -luc(v))):
         m = v["ma"]
-        if m in xong or v["kenh"] not in tk: continue
+        if m in xong or v["kenh"] not in tk or v["kenh"] in het: continue
         if not dung(v["kenh"]) and v.get("che_do") != "private":
             nhat["loi"][m] = "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư"; continue
         try: xong[m] = dang(tk[v["kenh"]], v); ghi("da_dang.json", xong); print("đã đăng", m, xong[m]["link"], xong[m]["che_do"], xong[m]["len_luc"])
-        except Exception as e: hong = True; nhat["loi"][m] = str(e); print("LỖI", m, e)
+        except Exception as e:
+            if "uploadLimitExceeded" in str(e): het.add(v["kenh"]); nhat.setdefault("cho", {})[v["kenh"]] = "hết lượt đăng hôm nay, lần chạy sau đăng tiếp: " + ", ".join(x["ma"] for x in ds if x["kenh"] == v["kenh"] and x["ma"] not in xong); print("hết lượt", v["kenh"]); continue
+            hong = True; nhat["loi"][m] = str(e); print("LỖI", m, e)
     try: cho_web(tk, ds, xong)
     except Exception as e: hong = True; nhat["loi"]["web"] = str(e)
     ghi("da_dang.json", xong); ghi("trang_thai.json", nhat); sys.exit(1 if hong else 0)
