@@ -1,7 +1,10 @@
 {
- "chay_luc": "2026-12-25T11:28:20+07:00",
- "kenh": {},
- "loi": {
-  "be_go": "400 invalid_grant: Bad Request | YT_REFRESH_BEGO: không giống refresh token (phải bắt đầu bằng 1//), có khoảng trắng ở giữa, dính dấu ngoặc kép hoặc dấu phẩy"
- }
+ "chay_luc": "2026-12-25T11:28:56+07:00",
+ "kenh": {
+  "be_go": {
+   "id": "UCIO8oqQBSMHJq-s5nIW4eLg",
+   "ten": "Bè Gỗ Trên Sông"
+  }
+ },
+ "loi": {}
 }
