@@ -138,3 +138,23 @@ V["nd4"]=("A",[
 ("hoi","Trước khi xuống tiền, hỏi văn phòng đăng ký đất đai: thửa này có tách được không?",None),
 ("hoi","Hỏi xong, hãy đặt cọc.",None),
 CTA_ND])
+V["bg5"]=("A",[
+("van","Ba cuộc gọi nhỡ của mẹ. Anh nhắn lại: con đang bận.",None),
+("com","Ở quê, mẹ đọc tin nhắn, rồi gật đầu một mình. Ừ, con bận.",None),
+("tay","Mẹ gõ một dòng: con ăn cơm chưa? Rồi lại xoá đi, sợ làm phiền con.","Mẹ gõ một dòng: con ăn cơm chưa? Rồi lại xoá đi, sợ làm phiền con."),
+("ngu","Mâm cơm vẫn còn nguyên. Điện thoại để ngay bên cạnh, lỡ con gọi lại.",None),
+("bc","Gần nửa đêm, anh mới gọi về. Chuông đổ mãi, không ai bắt máy.",None),
+("bc","Lần đầu tiên, anh thấy sợ.",None),
+("cuoi","Sáng ra, chuông vừa reo, mẹ đã bắt máy. Con ăn cơm chưa?",None),
+("ket","Rồi sẽ có ngày, mình thèm một cuộc gọi nhỡ của mẹ.",None),
+("ket","Hôm nay, bạn gọi về nhà chưa?",None)])
+V["bg6"]=("A",[
+("tat","Trời mưa. Một chiếc xe máy, tạt ngang đầu xe anh.",None),
+("gian","Anh phanh gấp, tim đập nhanh. Rồi máu nóng bốc lên.",None),
+("duoi","Trong đầu anh, người kia đã có tên. Đồ ẩu. Đồ coi thường người khác.",None),
+("duoi","Anh bám theo. Phải nói cho ra nhẽ.",None),
+("vien","Tới cổng bệnh viện, chiếc xe đổ nghiêng. Người ấy bế con, chạy vào.",None),
+("tua","Hoá ra từ nãy tới giờ, dưới tấm áo mưa kia, có một đứa bé đang sốt cao.",None),
+("sung","Mắt anh chỉ thấy một chiếc xe. Phần còn lại, là anh tự nghĩ ra.",None),
+("dung","Anh xuống xe, dựng lại chiếc xe máy. Cơn giận đi lúc nào không hay.",None),
+("ket","Hôm nay, bạn đang giận điều mình thấy, hay điều mình nghĩ ra?",None)])
