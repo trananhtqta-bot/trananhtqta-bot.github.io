@@ -250,3 +250,56 @@ V["nd6"]=("A",[
 ("giay","Nên trước khi đặt cọc, xin thoả thuận lối đi bằng giấy. Rồi đăng ký với văn phòng đăng ký đất đai.",None),
 ("that","Có lối đi trên giấy, lúc ấy đất rẻ mới là rẻ thật.",None),
 CTA_ND])
+
+# ---- 28/12/2026: 8h đèn đỏ 90 giây (đồng hồ đếm ngược), 20h thang máy (bảng số tầng) ----
+V["bg9"]=("A",[
+("mo","Đèn đỏ. Chín mươi giây. Mà anh thì đang muộn giờ.","Đèn đỏ. 90 giây. Mà anh thì đang muộn giờ."),
+("nhin","Còn tám mươi giây. Anh nhìn đồng hồ, nhìn đèn, rồi thở dài.","Còn 80 giây. Anh nhìn đồng hồ, nhìn đèn, rồi thở dài."),
+("coi","Còn sáu mươi. Xe sau bấm còi. Anh cũng bấm theo, dù phía trước chẳng ai đi được.","Còn 60. Xe sau bấm còi. Anh cũng bấm theo, dù phía trước chẳng ai đi được."),
+("con","Còn bốn mươi giây. Sau lưng anh, có tiếng con trai nói nhỏ.","Còn 40 giây. Sau lưng anh, có tiếng con trai nói nhỏ."),
+("con","Bố ơi, con thích đèn đỏ lắm.",None),
+("cuoi","Anh bật cười. Đèn đỏ thì có gì mà thích?",None),
+("vi","Vì lúc đèn đỏ, bố mới quay lại nói chuyện với con.",None),
+("lang","Anh lặng người. Sáng nào cũng chở con, mà anh chỉ nói mỗi một câu: nhanh lên.",None),
+("muoi","Còn mười giây. Lần đầu tiên, anh mong đèn xanh đến chậm một chút.","Còn 10 giây. Lần đầu tiên, anh mong đèn xanh đến chậm một chút."),
+("ket","Hôm nay, bạn có vội quá, mà quên mất người đang ngồi sau lưng mình không?",None)])
+V["bg10"]=("A",[
+("mo","Cửa thang máy vừa đóng, thằng bé bấm sáng hết tất cả các tầng.",None),
+("met","Anh vừa tan ca, mệt rã rời. Nhà anh thì ở tận tầng mười hai.","Anh vừa tan ca, mệt rã rời. Nhà anh thì ở tận tầng 12."),
+("mocua","Tầng hai, cửa mở, không có ai. Tầng ba, cũng thế.","Tầng 2, cửa mở, không có ai. Tầng 3, cũng thế."),
+("gat","Đến tầng năm, anh gắt lên. Cháu nghịch vừa thôi chứ!","Đến tầng 5, anh gắt lên. Cháu nghịch vừa thôi chứ!"),
+("khoc","Thằng bé quay lại, mắt đỏ hoe. Cháu đang tìm bà. Bà cháu hay quên, bà đi lạc rồi.",None),
+("goi","Anh đứng lặng. Từ tầng sáu, mỗi lần cửa mở, có hai người cùng gọi: bà ơi!","Anh đứng lặng. Từ tầng 6, mỗi lần cửa mở, có hai người cùng gọi: bà ơi!"),
+("ba","Đến tầng chín, có tiếng đáp lại. Bà ngồi ở bậc cầu thang, ôm chặt chiếc cặp sách.","Đến tầng 9, có tiếng đáp lại. Bà ngồi ở bậc cầu thang, ôm chặt chiếc cặp sách."),
+("om","Bà bảo, bà đi đón cháu tan học. Mà cháu, thì đã về từ lâu rồi.",None),
+("ve","Lúc nãy, anh chỉ cần hỏi một câu thôi, là đã không phải gắt.",None),
+("ket","Hôm nay, có ai làm bạn bực, mà bạn chưa kịp hỏi một câu không?",None)])
+LENH["bg9"]=_DAU%"Đèn đỏ 90 giây"+"""NHÂN VẬT (giữ y hệt ở mọi ảnh):
+BỐ: khoảng 37 tuổi, tóc đen ngắn, mặt hơi gầy, áo khoác gió màu xanh rêu, quần dài đen, đội mũ bảo hiểm nửa đầu màu xám trơn, tay trái đeo đồng hồ dây da nâu.
+CON TRAI: 7 tuổi, mặt tròn, áo khoác màu vàng, quần dài xanh đậm, đeo cặp sách màu xanh dương, đội mũ bảo hiểm trẻ em màu đỏ trơn, ngồi sau xe, ôm lưng bố.
+XE: xe máy số phổ thông màu đen, không nhãn hiệu, biển số trắng trống.
+BỐI CẢNH: ngã tư phố Việt Nam buổi sáng mùa đông, nắng sớm vàng nhạt, hàng cây, nhiều xe máy đứng chờ. Cột đèn giao thông đang sáng ĐỎ, ngay cạnh đèn có một ô đếm giây hình vuông màu đen TRỐNG, không có số.
+
+ẢNH 1: Nhìn từ phía sau lưng hai bố con đang ngồi trên xe dừng trước vạch, phía trên là cột đèn đỏ thật to, rõ, ô vuông đen trống cạnh đèn nhìn thẳng chính diện, chiếm phần trên cảnh.
+ẢNH 2: Cận nửa người bố trên xe, cau mày nhìn đồng hồ đeo tay, vẻ sốt ruột. Sau lưng ló ra một phần mũ đỏ của con trai.
+ẢNH 3: Góc ngang giữa đám đông xe máy chật kín, bố nhăn mặt bấm còi, những người xung quanh cũng cau có. Con trai ngồi sau, im lặng, cúi mặt.
+ẢNH 4: Cận mặt con trai áp má vào lưng áo xanh rêu của bố, ngước mắt lên, miệng hé nói nhỏ, vẻ hồn nhiên. Nắng sớm chiếu lên má.
+ẢNH 5: Bố ngoái đầu lại nhìn con, bật cười, ngạc nhiên. Con trai ngước nhìn bố, mắt sáng lên, cười tươi. Thấy rõ cả hai gương mặt.
+ẢNH 6: Cận mặt bố nhìn nghiêng, đã quay lên phía trước, nụ cười tắt dần, mắt đỏ hoe, lặng người. Ánh đèn đỏ hắt nhẹ lên má. Hai bàn tay nhỏ của con vòng ôm trước bụng bố.
+ẢNH 7: Cận cảnh bàn tay to của bố đặt lên hai bàn tay nhỏ của con đang ôm bụng mình, trên nền áo khoác xanh rêu, nắng ấm. Không thấy mặt.
+ẢNH 8: Nhìn từ phía sau, hai bố con chạy xe chậm trên con phố đầy nắng, hàng cây hai bên, bố hơi nghiêng đầu nghe, con trai chỉ tay lên một đàn chim, cả hai vui vẻ. Phố thoáng, bình yên."""
+LENH["bg10"]=_DAU%"Thằng bé bấm hết các tầng"+"""NHÂN VẬT (giữ y hệt ở mọi ảnh):
+ANH: khoảng 34 tuổi, tóc đen ngắn hơi rối, áo sơ mi xanh nhạt nhàu, quần dài đen, đeo túi vải đen chéo vai, vẻ mệt mỏi.
+THẰNG BÉ: 8 tuổi, tóc đen ngắn, gầy, áo len màu cam, quần dài xám, đi dép lê.
+BÀ: khoảng 75 tuổi, tóc bạc búi thấp, áo len nâu cài cúc, quần đen, dáng nhỏ, mặt hiền, ánh mắt ngơ ngác.
+CẶP SÁCH: cặp học sinh màu đỏ đã cũ, trơn, không hình.
+BỐI CẢNH: chung cư bình dân Việt Nam buổi tối. Thang máy vách thép xám, đèn trần vàng. Bảng nút bấm có 12 nút tròn, trên nút không có số. Phía trên cửa thang có một màn hình báo tầng hình chữ nhật màu đen TRỐNG, không có số.
+
+ẢNH 1: Trong thang máy, nhìn chếch từ trên cao như camera ở góc trần: thằng bé kiễng chân bấm bảng nút, tất cả các nút tròn đều sáng cam. Anh đứng phía sau, nhìn sững.
+ẢNH 2: Cận nửa người anh dựa lưng vào vách thang máy, mắt nhắm hờ, mệt rã rời, một tay giữ quai túi.
+ẢNH 3: Nhìn từ trong thang máy ra: cửa đang mở, ngoài là hành lang chung cư vắng tanh, đèn vàng mờ. Phía trên cửa thấy rõ, chính diện, màn hình báo tầng màu đen trống. Thằng bé đứng sát cửa ló đầu ra ngoài tìm, quay lưng về người xem.
+ẢNH 4: Trong thang máy, anh cúi xuống quát, cau mày, một tay chỉ vào bảng nút đang sáng. Thằng bé co vai lại, quay lưng về phía anh.
+ẢNH 5: Cận mặt thằng bé ngoảnh lại, mắt đỏ hoe ngấn nước, môi mím, vẻ sợ và lo. Phía sau mờ là bảng nút sáng cam.
+ẢNH 6: Nhìn từ hành lang vào thang máy đang mở cửa: anh và thằng bé cùng ló người ra, mỗi người nhìn một phía, tay khum bên miệng gọi, vẻ lo lắng. Ánh sáng từ thang máy hắt ra hành lang tối.
+ẢNH 7: Ở cầu thang bộ chung cư, bà ngồi một mình trên bậc thềm, hai tay ôm chặt chiếc cặp sách đỏ trước ngực, ngước lên, mắt ngơ ngác rồi sáng lên. Đèn vàng nhỏ trên tường.
+ẢNH 8: Cũng cầu thang ấy, thằng bé ôm chầm lấy bà, bà xoa đầu cháu mỉm cười, cặp đỏ để bên cạnh. Anh quỳ một gối gần đó, mỉm cười, mắt hơi ướt. Ánh sáng ấm hơn ảnh 7."""
