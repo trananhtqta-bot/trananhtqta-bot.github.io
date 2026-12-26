@@ -1,7 +1,78 @@
 {
- "chay_luc": "2026-12-26T07:12:52+07:00",
- "loi": {
-  "khoa": "chưa có khoá FB_PAGES trong GitHub Secrets"
- },
- "page": {}
+ "chay_luc": "2026-12-26T09:30:00+07:00",
+ "loi": {},
+ "page": {
+  "1592493080604476": {
+   "ten": "Thaibinh.shop",
+   "theo_doi": 0,
+   "dang_hen": 3,
+   "khoa": "tốt"
+  },
+  "1551190391407328": {
+   "ten": "Chung Chăn Chung Gối",
+   "theo_doi": 0,
+   "dang_hen": 0,
+   "khoa": "tốt"
+  },
+  "1422997534235423": {
+   "ten": "Tử Vi - Kinh Dịch - Trần Gia",
+   "theo_doi": 59,
+   "dang_hen": 28,
+   "khoa": "tốt"
+  },
+  "1443278228869227": {
+   "ten": "Chúa Mẫu Phương Nam",
+   "theo_doi": 0,
+   "dang_hen": 2,
+   "khoa": "tốt"
+  },
+  "1469021842959462": {
+   "ten": "Tam Toà Thánh Mẫu - Cộng Đồng Tứ Phủ",
+   "theo_doi": 1,
+   "dang_hen": 2,
+   "khoa": "tốt"
+  },
+  "451392141396323": {
+   "ten": "Bất Động Sản Thái Bình",
+   "theo_doi": 9291,
+   "dang_hen": 0,
+   "khoa": "tốt"
+  },
+  "279454648582413": {
+   "ten": "Mình Là Ci",
+   "theo_doi": 3285,
+   "dang_hen": 7,
+   "khoa": "tốt"
+  },
+  "899162226820907": {
+   "ten": "Nhà Đất Trần Anh",
+   "theo_doi": 146917,
+   "dang_hen": 1,
+   "khoa": "tốt"
+  },
+  "327225101370024": {
+   "ten": "Ci",
+   "theo_doi": 5782,
+   "dang_hen": 0,
+   "khoa": "tốt"
+  },
+  "1508935662735415": {
+   "ten": "Vô Tri",
+   "theo_doi": 386,
+   "dang_hen": 100,
+   "khoa": "tốt"
+  },
+  "558854310879803": {
+   "ten": "Trần Thị Trân Trân",
+   "theo_doi": 2912,
+   "dang_hen": 3,
+   "khoa": "tốt"
+  },
+  "478796995655051": {
+   "ten": "Bè Gỗ Trên Sông",
+   "theo_doi": 1148,
+   "dang_hen": 5,
+   "khoa": "tốt"
+  }
+ }
 }
