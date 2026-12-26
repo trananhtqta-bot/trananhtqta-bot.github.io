@@ -1,0 +1,35 @@
+name: Dang Facebook
+on:
+  push:
+    branches: [main]
+    paths: ["fbanh/_facebook/hang_doi.json"]
+  schedule:
+    - cron: "47 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: facebook
+  cancel-in-progress: false
+jobs:
+  hen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: fbanh/_facebook
+      - name: Hen bai
+        env:
+          FB_PAGES: ${{ secrets.FB_PAGES }}
+        run: python3 fbanh/_facebook/dang.py
+      - name: Ghi ket qua
+        if: always()
+        run: |
+          git config user.name "may-dang-facebook"
+          git config user.email "actions@users.noreply.github.com"
+          git add fbanh/_facebook/da_hen.json fbanh/_facebook/trang_thai.json fbanh/_facebook/lich.json || true
+          git diff --cached --quiet && exit 0
+          git commit -qm "Facebook: cap nhat trang thai"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && exit 0; sleep $((i*4)); done
+          exit 1
