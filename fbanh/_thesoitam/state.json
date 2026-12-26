@@ -1,9 +1,47 @@
 {
  "da_lam": [
-  {"ngay": "2026-12-26", "gio": "21h30", "ten": "giong-noi-nguoi-nha", "kieu": 1, "la": [40, 44], "mau": "xanh rung, bong bong do", "gia": false, "ma": "s1.py"},
-  {"ngay": "2026-12-27", "gio": "7h30", "ten": "chon-mot-la", "kieu": 2, "la": [3, 47, 35], "mau": "xanh reu, so vang", "gia": false, "ma": "s2.py"},
-  {"ngay": "2026-12-27", "gio": "21h30", "ten": "moi-toi-mot-cau-hoi", "kieu": 3, "la": [40, 3, 48], "mau": "nau go toi", "gia": true, "ma": "s3.py"}
+  {
+   "ngay": "2026-12-26",
+   "gio": "21h30",
+   "ten": "giong-noi-nguoi-nha",
+   "kieu": 1,
+   "la": [
+    40,
+    44
+   ],
+   "mau": "xanh rung, bong bong do",
+   "gia": false,
+   "ma": "s1.py"
+  },
+  {
+   "ngay": "2026-12-27",
+   "gio": "7h30",
+   "ten": "chon-mot-la",
+   "kieu": 2,
+   "la": [
+    3,
+    47,
+    35
+   ],
+   "mau": "xanh reu, so vang",
+   "gia": false,
+   "ma": "s2.py"
+  },
+  {
+   "ngay": "2026-12-27",
+   "gio": "21h30",
+   "ten": "moi-toi-mot-cau-hoi",
+   "kieu": 3,
+   "la": [
+    40,
+    3,
+    48
+   ],
+   "mau": "nau go toi",
+   "gia": true,
+   "ma": "s3.py"
+  }
  ],
  "anh_drive_da_lay": [],
- "ghi_chu": "Phien dau tien cua viec hang ngay lam cho 28/12/2026."
+ "ghi_chu": "Phien dau tien cua viec hang ngay lam cho 28/12/2026. The minh hoa da co la 10 den 48 (anh gui trong chat 26/12), con thieu la 1 den 9. La 16 da xoa dau huyen thua o chu gian."
 }

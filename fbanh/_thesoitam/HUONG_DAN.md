@@ -19,7 +19,8 @@ Mỗi ngày đổi màu nền, cách bày chữ, nhịp cắt.
 ## Ảnh
 - anh/: ảnh thật đã xử lý. c03 c40 c44 c48 (cầm 1 lá), f35 f47 fan (xoè), back (mặt sau), box1 box2 (hộp), open (hộp mở, bảng 60 ô), sh1 sh1b sh2 (tờ hướng dẫn), flat (bày bàn cà phê). d_*.png là bản đồ độ sâu. k_03 40 44 48 35 47 back box: mặt phẳng để dựng 3D.
 - Ảnh mới của anh: Drive, thư mục id 1bOu9SW7Cm3V8aB7G7v4csfqedjKx2l74 (anh thả vào) và anh gửi trong chat. Còn thư mục "Ảnh lá bài" id 1j-utMGZ6JT1dLcQl0R2AI6MqLS_phf8B (ảnh cũ tháng 11, 12). Tải bằng download_file_content, chạy do_sau.py, NHÌN ảnh trước khi dùng, ghi id đã lấy vào state.json. Ảnh có mặt người khác, trẻ em, biển số, giấy tờ thì không dùng.
-- Lá chưa có ảnh thật thì KHÔNG vẽ giả mặt thẻ: đọc câu hỏi bằng chữ to trên nền mờ, hình đi kèm vẫn là ảnh thật (xoè bài, hộp, mặt sau).
+- Thẻ minh hoạ (anh gửi chiều 26/12/2026): anh/mNN.jpg, lá 10 đến 48, gọi card(fr,'m36',...). Dùng để người xem đọc câu hỏi, lật, chọn lá. NHƯNG kiểu chữ và chỗ đặt số khác thẻ in thật (thẻ thật: số trong vòng tròn góc trái), nên không gọi đây là ảnh sản phẩm; mỗi video vẫn phải có ảnh thật (hộp, xoè bài, thẻ cầm tay) và cảnh kết dùng thẻ thật k_*. Không để m và k của cùng một lá cạnh nhau.
+- Anh gửi thêm lá thì nạp bằng nap_the.py. Lá nào chưa có hình (xem anh/m*.jpg) thì đọc câu hỏi bằng chữ to trên nền mờ, không tự vẽ giả mặt thẻ.
 - Có ảnh chụp thẳng một lá mới: làm mặt phẳng như rect.py (4 góc) và prep.py (chỉnh sáng, vá chỗ ngón tay che bằng tranh giống hệt của lá 40), ra k_NN.png. Hai file này viết cho 6 lá đầu, đọc để làm theo, sửa đường dẫn.
 
 ## Dựng (làm ở bản chép NGOÀI repo)
