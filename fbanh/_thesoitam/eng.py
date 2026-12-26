@@ -65,8 +65,9 @@ def pill(t,bg,fg,size,padx=56,pady=26,font='b'):
 TX={}
 def tex(n):
   if n not in TX:
-    a=cv2.imread(f'{AN}k_{n}.png',-1);h,w=a.shape[:2]
-    if n not in('box','side'):
+    a=np.dstack([cv2.imread(f'{AN}{n}.jpg'),cv2.imread(AN+'m_a.png',0)]) if n[0]=='m' else cv2.imread(f'{AN}k_{n}.png',-1) # 'm36' = the minh hoa so 36
+    h,w=a.shape[:2]
+    if n not in('box','side') and n[0]!='m':
       c=a[:,:,:3];q=int(.6*h);c[:q,:18]=c[:q,20:38][:,::-1];c[:q,-18:]=c[:q,-38:-20][:,::-1];c[:16]=c[18:34][::-1];c[-14:]=c[-30:-16][::-1]
       # canh giay sang nhe
     al=np.repeat(a[:,:,3:4],3,2);c=cv2.multiply(a[:,:,:3],al,scale=1/255.)

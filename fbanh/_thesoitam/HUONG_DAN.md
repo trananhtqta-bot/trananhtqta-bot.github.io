@@ -33,7 +33,7 @@ Mỗi ngày đổi màu nền, cách bày chữ, nhịp cắt.
 ## Đăng
 - mp4: fbanh/YYYY-MM/BGV-YYYYMMDD-0730|2130-<tên>.mp4, đợi https://thaibinh.shop/fbanh/... trả 200.
 - Page 478796995655051: Windsor.ai for Social Media, facebook_organic_create_video_post, LUÔN có scheduled_publish_time (7h30 = 00:30Z, 21h30 = 14:30Z). Thiếu giờ là đăng ngay. Khi page này đã chuyển sang máy đăng riêng thì theo fbanh/_facebook/HUONG_DAN.md.
-- TikTok Bè Gỗ (Buffer org 6acefc590d5449251e967771, kênh 6adeffd82f1f5ed648d5cb02): 7h45, 21h45 +07:00, customScheduled, isAiGenerated true. Buffer miễn phí giữ tối đa 10 bài chờ: hết chỗ thì bỏ TikTok, vẫn đăng page.
+- TikTok Bè Gỗ (Buffer org 6acefc590d5449251e967771, kênh 6adeffd82f1f5ed648d5cb02): 7h45, 21h45 +07:00, customScheduled, isAiGenerated true, isBrandOrganic true (video quảng bá hàng của mình, TikTok bắt buộc khai). Buffer miễn phí giữ tối đa 10 bài chờ: hết chỗ thì bỏ TikTok, vẫn đăng page.
 - YouTube: thêm mục vào fbanh/_youtube/hang_doi.json, kenh "be_go", ma bg-YYYYMMDD-0730|2130.
 - Bài viết: 2 đến 4 câu gắn chuyện, một câu hỏi, một dòng ý "cùng Bè Gỗ và mọi người đi cùng nhau tu soi tâm sửa mình" (mỗi bài một cách nói, không bịa số người), một câu mời nhắn tin nhẹ nhàng, #BeGoTrenSong #TheSoiTam #SoiTamSuaMinh và 1 đến 2 hashtag. Không xin bình luận, tag, chia sẻ.
 - Dọn mp4: khi bài đã trong lịch page, đã lên Buffer và mã đã có trong fbanh/_youtube/da_dang.json.
