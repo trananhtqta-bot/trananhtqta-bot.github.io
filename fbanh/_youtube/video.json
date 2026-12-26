@@ -6,7 +6,7 @@
   "tom": "Cả làng đứng chết lặng trước ngôi mộ. Ông lão trông nghĩa trang chỉ nói đúng một câu, và mặt ông Lực trắng bệch.",
   "bia": "bia/McjMaGQEcvA.jpg",
   "luc": "2026-12-27T14:00:00Z",
-  "giay": 0
+  "giay": 92
  },
  {
   "id": "BZMXkoRmFZQ",
@@ -16,6 +16,24 @@
   "bia": "bia/BZMXkoRmFZQ.jpg",
   "luc": "2026-12-27T13:00:00Z",
   "giay": 53
+ },
+ {
+  "id": "6OydJNfkjuU",
+  "kenh": "phim",
+  "ten": "Giỗ Tôi, Tôi Về - Tập 7: Giỗ năm sau, sẽ là giỗ thật",
+  "tom": "Kẻ thù đã biết chị còn sống. Sáu giờ sáng, máy xúc sẽ ra tận mộ. Còn trên giấy tờ, chị đã mất bảy năm.",
+  "bia": "bia/6OydJNfkjuU.jpg",
+  "luc": "2026-12-27T13:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "V5vLBwj02Zs",
+  "kenh": "phim",
+  "ten": "Giỗ Tôi, Tôi Về - Tập 6: Mẹ cháu về, có nhận ra cháu không cô?",
+  "tom": "Bảy năm, đêm nào anh cũng thắp đèn chờ vợ. Sáng hôm ấy, con gái hỏi chính mẹ mình một câu mà không hề biết.",
+  "bia": "bia/V5vLBwj02Zs.jpg",
+  "luc": "2026-12-27T07:00:00Z",
+  "giay": 0
  },
  {
   "id": "-r2-6gG4RpU",
@@ -36,6 +54,15 @@
   "giay": 96
  },
  {
+  "id": "rmBq9PpiDeY",
+  "kenh": "phim",
+  "ten": "Giỗ Tôi, Tôi Về - Tập 4: Không phải con tôi, nhưng tôi vẫn nhận",
+  "tom": "Nhìn bàn tay người dưới sông, bà biết ngay không phải con mình. Nhưng có một kẻ đang đứng sau lưng, chờ bà trả lời.",
+  "bia": "bia/rmBq9PpiDeY.jpg",
+  "luc": "2026-12-26T14:00:00Z",
+  "giay": 0
+ },
+ {
   "id": "PHW6jhTdKxg",
   "kenh": "be_go",
   "ten": "Chiếc xe tạt đầu",
@@ -45,13 +72,22 @@
   "giay": 44
  },
  {
-  "id": "Vg8CTTH2u4Q",
+  "id": "J9417hgOlwc",
   "kenh": "phim",
-  "ten": "Giỗ Tôi, Tôi Về - Tập 1: Hôm nay giỗ tôi, tôi về ăn cỗ",
-  "tom": "Cả làng tưởng chị đã mất bảy năm. Hôm nay, chị đeo khẩu trang, ngồi ngay mâm cuối trong đám giỗ của chính mình.",
-  "bia": "bia/Vg8CTTH2u4Q.jpg",
-  "luc": "2026-12-26T04:37:41Z",
+  "ten": "Giỗ Tôi, Tôi Về - Tập 3: Cả làng khóc trước mộ, khóc nhầm người",
+  "tom": "Đêm bão ấy, trên con đò có hai người. Một chiếc áo mưa vàng đã làm cả làng nhận nhầm.",
+  "bia": "bia/J9417hgOlwc.jpg",
+  "luc": "2026-12-26T13:00:00Z",
   "giay": 0
+ },
+ {
+  "id": "B0cT8sjtvuo",
+  "kenh": "phim",
+  "ten": "Giỗ Tôi, Tôi Về - Tập 2: Mẹ nhìn mặt con, rồi đuổi đi",
+  "tom": "Mẹ ruột nhìn thẳng mặt con gái rồi bảo đuổi nó đi. Nhưng trong nắm xôi bà đưa, có một mẩu giấy.",
+  "bia": "bia/B0cT8sjtvuo.jpg",
+  "luc": "2026-12-26T07:00:00Z",
+  "giay": 90
  },
  {
   "id": "GsaUrJIZBpw",
@@ -59,8 +95,17 @@
   "ten": "Một Phần Trăm Pin - Tập 9: Cha đang ngừng tim, sao ký được giấy? | Phim ngắn trùng sinh",
   "tom": "Thịnh giơ tờ giấy có chữ ký của cha, đòi cả công ty. Nhưng đúng giờ ký đó, tim cha đã ngừng đập.",
   "bia": "bia/GsaUrJIZBpw.jpg",
-  "luc": "2026-12-26T04:37:37Z",
-  "giay": 0
+  "luc": "2026-12-26T04:37:58Z",
+  "giay": 88
+ },
+ {
+  "id": "Vg8CTTH2u4Q",
+  "kenh": "phim",
+  "ten": "Giỗ Tôi, Tôi Về - Tập 1: Hôm nay giỗ tôi, tôi về ăn cỗ",
+  "tom": "Cả làng tưởng chị đã mất bảy năm. Hôm nay, chị đeo khẩu trang, ngồi ngay mâm cuối trong đám giỗ của chính mình.",
+  "bia": "bia/Vg8CTTH2u4Q.jpg",
+  "luc": "2026-12-26T04:37:56Z",
+  "giay": 84
  },
  {
   "id": "Lq9oSXVFA3w",
@@ -68,8 +113,8 @@
   "ten": "Một Phần Trăm Pin - Tập 8: Con trai bán nhà, bỏ mẹ ở bến xe | Phim ngắn trùng sinh",
   "tom": "Bà ký giấy mà không đọc. Một tiếng sau, bà không còn nhà. Người chìa cho bà gói xôi lại là người bà từng khinh nhất.",
   "bia": "bia/Lq9oSXVFA3w.jpg",
-  "luc": "2026-12-26T04:37:33Z",
-  "giay": 0
+  "luc": "2026-12-26T04:37:52Z",
+  "giay": 88
  },
  {
   "id": "HGdJkxemuwI",
