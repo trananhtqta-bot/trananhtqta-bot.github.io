@@ -53,3 +53,11 @@ Mỗi ngày xem lượt xem các video cũ của page (get_fields rồi get_data
 - Tạo lớp có lỗ (destination-out): đặt fillStyle đặc trước khi khoét, không thì lỗ bị mờ.
 - mix.py, nen.sh và nghe.py chạy cùng dung.sh dễ quá 10 phút: tách ra từng lệnh.
 - key() so từ đã bỏ dấu câu, đừng để dấu chấm phẩy trong key.
+
+## Kinh nghiệm phiên 26/12/2026 (làm cho 28/12, 4 video mất khoảng 1 giờ)
+- CẤM đẩy file từ 25 MB trở lên: bản 26 MB đã làm nghẽn cả lượt đưa lên web. nen.sh nay để 2200k, ra khoảng 23 đến 24,6 MB cho video 75 đến 82 giây. Luôn xem dung lượng trước khi git add.
+- chung.js: hàm dùng chung (sea, non, incense, rain, cattle, qm, big, trunks rừng thân thẳng, canopy tán lá, leaf, hand bàn tay, sit, dust). Viết cảnh vào <ten>/_s.js rồi cat chung.js <ten>/_s.js > <ten>/s.js.
+- tam.py <ten>: tạo t.json tạm để xem hình khi chưa có giọng.
+- Đừng đặt tên hàm là top (trùng tên của trình duyệt). ghost() chỉ vẽ được cỡ tối đa khoảng 11, muốn to hơn thì phóng bằng cam(). Lớp trunks phải kéo cao tới y=-220 kẻo lộ mép trên.
+- Hình mẫu mới trong mau/: km (rừng ma, nến sáp ong, ba hồn, nắm lá), nt (hòn đá, miếu nhỏ, cây thốt nốt, ông lão hiền), hn (dây chăng, ta leo, nhà nấm, thần rừng, ma cỏ ma củi), tv (ngôi đền cháy, tướng giặc mũ sắt, Diêm Vương, quỷ, sông âm phủ, xe trong sương).
+- Câu quá ngắn 4, 5 chữ máy đọc dễ sai ("Họ đang chặn ai?"): viết dài thêm vài chữ.
