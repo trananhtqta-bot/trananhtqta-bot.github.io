@@ -22,7 +22,8 @@ Bài 11h, 14h Bè Gỗ và 9h Tử Vi là của việc khác: không đụng.
 1. Thêm vào loi_all.py: V["tên"]=("A" giọng anh | "C" giọng chị, [(cảnh, lời đọc, phụ đề hoặc None), ...]).
 2. Ghi l_ten.txt mỗi dòng một lời; python3 doc_giong_anh.py (hoặc doc_giong_chi.py) l_ten.txt gA_ten.mp3
 3. Câu khớp dưới 0.85: python3 lai4.py ten 0 3 (số thứ tự từ 0) đọc lại nhiều lượt. Vẫn kém thì viết lại câu cho dễ đọc. Noel viết "Nô en".
-4. Viết ten.py theo mẫu: bg3, bg4 (camera, tỉ số), tv4, tv5, tv6, tv7 (xếp hạng), nd3, nd4, nd5, nd6 (bản đồ, sổ, bản vẽ). python3 ten.py x ra lưới khung hình x_ten.jpg, phải NHÌN. Đạt thì python3 ten.py xuất mp4.
+4. Viết ten.py theo mẫu: bg3, bg4 (camera, tỉ số), tv4, tv5, tv6, tv7, tv8, tv9 (xếp hạng), nd3, nd4, nd5, nd6, nd7, nd8 (bản đồ, sổ, bản vẽ, giấy ký, cánh cửa). python3 ten.py x ra lưới khung hình x_ten.jpg, phải NHÌN. Đạt thì python3 ten.py xuất mp4.
+   Câu mở đầu nghe "giáp" ra "sáp" thì dùng lai5.py: python3 lai5.py ten so_cau "từ khoá" ["lời thay thế"] (chấm bằng máy nghe medium). "Ba con giáp này, ..." đọc rõ hơn "Ba con giáp, ...". ng.py file.mp4 nghe lại cả video bằng máy medium.
 5. python3 kt.py ten: nghe lại và đo âm. Máy hay tự bịa câu "subscribe" ở cuối, bỏ qua.
 bg3, bg4 cần ảnh a25/ của Mi, không có trong này: chỉ đọc để học cách viết.
 

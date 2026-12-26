@@ -303,3 +303,39 @@ BỐI CẢNH: chung cư bình dân Việt Nam buổi tối. Thang máy vách th�
 ẢNH 6: Nhìn từ hành lang vào thang máy đang mở cửa: anh và thằng bé cùng ló người ra, mỗi người nhìn một phía, tay khum bên miệng gọi, vẻ lo lắng. Ánh sáng từ thang máy hắt ra hành lang tối.
 ẢNH 7: Ở cầu thang bộ chung cư, bà ngồi một mình trên bậc thềm, hai tay ôm chặt chiếc cặp sách đỏ trước ngực, ngước lên, mắt ngơ ngác rồi sáng lên. Đèn vàng nhỏ trên tường.
 ẢNH 8: Cũng cầu thang ấy, thằng bé ôm chầm lấy bà, bà xoa đầu cháu mỉm cười, cặp đỏ để bên cạnh. Anh quỳ một gối gần đó, mỉm cười, mắt hơi ướt. Ánh sáng ấm hơn ảnh 7."""
+
+# ---- 27/12/2026 Tử Vi 8h (của chìm), 20h (miệng bảo quên) ----
+V["tv8"]=("C",[
+("mo","Ba con giáp này, ăn mặc thì giản dị, mà tiền để dành không hề ít.","3 con giáp này ăn mặc thì giản dị, mà tiền để dành không hề ít."),
+("h3","Hạng ba, tuổi Mùi. Áo sờn vai vẫn chưa chịu thay. Mà nhà có việc, là có ngay một khoản.","Hạng 3, tuổi Mùi. Áo sờn vai vẫn chưa chịu thay. Mà nhà có việc là có ngay một khoản."),
+("h2","Hạng nhì, tuổi Sửu. Hỏi lương thì bảo, chỉ đủ ăn. Vậy mà mua gì lớn, cũng trả một lần.","Hạng 2, tuổi Sửu. Hỏi lương thì bảo chỉ đủ ăn. Vậy mà mua gì lớn cũng trả một lần."),
+("h1","Hạng nhất, tuổi Tỵ. Kín tiếng nhất nhà. Đến lúc lấy sổ tiết kiệm ra, ai cũng ngỡ ngàng.","Hạng 1, tuổi Tỵ. Kín tiếng nhất nhà. Đến lúc lấy sổ tiết kiệm ra, ai cũng ngỡ ngàng."),
+("dan","Của để dành, không phải để khoe. Mà để lúc khó, mình không phải đi vay.",None),
+("ket","Nhà bạn có ai giống thế này không?",None)])
+V["tv9"]=("C",[
+("mo","Ba con giáp này, miệng thì bảo quên rồi, mà trong lòng nhớ rất lâu.","3 con giáp này miệng thì bảo quên rồi, mà trong lòng nhớ rất lâu."),
+("h3","Hạng ba, tuổi Dần. Ai hỏi cũng bảo quên lâu rồi. Nghe lại bài hát cũ, thì ngồi im lặng.","Hạng 3, tuổi Dần. Ai hỏi cũng bảo quên lâu rồi. Nghe lại bài hát cũ thì ngồi im lặng."),
+("h2","Hạng nhì, tuổi Thìn. Soạn tin nhắn hỏi thăm, rồi lại xoá. Vì sĩ diện, nên chẳng bao giờ gửi.","Hạng 2, tuổi Thìn. Soạn tin nhắn hỏi thăm rồi lại xoá. Vì sĩ diện nên chẳng bao giờ gửi."),
+("h1","Hạng nhất, tuổi Tuất. Đã thương ai, là thương thật lòng. Xa nhau rồi, vẫn mong người ta sống tốt.","Hạng 1, tuổi Tuất. Đã thương ai là thương thật lòng. Xa nhau rồi, vẫn mong người ta sống tốt."),
+("dan","Nhớ thì cứ nhớ. Nhưng đừng bỏ lỡ người đang ở cạnh mình.",None),
+("ket","Có bài hát nào, cứ nghe là bạn nhớ tới một người không?",None)])
+
+# ---- 27/12/2026 Nhà đất 8h (sổ một tên, vợ có phải ký), 20h (mua nhà đang có người thuê) ----
+V["nd7"]=("A",[
+("mo","Sổ đỏ chỉ ghi tên chồng. Vợ không ký, thì có bán được không?",None),
+("chung","Đất mua trong lúc đang là vợ chồng, thường là của chung. Sổ ghi một tên, vẫn là của hai người.",None),
+("ky","Nhà đất của chung, muốn bán thì hai vợ chồng phải thoả thuận bằng văn bản. Thiếu một người, sau này dễ kéo nhau ra toà.",None),
+("rieng","Còn đất được thừa kế riêng, hoặc được cho riêng, thì là của riêng. Nhưng phải có giấy tờ chứng minh.",None),
+("hoi","Nên đi mua đất, thấy sổ chỉ có một tên, hãy hỏi ba câu.","Nên đi mua đất, thấy sổ chỉ có một tên, hãy hỏi 3 câu."),
+("hoi","Đất này có từ năm nào? Anh chị cưới năm nào? Cả hai có cùng ký không?",None),
+("du","Đủ hai chữ ký, mình mới yên tâm xuống tiền.",None),
+CTA_ND])
+V["nd8"]=("A",[
+("mo","Mua nhà xong, cầm chìa khoá tới mở cửa. Bên trong, có người đang ở.",None),
+("thue","Họ bảo: tôi thuê nhà này, hợp đồng còn hai năm nữa.","Họ bảo: tôi thuê nhà này, hợp đồng còn 2 năm nữa."),
+("duoi","Mình là chủ mới, có bắt họ dọn đi ngay được không? Thường là không.",None),
+("luat","Theo Luật Nhà ở, người thuê được ở tiếp tới hết hạn hợp đồng. Chủ mới phải làm theo hợp đồng cũ, trừ khi hai bên thoả thuận khác.","Theo Luật Nhà ở, người thuê được ở tiếp, tới hết hạn hợp đồng. Chủ mới phải làm theo hợp đồng cũ, trừ khi hai bên thoả thuận khác."),
+("xem","Nên trước khi đặt cọc, hãy hỏi: nhà có ai đang thuê không?",None),
+("xem","Rồi xin xem hợp đồng thuê. Còn bao lâu? Tiền cọc của khách, ai đang giữ?",None),
+("ngay","Muốn nhận nhà trống, thì ghi rõ ngày giao nhà vào giấy đặt cọc.",None),
+CTA_ND])
