@@ -1,5 +1,23 @@
 [
  {
+  "id": "McjMaGQEcvA",
+  "kenh": "phim",
+  "ten": "Giỗ Tôi, Tôi Về - Tập 8: Mở ngôi mộ ra, bên trong không có ai",
+  "tom": "Cả làng đứng chết lặng trước ngôi mộ. Ông lão trông nghĩa trang chỉ nói đúng một câu, và mặt ông Lực trắng bệch.",
+  "bia": "bia/McjMaGQEcvA.jpg",
+  "luc": "2026-12-27T14:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "BZMXkoRmFZQ",
+  "kenh": "be_go",
+  "ten": "Con gấu biết nhại | Chuyện bố và con gái",
+  "tom": "Con gấu bông biết nhại. Nửa đêm lỡ tay bấm vào, anh nghe lại đúng những câu mình vẫn quát con. Trẻ con không nhớ hết lời mình dạy, nhưng nhớ giọng mình nói.",
+  "bia": "bia/BZMXkoRmFZQ.jpg",
+  "luc": "2026-12-27T13:00:00Z",
+  "giay": 53
+ },
+ {
   "id": "-r2-6gG4RpU",
   "kenh": "be_go",
   "ten": "Vợ mua gì mà lắm thế? | Chuyện vợ chồng",
@@ -7,6 +25,15 @@
   "bia": "bia/-r2-6gG4RpU.jpg",
   "luc": "2026-12-27T01:00:00Z",
   "giay": 47
+ },
+ {
+  "id": "-NPAjZNZqnY",
+  "kenh": "phim",
+  "ten": "Giỗ Tôi, Tôi Về - Tập 5: Tấm thiệp cưới chỉ in đúng một bản",
+  "tom": "Hai giờ sáng, Thắm lẻn vào xưởng thuyền của chồng. Trong góc tối, một que diêm loé lên, có người đã ngồi chờ sẵn.",
+  "bia": "bia/-NPAjZNZqnY.jpg",
+  "luc": "2026-12-27T01:00:00Z",
+  "giay": 96
  },
  {
   "id": "PHW6jhTdKxg",
@@ -18,13 +45,31 @@
   "giay": 44
  },
  {
-  "id": "iT76eELf1t4",
-  "kenh": "tong_hop",
-  "ten": "Bữa sáng của bạn đang bỏ trốn. Chọn một món đi",
-  "tom": "Bữa sáng của bạn đang bỏ trốn. Chọn một món đi. 🏁",
-  "bia": "bia/iT76eELf1t4.jpg",
-  "luc": "2026-12-26T01:45:00Z",
-  "giay": 36
+  "id": "Vg8CTTH2u4Q",
+  "kenh": "phim",
+  "ten": "Giỗ Tôi, Tôi Về - Tập 1: Hôm nay giỗ tôi, tôi về ăn cỗ",
+  "tom": "Cả làng tưởng chị đã mất bảy năm. Hôm nay, chị đeo khẩu trang, ngồi ngay mâm cuối trong đám giỗ của chính mình.",
+  "bia": "bia/Vg8CTTH2u4Q.jpg",
+  "luc": "2026-12-26T04:37:41Z",
+  "giay": 0
+ },
+ {
+  "id": "GsaUrJIZBpw",
+  "kenh": "phim",
+  "ten": "Một Phần Trăm Pin - Tập 9: Cha đang ngừng tim, sao ký được giấy? | Phim ngắn trùng sinh",
+  "tom": "Thịnh giơ tờ giấy có chữ ký của cha, đòi cả công ty. Nhưng đúng giờ ký đó, tim cha đã ngừng đập.",
+  "bia": "bia/GsaUrJIZBpw.jpg",
+  "luc": "2026-12-26T04:37:37Z",
+  "giay": 0
+ },
+ {
+  "id": "Lq9oSXVFA3w",
+  "kenh": "phim",
+  "ten": "Một Phần Trăm Pin - Tập 8: Con trai bán nhà, bỏ mẹ ở bến xe | Phim ngắn trùng sinh",
+  "tom": "Bà ký giấy mà không đọc. Một tiếng sau, bà không còn nhà. Người chìa cho bà gói xôi lại là người bà từng khinh nhất.",
+  "bia": "bia/Lq9oSXVFA3w.jpg",
+  "luc": "2026-12-26T04:37:33Z",
+  "giay": 0
  },
  {
   "id": "HGdJkxemuwI",
@@ -43,6 +88,15 @@
   "bia": "bia/7sCRSPUIyyk.jpg",
   "luc": "2026-12-26T01:00:00Z",
   "giay": 72
+ },
+ {
+  "id": "iT76eELf1t4",
+  "kenh": "tong_hop",
+  "ten": "Bữa sáng của bạn đang bỏ trốn. Chọn một món đi",
+  "tom": "Bữa sáng của bạn đang bỏ trốn. Chọn một món đi. 🏁",
+  "bia": "bia/iT76eELf1t4.jpg",
+  "luc": "2026-12-26T01:00:00Z",
+  "giay": 36
  },
  {
   "id": "V73mDXj-FWU",
