@@ -1,5 +1,14 @@
 [
  {
+  "id": "6F_ZGU9T4No",
+  "kenh": "be_go",
+  "ten": "Cả ngày trả lời mọi người, còn chính mình? | Thẻ Soi Tâm",
+  "tom": "Cả ngày trả lời tin nhắn của bao nhiêu người, mà chưa hỏi chính mình lấy một câu. Mỗi tối một lá, vài phút nhìn lại.",
+  "bia": "bia/6F_ZGU9T4No.jpg",
+  "luc": "2026-12-27T14:30:00Z",
+  "giay": 35
+ },
+ {
   "id": "McjMaGQEcvA",
   "kenh": "phim",
   "ten": "Giỗ Tôi, Tôi Về - Tập 8: Mở ngôi mộ ra, bên trong không có ai",
@@ -24,7 +33,7 @@
   "tom": "Kẻ thù đã biết chị còn sống. Sáu giờ sáng, máy xúc sẽ ra tận mộ. Còn trên giấy tờ, chị đã mất bảy năm.",
   "bia": "bia/6OydJNfkjuU.jpg",
   "luc": "2026-12-27T13:00:00Z",
-  "giay": 0
+  "giay": 86
  },
  {
   "id": "V5vLBwj02Zs",
@@ -33,7 +42,7 @@
   "tom": "Bảy năm, đêm nào anh cũng thắp đèn chờ vợ. Sáng hôm ấy, con gái hỏi chính mẹ mình một câu mà không hề biết.",
   "bia": "bia/V5vLBwj02Zs.jpg",
   "luc": "2026-12-27T07:00:00Z",
-  "giay": 0
+  "giay": 86
  },
  {
   "id": "-r2-6gG4RpU",
@@ -54,13 +63,49 @@
   "giay": 96
  },
  {
+  "id": "IvbLdmWjWbg",
+  "kenh": "be_go",
+  "ten": "Chọn một lá: 1, 2 hay 3? | Thẻ Soi Tâm",
+  "tom": "Ba lá úp, ba câu hỏi. Chọn một lá rồi thì đừng đổi.",
+  "bia": "bia/IvbLdmWjWbg.jpg",
+  "luc": "2026-12-27T00:30:00Z",
+  "giay": 44
+ },
+ {
+  "id": "7bi9Apb4TGs",
+  "kenh": "be_go",
+  "ten": "Có một giọng nói mình chỉ dùng với người nhà | Chuyện gia đình",
+  "tom": "Người ngoài lỡ lời, mình bỏ qua. Người nhà hỏi thêm một câu, mình đã gắt. Tối nay thử hỏi lại mình một câu.",
+  "bia": "bia/7bi9Apb4TGs.jpg",
+  "luc": "2026-12-26T14:30:00Z",
+  "giay": 40
+ },
+ {
+  "id": "gs8Ekym81Mk",
+  "kenh": "tong_hop",
+  "ten": "Bánh bao đang tìm cách thoát khỏi nồi hấp",
+  "tom": "Bánh bao đang tìm cách thoát khỏi nồi hấp. 🚪",
+  "bia": "bia/gs8Ekym81Mk.jpg",
+  "luc": "2026-12-26T14:30:00Z",
+  "giay": 29
+ },
+ {
+  "id": "NdzXlZWfdKw",
+  "kenh": "tong_hop",
+  "ten": "Cô gái trong tranh biết quay đầu",
+  "tom": "Bạn mua bức tranh cũ vẽ một cô gái ngồi quay lưng. Đêm thứ ba, cô ấy nhìn thẳng vào bạn.",
+  "bia": "bia/NdzXlZWfdKw.jpg",
+  "luc": "2026-12-26T14:00:00Z",
+  "giay": 50
+ },
+ {
   "id": "rmBq9PpiDeY",
   "kenh": "phim",
   "ten": "Giỗ Tôi, Tôi Về - Tập 4: Không phải con tôi, nhưng tôi vẫn nhận",
   "tom": "Nhìn bàn tay người dưới sông, bà biết ngay không phải con mình. Nhưng có một kẻ đang đứng sau lưng, chờ bà trả lời.",
   "bia": "bia/rmBq9PpiDeY.jpg",
   "luc": "2026-12-26T14:00:00Z",
-  "giay": 0
+  "giay": 93
  },
  {
   "id": "PHW6jhTdKxg",
@@ -72,13 +117,76 @@
   "giay": 44
  },
  {
+  "id": "qco2F-45cvQ",
+  "kenh": "tu_vi",
+  "ten": "Mua đất rẻ, vuông vắn mà không có đường vào: có nên mua?",
+  "tom": "Mảnh đất vuông vắn, rẻ hơn hẳn xung quanh. Nhìn kỹ thì thiếu đúng một thứ: đường vào.",
+  "bia": "bia/qco2F-45cvQ.jpg",
+  "luc": "2026-12-26T13:00:00Z",
+  "giay": 45
+ },
+ {
+  "id": "44AfqrLfJNU",
+  "kenh": "tu_vi",
+  "ten": "3 con giáp duyên đến muộn mà cưới xong lại rất bền",
+  "tom": "3 con giáp duyên đến muộn, mà cưới xong lại rất bền.",
+  "bia": "bia/44AfqrLfJNU.jpg",
+  "luc": "2026-12-26T13:00:00Z",
+  "giay": 35
+ },
+ {
+  "id": "4jBb2txIenQ",
+  "kenh": "tong_hop",
+  "ten": "Thang máy dừng ở tầng không có thật",
+  "tom": "12 giờ đêm, thang máy dừng ở một tầng không có trên bảng nút. Ngoài hành lang, cửa nào cũng ghi tên bạn.",
+  "bia": "bia/4jBb2txIenQ.jpg",
+  "luc": "2026-12-26T13:00:00Z",
+  "giay": 56
+ },
+ {
+  "id": "gIFUBIOhIuY",
+  "kenh": "tong_hop",
+  "ten": "Chín mảnh xương trán trong chiếc hộp nhỏ | Người Chăm",
+  "tom": "Thân xác đã hóa tro, người ta vẫn giữ lại chín mảnh xương trán, mài tròn như đồng xu, cất trong một chiếc hộp nhỏ.",
+  "bia": "bia/gIFUBIOhIuY.jpg",
+  "luc": "2026-12-26T13:00:00Z",
+  "giay": 68
+ },
+ {
   "id": "J9417hgOlwc",
   "kenh": "phim",
   "ten": "Giỗ Tôi, Tôi Về - Tập 3: Cả làng khóc trước mộ, khóc nhầm người",
   "tom": "Đêm bão ấy, trên con đò có hai người. Một chiếc áo mưa vàng đã làm cả làng nhận nhầm.",
   "bia": "bia/J9417hgOlwc.jpg",
   "luc": "2026-12-26T13:00:00Z",
+  "giay": 89
+ },
+ {
+  "id": "N-vLoBQRYno",
+  "kenh": "tong_hop",
+  "ten": "Cuối tuần này làm gì? Để cục đá quyết định",
+  "tom": "Cuối tuần này làm gì? Để cục đá quyết định. 🎯",
+  "bia": "bia/N-vLoBQRYno.jpg",
+  "luc": "2026-12-26T12:45:00Z",
+  "giay": 27
+ },
+ {
+  "id": "M6reKbPVTM0",
+  "kenh": "tong_hop",
+  "ten": "Mẹ trẻ lại 20 tuổi, đúng một ngày",
+  "tom": "Mẹ bạn trẻ lại 20 tuổi, đúng một ngày. Rồi có người đưa mẹ tờ giấy: ký vào là trẻ mãi, nhưng sẽ chưa từng có bạn.",
+  "bia": "bia/M6reKbPVTM0.jpg",
+  "luc": "2026-12-26T08:00:00Z",
   "giay": 0
+ },
+ {
+  "id": "4hcad7Gr00o",
+  "kenh": "tong_hop",
+  "ten": "Cái vòng này có một lỗ hổng. Giống kế hoạch của bạn",
+  "tom": "Cái vòng này có một lỗ hổng. Giống kế hoạch của bạn. 🌀",
+  "bia": "bia/4hcad7Gr00o.jpg",
+  "luc": "2026-12-26T08:00:00Z",
+  "giay": 31
  },
  {
   "id": "B0cT8sjtvuo",
@@ -86,8 +194,17 @@
   "ten": "Giỗ Tôi, Tôi Về - Tập 2: Mẹ nhìn mặt con, rồi đuổi đi",
   "tom": "Mẹ ruột nhìn thẳng mặt con gái rồi bảo đuổi nó đi. Nhưng trong nắm xôi bà đưa, có một mẩu giấy.",
   "bia": "bia/B0cT8sjtvuo.jpg",
-  "luc": "2026-12-26T07:00:00Z",
+  "luc": "2026-12-26T07:00:18Z",
   "giay": 90
+ },
+ {
+  "id": "g9kPiwCvqiM",
+  "kenh": "tong_hop",
+  "ten": "Chân trần nhảy vào lửa mà không bỏng | Người Pà Thẻn",
+  "tom": "Bốc than hồng bằng tay không, rồi chân trần nhảy vào đống lửa. Người xem kể lại, họ không hề bị bỏng.",
+  "bia": "bia/g9kPiwCvqiM.jpg",
+  "luc": "2026-12-26T07:00:00Z",
+  "giay": 0
  },
  {
   "id": "GsaUrJIZBpw",
@@ -117,6 +234,33 @@
   "giay": 88
  },
  {
+  "id": "1B1Y9jO1gcE",
+  "kenh": "tong_hop",
+  "ten": "Người rơm Lô Lô: không ai được nhìn thẳng vào nó",
+  "tom": "Khi nó đi qua, không ai được nhìn thẳng vào nó. Toàn thân phủ cỏ, mặt chỉ hở hai con mắt và cái miệng.",
+  "bia": "bia/1B1Y9jO1gcE.jpg",
+  "luc": "2026-12-26T04:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "HsMqPjeDG0Q",
+  "kenh": "tu_vi",
+  "ten": "3 kiểu nhà tiền vào rồi lại ra | Phong thủy tài lộc",
+  "tom": "Ba kiểu nhà tiền vào rồi lại ra. Kiểu số một, rất nhiều nhà đang mắc. Nhà bạn có dính kiểu nào không?",
+  "bia": "bia/HsMqPjeDG0Q.jpg",
+  "luc": "2026-12-26T02:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "OkUapiAP4aQ",
+  "kenh": "tong_hop",
+  "ten": "Sáng nay con mèo nhà bạn mở miệng đòi họp",
+  "tom": "Sáng nay con mèo nhà bạn bỗng mở miệng: \"Ngồi xuống, họp!\" Và nó có cả một tập hồ sơ về bạn.",
+  "bia": "bia/OkUapiAP4aQ.jpg",
+  "luc": "2026-12-26T02:00:00Z",
+  "giay": 0
+ },
+ {
   "id": "HGdJkxemuwI",
   "kenh": "be_go",
   "ten": "Ba cuộc gọi nhỡ của mẹ",
@@ -124,6 +268,24 @@
   "bia": "bia/HGdJkxemuwI.jpg",
   "luc": "2026-12-26T01:00:00Z",
   "giay": 42
+ },
+ {
+  "id": "VTN1AR9l7DY",
+  "kenh": "tu_vi",
+  "ten": "Sổ đỏ ghi 100 m², đo thực tế 108 m²: 8 mét thừa là của ai?",
+  "tom": "Sổ ghi 100 m², đo thực tế được 108 m². 8 mét thừa ra có phải của mình không?",
+  "bia": "bia/VTN1AR9l7DY.jpg",
+  "luc": "2026-12-26T01:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "R5GZq7F2VhY",
+  "kenh": "tu_vi",
+  "ten": "3 con giáp mất của rồi, của lại tìm về",
+  "tom": "3 con giáp mất của rồi, của lại tìm về.",
+  "bia": "bia/R5GZq7F2VhY.jpg",
+  "luc": "2026-12-26T01:00:00Z",
+  "giay": 0
  },
  {
   "id": "7sCRSPUIyyk",
@@ -178,6 +340,15 @@
   "bia": "bia/DHnLQOdmeio.jpg",
   "luc": "2026-12-25T13:00:00Z",
   "giay": 45
+ },
+ {
+  "id": "m9DvlmclCBw",
+  "kenh": "tu_vi",
+  "ten": "3 con giáp hay được ông bà về báo mộng",
+  "tom": "3 con giáp hay được ông bà về báo mộng.",
+  "bia": "bia/m9DvlmclCBw.jpg",
+  "luc": "2026-12-25T13:00:00Z",
+  "giay": 0
  },
  {
   "id": "QTwp1X_ew74",
