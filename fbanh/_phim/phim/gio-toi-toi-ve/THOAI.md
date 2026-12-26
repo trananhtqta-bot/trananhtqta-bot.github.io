@@ -99,18 +99,127 @@ H: Con về vì cái này. Thiệp cưới của anh Tùng, với cái Lụa.
 B: Thiệp nào? Nhà này, có ai cưới xin gì đâu!
 R: Vậy ai đã gửi tấm thiệp, để dụ chị về? Người chồng, hay kẻ thù?
 
-## Đang treo sau tập 4 (tập 5 phải nối vào)
-- Ai gửi tấm thiệp? Đáp án: Tùng, chỉ in đúng một tấm (DAN_Y mục 5). Tập 5 mở ngay từ đây, vẫn đêm 12 rạng 13.
-- Vì sao ông Thuần không ngạc nhiên khi thấy vòng ngọc: mộ đã rỗng (trả ở tập 8). Đừng để ai nói ra trước.
-- Con cá vàng trên vòng: đã hiện trong hình tập 4, chưa ai nhắc bằng lời (trả ở tập 9).
-- Lực đòi dời mộ "tuần sau". Lực chưa biết Thắm còn sống.
-- Cuốn sổ Duyên lấy: tập 3 mới nói "lấy cuốn sổ rồi", chưa nói sổ ở đâu. Tập 5 nói hộp thiếc giấu dưới ván đò.
-- Bé Na mới thấy nốt ruồi, chưa biết cô là mẹ. Ở tập 2 bà bảo "Mẹ cháu chết rồi".
+## Tập 5: Tấm thiệp cưới chỉ in đúng một bản
+R: Tấm thiệp cưới này, chỉ in đúng một bản.
+R: Bà Mận không biết. Cả làng cũng không ai biết. Vậy ai đã gửi nó, đến tận tay chị?
+H: Mẹ ơi, chuyện thiệp để sau. Con phải tìm bằng được cái hộp thiếc của chị Duyên.
+R: Đêm ấy, Duyên giấu cuốn sổ trong một hộp bánh cáy, ngay dưới ván đò của Thắm.
+R: Nghe nhắc đến cái hộp, ông Thuần bỗng quay mặt đi.
+B: Cái đò vỡ, thằng Tùng vớt lên rồi. Nó để ở xưởng, không cho ai đụng vào.
+R: Hai giờ sáng. Thắm lẻn vào xưởng đóng thuyền của chồng.
+R: Con đò cũ vẫn nằm đó. Nó đã vỡ đôi, mà được ai ghép lại, từng mảnh một.
+R: Chị vừa quỳ xuống cạy tấm ván, thì trong góc tối, một que diêm loé lên.
+K: Em về rồi à.
+R: Tùng ngồi đó, trên đống gỗ. Hình như, anh đã ngồi chờ từ lâu lắm rồi.
+H: Anh... anh biết là em sao?
+K: Anh biết từ lúc bưng mâm. Em bịt mặt, nhưng đôi mắt em, anh quên làm sao được.
+H: Biết em còn sống, sao anh vẫn cưới cái Lụa?
+K: Anh có cưới ai đâu. Cái thiệp ấy, là do anh làm ra.
+K: Áo len gửi cho cái Na, cổ áo nào cũng lỡ mất một mũi. Chỉ có em đan như thế.
+R: Anh lần theo dấu bưu điện, ra tận làng chài. Rồi đứng từ xa, nhìn chị ngồi vá lưới.
+H: Anh tìm thấy em rồi, sao không gọi em?
+K: Em bỏ đi, chắc phải có lý do. Anh sợ gọi, em lại đi mất.
+K: Nên anh mới gửi tấm thiệp. Nếu còn thương anh, thì thể nào em cũng về.
+R: Bảy năm rồi, Thắm mới lại được khóc trên vai chồng.
+R: Nhưng ngoài cửa xưởng, có một người đang đứng nghe hết. Là Lụa.
+R: Lụa thầm thương anh rể, đã bảy năm nay. Cô sẽ mừng cho chị, hay là hận chị?
+
+## Tập 6: Mẹ cháu về, có nhận ra cháu không cô?
+R: Bảy năm, đêm nào anh cũng thắp đèn, chờ người vợ đã chết.
+R: Cả làng đều cười anh khờ. Mưa bão thế nào, anh cũng xách đèn ra bến.
+K: Ai cũng bảo, người nằm dưới mộ là em. Chỉ có anh là không tin.
+H: Sao anh không hỏi mẹ?
+K: Anh hỏi rồi. Mẹ chỉ bảo, thôi quên nó đi, mà nuôi con cho tốt.
+R: Thắm lật tấm ván đáy đò lên. Ở đó có cái hốc nhỏ, nơi Duyên giấu hộp thiếc.
+R: Nhưng bên trong, trống không.
+H: Mất rồi. Không có cuốn sổ ấy, thì lấy gì mà tố cáo lão Lực?
+H: Hôm anh kéo đò lên, có ai ở đó không?
+K: Chỉ có mỗi ông Thuần, ra phụ anh một tay.
+R: Trời vừa sáng, ngoài sân đã có tiếng chân chạy lạch bạch.
+N: Bố ơi, cơm bà nấu này! Ơ, cô có nốt ruồi!
+H: Cô... cô đến nhờ bố cháu, sửa hộ cái thuyền.
+N: Đêm nào bố cháu cũng ra bến thắp đèn. Bố bảo, để mẹ nhìn thấy đường mà về.
+N: Nhưng mà lỡ mẹ cháu về thật, mẹ có nhận ra cháu không hả cô?
+H: Có chứ. Mẹ nào, cũng nhận ra con mình.
+R: Con bé cười toe, rồi chạy đi. Nó không biết, người vừa trả lời, chính là mẹ nó.
+R: Tối hôm ấy, Lụa đứng chặn ngay trước cửa xưởng.
+Y: Anh mượn tên em, để gọi chị ấy về. Anh có hỏi em một câu nào không?
+K: Anh xin lỗi. Trước giờ, anh chỉ coi em là em gái.
+Y: Bảy năm em chăm con cho chị ấy. Bảy năm đấy, anh biết không?
+R: Lụa bỏ chạy giữa đêm. Rồi cô dừng lại, trước cổng nhà ông Lực.
+R: Lụa đến đó để làm gì? Để tố cáo chị gái, hay để trả một món nợ?
+
+## Tập 7: Giỗ năm sau, sẽ là giỗ thật
+L: Nhắn với cái Thắm. Giỗ năm sau, sẽ là giỗ thật.
+R: Mười một giờ đêm. Ông Lực đến tận nhà bà Mận. Ông ta đã biết, Thắm còn sống.
+B: Con tôi mất bảy năm rồi. Ông say à?
+L: Có người mách tôi cả rồi. Nốt ruồi dưới mắt ấy, lẫn vào đâu được.
+L: Đúng sáu giờ sáng mai, máy xúc của tôi sẽ dời ngôi mộ ấy. Giấy tờ, tôi có đủ.
+R: Ông ta đi rồi, Thắm mới dám bước ra. Chị cùng Tùng, chạy thẳng đến công an xã.
+R: Trực đêm hôm ấy là anh Vinh, vừa chuyển về xã được ba tháng.
+H: Tôi là Đỗ Thị Thắm. Tôi đến để trình báo.
+T: Theo giấy tờ, thì chị Thắm, đã mất bảy năm rồi.
+H: Nhưng tôi đang ngồi ngay trước mặt anh đây.
+R: Anh Vinh nhìn tấm ảnh trong hồ sơ. Rồi nhìn lên, nốt ruồi dưới mắt chị.
+T: Tôi tin chị. Nhưng muốn bắt người, thì phải có chứng cứ.
+H: Có một cuốn sổ. Nhưng mà, mất rồi.
+R: Cùng lúc ấy ở nhà, bà Mận nắm chặt lấy tay ông Thuần.
+B: Bác ơi. Cái thứ ở dưới ngôi mộ ấy, không thể để nó lấy được.
+P: Bà cứ để cho nó đào.
+R: Hai người không biết, sau cánh cửa, có một bóng người đứng nghe.
+R: Sáu giờ sáng. Cả làng kéo nhau ra nghĩa trang.
+G: Mộ người ta mà cũng xúc. Ác quá đi mất!
+B: Tôi xin ông. Đừng động vào mộ con tôi!
+L: Xúc đi.
+R: Chiếc gầu sắt cắm phập xuống đất. Đúng lúc ấy, ông Thuần mỉm cười.
+R: Vì sao ông Thuần lại cười? Vì ông đã bỏ cuộc, hay vì ông chờ ngày này lâu rồi?
+
+## Tập 8: Mở ngôi mộ ra, bên trong không có ai
+R: Ngôi mộ mở ra. Bên trong, không có ai.
+R: Cả làng đứng chết lặng. Bao năm nay, họ thắp hương cho một nấm đất rỗng.
+L: Người đâu? Người nằm dưới này, đâu rồi?
+P: Con gái tôi, tôi đưa nó về nhà lâu rồi.
+R: Cả nghĩa trang ồ lên. Con gái ông Thuần là Duyên, vợ của ông Lực.
+G: Ơ, cái Duyên ôm tiền, bỏ đi theo trai cơ mà?
+P: Nó chưa từng bỏ đi đâu cả. Nó mất, ngay trong đêm đò chìm.
+P: Bảy năm trước, cả làng đi đưa con gái tôi. Mà lại khóc nhầm tên người khác.
+R: Bốn năm trước, hai người già đã lặng lẽ đưa Duyên về, nằm dưới gốc bưởi vườn nhà.
+P: Tôi đợi mãi ngày này. Để chính tay nó, đào lên cho cả làng thấy.
+R: Có người chợt hỏi, thế còn cái Thắm đâu? Không một ai trả lời.
+R: Nấp sau rặng tre, Thắm bịt chặt miệng, để khỏi bật khóc.
+R: Rồi, một người thợ kêu lên. Ngay dưới chân bia, chỗ đất vẫn còn mới, có một vật lấp lánh.
+R: Một chiếc hộp thiếc, khoá kín.
+H: Hộp của chị Duyên!
+R: Mặt ông Lực trắng bệch. Vì ông ta cũng nhận ra nó.
+L: Đây là đồ của vợ tôi. Tôi là chồng, thì tôi giữ!
+K: Không được! Phải chờ anh Vinh đến đã!
+R: Nhưng anh Vinh không đến. Có người báo tin giả, lừa anh sang tận đầu xã bên kia.
+R: Ông Lực ôm chiếc hộp lên xe, phóng thẳng về nhà.
+P: Cái hộp ấy, là tôi giấu. Tôi định để nó đào lên, trước mặt công an. Ai ngờ, nó cao tay hơn.
+R: Trong sân nhà ông Lực, một đống lửa đã cháy sẵn.
+L: Đốt đi, là hết.
+R: Cuốn sổ sắp cháy thành tro. Thắm nên liều đến cướp lại, hay là chờ anh Vinh?
+
+## Đang treo sau tập 8 (tập 9 phải nối vào)
+- Mốc: sáng 14 tháng 10 âm. Lực đang giơ hộp thiếc trước đống lửa trong sân nhà. Tập 9 mở: hộp cháy, bên trong là bánh cáy cháy đen (hộp đã bị tráo).
+- Ai tráo hộp: Lụa. Đã gài: tập 7 có bóng người đứng sau cánh cửa nghe bà Mận nói "cái thứ ở dưới ngôi mộ" (chính là Lụa, đêm 13); tập 8 "chỗ đất vẫn còn mới" dưới chân bia (Lụa vừa đào đêm qua). Trả ở tập 9, 10.
+- Lụa đứng trước cổng nhà Lực cuối tập 6 (câu hỏi "trả món nợ"): cô quay về, KHÔNG báo. Trả ở tập 10, kèm việc lỡ miệng bảy năm trước vì đang nợ tiền Lực.
+- Ai mách Lực rằng Thắm còn sống (tập 7 "có người mách tôi cả rồi"): bà hàng xóm kể chuyện nốt ruồi ở đám giỗ, không phải Lụa. Nói rõ ở tập 9 hoặc 10 để giải oan cho Lụa.
+- Ổ khoá có lỗ hình con cá (đã vẽ trong hopthiec), khớp con cá vàng trên vòng ngọc. Chưa ai nói ra. Trả tập 9.
+- Ông Thuần giấu hộp vào mộ, định cho Lực tự đào lên trước mặt công an. Anh Vinh bị báo tin giả nên tới muộn. Vì sao ông Thuần không nói sớm: hộp khoá không mở được, sợ thêm người chết (chưa nói bằng lời, nên nói ở tập 9).
+- Cả làng đã biết Duyên mất đêm đò chìm, mộ nằm ở vườn ông Thuần. Có người hỏi "còn cái Thắm đâu", không ai trả lời: làng CHƯA biết Thắm sống. Lực ĐÃ biết.
+- Vì Lực đã biết Thắm sống, tập 11 câu "Tao thấy mày chìm rồi mà!" phải là do ông ta tưởng người mặc áo mưa vàng là DUYÊN, không phải Thắm.
+- Anh Vinh tin Thắm nhưng cần chứng cứ. Bé Na chưa biết cô nốt ruồi là mẹ; đã hỏi "mẹ có nhận ra cháu không".
+- Lụa thầm thương Tùng bảy năm, vừa bị từ chối.
+- Tiền gửi mỗi tháng cho bà Mận: CHƯA nhắc lần nào, phải gài ở tập 9 hoặc 10 thì tập 12 mới để ngỏ được.
 
 ## Ghi chú kỹ thuật
 - Giọng chị đọc chữ "giỗ" nghe hơi giống "dũ": tránh để Thắm nói chữ này, để lời kể (giọng anh) nói.
 - mota.py: thêm tên tập, câu móc, câu hỏi tập mới vào bảng T rồi chạy `python3 mota.py YYYY-MM-DD 5 6 7 8` ra bai.json cho xep.py (tự xếp giờ 8, 14, 20, 21).
 - Đọc lại câu lỗi: `NGHE=large-v3-turbo DAT=.93 python3 docb.py N số số` (nghe chuẩn hơn hẳn bản small, chậm hơn).
 - giong.json có thêm số thứ ba: nâng cao độ giọng (bé Na 1.16).
-- Mặt người có sẵn: K tung (d:'xua'), Y lua, L luc. Anh Vinh (T) CHƯA vẽ, cần trước tập 7. Cần thêm bối cảnh: xưởng thuyền của Tùng (tập 5), sân nhà Lực (6), lễ động thổ (11).
+- Đủ mặt người, kể cả anh Vinh (T). Bối cảnh thêm từ tập 5: xuong, xuongs (sáng), bendem, nhaluc, sanluc, trucban, vuon. Đồ vật: hopthiec, dova, mayxuc, homo, diem, lua3. Còn thiếu: lễ động thổ (11), toà hoặc nhà ngày vui (12).
+- nghe.py: `HF_HUB_OFFLINE=1 python3 nghe.py N` nghe lại cả tập bằng bản large-v3-turbo, in câu lệch. Đừng chạy docb.py với NGHE=large cùng lúc với việc khác: tràn 8GB bộ nhớ, bị ngắt, giọng cũ còn nguyên mà không báo; kiểm giờ sửa file w/eN/số.wav.
+- Lần đầu cần chạy đọc giọng mẫu khi còn mạng (tải thêm speaker_encoder), sau đó mới đặt HF_HUB_OFFLINE=1. Bị 429 thì đợi 3 phút.
+- Xem khung trước khi có giọng: `python3 ghep.py N thu; python3 shot.py k N`.
 - Đừng đặt tên hằng trùng nv.js, lib.js (NG, TH, HA, LE, MI, TA... đã dùng).

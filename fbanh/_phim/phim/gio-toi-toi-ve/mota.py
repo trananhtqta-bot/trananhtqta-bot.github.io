@@ -4,7 +4,11 @@ TEN="Giỗ Tôi, Tôi Về";MA="gio-toi-toi-ve";HT="#GioToiToiVe"
 T={1:("Hôm nay giỗ tôi, tôi về ăn cỗ","Cả làng tưởng chị đã mất bảy năm. Hôm nay, chị đeo khẩu trang, ngồi ngay mâm cuối trong đám giỗ của chính mình.","Thắm nên: 1 là tháo khẩu trang, 2 là bỏ chạy?"),
 2:("Mẹ nhìn mặt con, rồi đuổi đi","Mẹ ruột nhìn thẳng mặt con gái rồi bảo đuổi nó đi. Nhưng trong nắm xôi bà đưa, có một mẩu giấy.","Người ngồi chờ bên mộ là ai: 1 là người giúp chị, 2 là kẻ hại chị?"),
 3:("Cả làng khóc trước mộ, khóc nhầm người","Đêm bão ấy, trên con đò có hai người. Một chiếc áo mưa vàng đã làm cả làng nhận nhầm.","Vì sao mẹ giấu: 1 là thương con, 2 là giấu tội?"),
-4:("Không phải con tôi, nhưng tôi vẫn nhận","Nhìn bàn tay người dưới sông, bà biết ngay không phải con mình. Nhưng có một kẻ đang đứng sau lưng, chờ bà trả lời.","Ai gửi tấm thiệp để dụ chị về: 1 là người chồng, 2 là kẻ thù?")}
+4:("Không phải con tôi, nhưng tôi vẫn nhận","Nhìn bàn tay người dưới sông, bà biết ngay không phải con mình. Nhưng có một kẻ đang đứng sau lưng, chờ bà trả lời.","Ai gửi tấm thiệp để dụ chị về: 1 là người chồng, 2 là kẻ thù?"),
+5:("Tấm thiệp cưới chỉ in đúng một bản","Hai giờ sáng, Thắm lẻn vào xưởng thuyền của chồng. Trong góc tối, một que diêm loé lên, có người đã ngồi chờ sẵn.","Lụa sẽ: 1 là mừng cho chị, 2 là hận chị?"),
+6:("Mẹ cháu về, có nhận ra cháu không cô?","Bảy năm, đêm nào anh cũng thắp đèn chờ vợ. Sáng hôm ấy, con gái hỏi chính mẹ mình một câu mà không hề biết.","Lụa đến nhà ông Lực làm gì: 1 là trả nợ cũ, 2 là tố cáo chị gái?"),
+7:("Giỗ năm sau, sẽ là giỗ thật","Kẻ thù đã biết chị còn sống. Sáu giờ sáng, máy xúc sẽ ra tận mộ. Còn trên giấy tờ, chị đã mất bảy năm.","Vì sao ông Thuần cười: 1 là chờ ngày này lâu rồi, 2 là đã bỏ cuộc?"),
+8:("Mở ngôi mộ ra, bên trong không có ai","Cả làng đứng chết lặng trước ngôi mộ. Ông lão trông nghĩa trang chỉ nói đúng một câu, và mặt ông Lực trắng bệch.","Thắm nên: 1 là chờ anh Vinh, 2 là liều cướp lại chiếc hộp?")}
 def page(n):
     a,b,q=T[n];return f"{TEN.upper()} · Tập {n}/12: {a}\n\n{b}\n\n{q}\n\nBấm {HT} để xem đủ các tập. Phim mới ở https://thaibinh.shop\nTruyện hư cấu, hình và giọng đọc tạo bằng AI.\n\n{HT} #phimngan #chuyenlangque #phimgiadinh"
 def yt(n):

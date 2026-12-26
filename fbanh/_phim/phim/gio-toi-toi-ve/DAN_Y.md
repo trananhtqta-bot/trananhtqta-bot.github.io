@@ -45,3 +45,4 @@ Câu móc: người phụ nữ cả làng tưởng đã chết 7 năm, về ng�
 - Lực nói "tuần sau" dời mộ ở tập 2; tập 7 vì biết Thắm còn sống nên làm gấp.
 - Tới hết tập 4 Lực CHƯA biết Thắm còn sống. Tùng, Lụa đã thấy người đeo khẩu trang ở đám giỗ (Tùng nhận ra ngay từ lúc bưng mâm, tập 5 nói lại).
 - Việc pháp lý nói chừng mực, không nêu mức án.
+- Từ tập 7 Lực ĐÃ biết Thắm còn sống, cả làng thì chưa. Sửa tập 11: Lực hoảng vì tưởng người mặc áo mưa vàng là Duyên về, xem mục treo trong THOAI.md.
