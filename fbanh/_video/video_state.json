@@ -565,6 +565,36 @@
    "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261226-r14-p6c2ut.mp4",
    "post_id": "2143854462930390",
    "buffer_id": "6b2e268120526577bb4252e6"
+  },
+  {
+   "ngay": "2026-12-27",
+   "buoi": "11h",
+   "kieu": 1,
+   "anh": [
+    "fbanh/kho/bego_video/787c7de2f4.jpg",
+    "fbanh/kho/bego_video/243d88b38e.jpg",
+    "fbanh/kho/bego_video/e6d1a8f4d2.jpg"
+   ],
+   "cta": 0,
+   "chu_de": "Việc nhỏ mười phút mà để mai mãi cả tháng",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261227-r11-q8d3zn.mp4",
+   "post_id": "1191734186662803",
+   "buffer_id": "6b2f77fd20526577bbb22fdb"
+  },
+  {
+   "ngay": "2026-12-27",
+   "buoi": "14h",
+   "kieu": 2,
+   "anh": [
+    "fbanh/kho/bego_video/79c63fb948.jpg",
+    "fbanh/kho/bego_video/4c23fd23aa.jpg",
+    "fbanh/kho/bego_video/d3f57fc8ed.jpg"
+   ],
+   "cta": 1,
+   "chu_de": "Chê thì nói ngay, khen thì để trong bụng",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261227-r14-t5k9wb.mp4",
+   "post_id": "1557789119738463",
+   "buffer_id": "6b2f77fd73b72b98a4067409"
   }
  ],
  "chu_de_da_dung": [
@@ -581,7 +611,9 @@
   "Vợ chồng ngồi cạnh nhau mà mỗi người một điện thoại",
   "Nằm xuống rồi mà đầu vẫn lo việc ngày mai",
   "Cho bạn thân vay tiền rồi ngại, không dám nhắc",
-  "Dọn nhà cuối năm, món gì cũng tiếc không nỡ bỏ"
+  "Dọn nhà cuối năm, món gì cũng tiếc không nỡ bỏ",
+  "Việc nhỏ mười phút mà để mai mãi cả tháng",
+  "Chê thì nói ngay, khen thì để trong bụng"
  ],
- "cta_gan_nhat": 3
+ "cta_gan_nhat": 1
 }
