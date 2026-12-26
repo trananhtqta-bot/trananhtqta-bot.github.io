@@ -27,6 +27,15 @@
   "giay": 53
  },
  {
+  "id": "f4YQs6_pOqU",
+  "kenh": "tu_vi",
+  "ten": "Mua nhà đang có người thuê, hợp đồng còn 2 năm: chủ mới có được vào ở?",
+  "tom": "Mua nhà xong, cầm chìa khoá tới mở cửa. Bên trong có người đang ở, họ bảo hợp đồng thuê còn 2 năm nữa.",
+  "bia": "bia/f4YQs6_pOqU.jpg",
+  "luc": "2026-12-27T13:00:00Z",
+  "giay": 47
+ },
+ {
   "id": "6OydJNfkjuU",
   "kenh": "phim",
   "ten": "Giỗ Tôi, Tôi Về - Tập 7: Giỗ năm sau, sẽ là giỗ thật",
@@ -45,6 +54,15 @@
   "giay": 86
  },
  {
+  "id": "EhLfcqXDNmk",
+  "kenh": "tu_vi",
+  "ten": "Quỷ môn trong nhà nằm ở đâu? Phong thủy hướng Đông Bắc",
+  "tom": "Nhà nào cũng có một nơi gọi là Quỷ môn. Nhà bạn thì nằm ở đâu? Phía Đông Bắc nhà bạn đang để gì?",
+  "bia": "bia/EhLfcqXDNmk.jpg",
+  "luc": "2026-12-27T02:00:00Z",
+  "giay": 20
+ },
+ {
   "id": "-r2-6gG4RpU",
   "kenh": "be_go",
   "ten": "Vợ mua gì mà lắm thế? | Chuyện vợ chồng",
@@ -52,6 +70,24 @@
   "bia": "bia/-r2-6gG4RpU.jpg",
   "luc": "2026-12-27T01:00:00Z",
   "giay": 47
+ },
+ {
+  "id": "5HgvX0zfnMo",
+  "kenh": "tu_vi",
+  "ten": "Sổ đỏ chỉ ghi tên chồng, vợ không ký thì có bán được nhà không?",
+  "tom": "Sổ đỏ chỉ ghi tên chồng. Vợ không ký thì có bán được không?",
+  "bia": "bia/5HgvX0zfnMo.jpg",
+  "luc": "2026-12-27T01:00:00Z",
+  "giay": 49
+ },
+ {
+  "id": "jf66qxUQ6bg",
+  "kenh": "tu_vi",
+  "ten": "3 con giáp nhìn giản dị mà tiền để dành không hề ít",
+  "tom": "3 con giáp nhìn giản dị, mà tiền để dành không hề ít. Xem hết để biết hạng 1 là tuổi nào.",
+  "bia": "bia/jf66qxUQ6bg.jpg",
+  "luc": "2026-12-27T01:00:00Z",
+  "giay": 36
  },
  {
   "id": "-NPAjZNZqnY",
@@ -108,6 +144,15 @@
   "giay": 93
  },
  {
+  "id": "J9417hgOlwc",
+  "kenh": "phim",
+  "ten": "Giỗ Tôi, Tôi Về - Tập 3: Cả làng khóc trước mộ, khóc nhầm người",
+  "tom": "Đêm bão ấy, trên con đò có hai người. Một chiếc áo mưa vàng đã làm cả làng nhận nhầm.",
+  "bia": "bia/J9417hgOlwc.jpg",
+  "luc": "2026-12-26T13:00:34Z",
+  "giay": 89
+ },
+ {
   "id": "PHW6jhTdKxg",
   "kenh": "be_go",
   "ten": "Chiếc xe tạt đầu",
@@ -153,21 +198,12 @@
   "giay": 68
  },
  {
-  "id": "J9417hgOlwc",
-  "kenh": "phim",
-  "ten": "Giỗ Tôi, Tôi Về - Tập 3: Cả làng khóc trước mộ, khóc nhầm người",
-  "tom": "Đêm bão ấy, trên con đò có hai người. Một chiếc áo mưa vàng đã làm cả làng nhận nhầm.",
-  "bia": "bia/J9417hgOlwc.jpg",
-  "luc": "2026-12-26T13:00:00Z",
-  "giay": 89
- },
- {
   "id": "N-vLoBQRYno",
   "kenh": "tong_hop",
   "ten": "Cuối tuần này làm gì? Để cục đá quyết định",
   "tom": "Cuối tuần này làm gì? Để cục đá quyết định. 🎯",
   "bia": "bia/N-vLoBQRYno.jpg",
-  "luc": "2026-12-26T12:45:00Z",
+  "luc": "2026-12-26T12:00:00Z",
   "giay": 27
  },
  {
