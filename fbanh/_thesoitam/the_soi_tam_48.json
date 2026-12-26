@@ -1,0 +1,194 @@
+[
+ {
+  "so": 1,
+  "cau_hoi": "Hôm nay bạn có cố cãi cho bằng được dù biết mình cũng có phần sai không?"
+ },
+ {
+  "so": 2,
+  "cau_hoi": "Hôm nay bạn có khó chịu chỉ vì người khác không làm theo ý mình không?"
+ },
+ {
+  "so": 3,
+  "cau_hoi": "Hôm nay bạn có khó chịu chỉ vì người khác giỏi hơn mình ở một việc nào đó không?"
+ },
+ {
+  "so": 4,
+  "cau_hoi": "Hôm nay bạn có coi thường ai đó vì nghĩ mình hơn họ không?"
+ },
+ {
+  "so": 5,
+  "cau_hoi": "Hôm nay bạn có khó chịu vì người khác được khen còn mình thì không không?"
+ },
+ {
+  "so": 6,
+  "cau_hoi": "Hôm nay bạn có làm một việc chỉ để được người khác công nhận hoặc khen ngợi không?"
+ },
+ {
+  "so": 7,
+  "cau_hoi": "Hôm nay bạn có cố tỏ ra mình biết nhiều hơn thực tế không?"
+ },
+ {
+  "so": 8,
+  "cau_hoi": "Hôm nay bạn có tự ái khi người khác góp ý cho mình không?"
+ },
+ {
+  "so": 9,
+  "cau_hoi": "Hôm nay bạn có nổi nóng vì một chuyện rất nhỏ không?"
+ },
+ {
+  "so": 10,
+  "cau_hoi": "Hôm nay bạn có phản ứng ngay khi nghe một chuyện không vừa ý mà chưa chịu nghe hết không?"
+ },
+ {
+  "so": 11,
+  "cau_hoi": "Hôm nay bạn có trút bực bội lên một người dù chuyện đó không phải lỗi của họ không?"
+ },
+ {
+  "so": 12,
+  "cau_hoi": "Hôm nay bạn có để một chuyện nhỏ làm mình khó chịu suốt cả buổi không?"
+ },
+ {
+  "so": 13,
+  "cau_hoi": "Hôm nay bạn có khó chịu khi người khác không đáp lại sự quan tâm của mình như bạn mong đợi không?"
+ },
+ {
+  "so": 14,
+  "cau_hoi": "Hôm nay bạn có cố tình không trả lời, không phản hồi hoặc trì hoãn việc trả lời một người vì đang không hài lòng với họ không?"
+ },
+ {
+  "so": 15,
+  "cau_hoi": "Hôm nay bạn có muốn một người phải xin lỗi mình rồi mới chịu bỏ qua không?"
+ },
+ {
+  "so": 16,
+  "cau_hoi": "Hôm nay bạn có cố tình lạnh nhạt, im lặng hoặc tránh mặt ai đó để họ biết bạn đang giận không?"
+ },
+ {
+  "so": 17,
+  "cau_hoi": "Hôm nay bạn có nghĩ mãi về một chuyện đã xảy ra dù không thể thay đổi được nữa không?"
+ },
+ {
+  "so": 18,
+  "cau_hoi": "Hôm nay bạn có kể đi kể lại một chuyện khiến mình bực dù chuyện đó đã qua rồi không?"
+ },
+ {
+  "so": 19,
+  "cau_hoi": "Hôm nay bạn có mong người khác phải nhận hậu quả vì đã làm mình tổn thương không?"
+ },
+ {
+  "so": 20,
+  "cau_hoi": "Hôm nay bạn có nhắc lại lỗi cũ của một người trong một cuộc tranh luận dù chuyện đó không liên quan đến chuyện đang nói không?"
+ },
+ {
+  "so": 21,
+  "cau_hoi": "Hôm nay bạn có nghĩ xấu về ai đó chỉ vì một việc họ làm không?"
+ },
+ {
+  "so": 22,
+  "cau_hoi": "Hôm nay bạn có đọc một tin nhắn rồi tự suy diễn ý xấu dù chưa chắc người gửi có ý đó không?"
+ },
+ {
+  "so": 23,
+  "cau_hoi": "Hôm nay bạn có trách ai đó trước khi biết rõ chuyện gì đã xảy ra không?"
+ },
+ {
+  "so": 24,
+  "cau_hoi": "Hôm nay bạn có nghe người khác kể một chuyện rồi lập tức đứng về một phía không?"
+ },
+ {
+  "so": 25,
+  "cau_hoi": "Hôm nay bạn có cho rằng mình biết người khác đang nghĩ gì mà chưa hỏi họ không?"
+ },
+ {
+  "so": 26,
+  "cau_hoi": "Hôm nay bạn có đổ lỗi cho người khác vì một việc mà mình cũng có phần sai không?"
+ },
+ {
+  "so": 27,
+  "cau_hoi": "Hôm nay bạn có nói một câu làm người khác buồn chỉ vì lúc đó mình đang bực không?"
+ },
+ {
+  "so": 28,
+  "cau_hoi": "Hôm nay bạn có nói xấu một người khi họ không có mặt không?"
+ },
+ {
+  "so": 29,
+  "cau_hoi": "Hôm nay bạn có kể chuyện riêng của người khác cho người không liên quan nghe không?"
+ },
+ {
+  "so": 30,
+  "cau_hoi": "Hôm nay bạn có nói một điều không đúng sự thật để tránh rắc rối cho mình không?"
+ },
+ {
+  "so": 31,
+  "cau_hoi": "Hôm nay bạn có hứa một điều rồi lại không làm không?"
+ },
+ {
+  "so": 32,
+  "cau_hoi": "Hôm nay bạn có biết một lời nói của mình có thể làm người khác tổn thương nhưng vẫn nói không?"
+ },
+ {
+  "so": 33,
+  "cau_hoi": "Hôm nay bạn có việc biết là phải làm nhưng vẫn có để đến lúc khác không?"
+ },
+ {
+  "so": 34,
+  "cau_hoi": "Hôm nay bạn có nhận một phần công sức của người khác như thể đó là thành quả của mình không?"
+ },
+ {
+  "so": 35,
+  "cau_hoi": "Hôm nay bạn có làm sai nhưng tìm lý do để chứng minh rằng đó không phải lỗi của mình không?"
+ },
+ {
+  "so": 36,
+  "cau_hoi": "Hôm nay bạn có nhận ra mình sai nhưng vẫn ngại nhận lỗi hoặc xin lỗi không?"
+ },
+ {
+  "so": 37,
+  "cau_hoi": "Hôm nay bạn có đùn một phần việc của mình cho người khác dù biết đó là trách nhiệm của mình không?"
+ },
+ {
+  "so": 38,
+  "cau_hoi": "Hôm nay bạn có bỏ dở một việc chỉ vì nó khó hoặc không còn hứng thú không?"
+ },
+ {
+  "so": 39,
+  "cau_hoi": "Hôm nay bạn có dùng thời gian làm việc vào những việc không cần thiết chỉ vì mình muốn né việc khó không?"
+ },
+ {
+  "so": 40,
+  "cau_hoi": "Hôm nay bạn có nói chuyện với người thân bằng giọng mà nếu là người ngoài, bạn sẽ không nói như vậy không?"
+ },
+ {
+  "so": 41,
+  "cau_hoi": "Hôm nay bạn có coi sự quan tâm hoặc giúp đỡ của người thân là điều đương nhiên không?"
+ },
+ {
+  "so": 42,
+  "cau_hoi": "Hôm nay bạn có mong người khác phải thay đổi chỉ để bạn cảm thấy dễ chịu hơn không?"
+ },
+ {
+  "so": 43,
+  "cau_hoi": "Hôm nay bạn có mong người khác hiểu mình nhưng lại không chịu nói rõ mình đang nghĩ gì không?"
+ },
+ {
+  "so": 44,
+  "cau_hoi": "Hôm nay bạn có vì đang bực một người mà lại trút sự khó chịu lên một người khác không?"
+ },
+ {
+  "so": 45,
+  "cau_hoi": "Hôm nay bạn có đối xử tốt với một người chỉ vì họ mang lại lợi ích cho mình không?"
+ },
+ {
+  "so": 46,
+  "cau_hoi": "Hôm nay bạn có cầm điện thoại lên nhiều lần chỉ vì thấy chán hoặc không biết làm gì không?"
+ },
+ {
+  "so": 47,
+  "cau_hoi": "Hôm nay bạn có lo một chuyện chưa xảy ra rồi để nó ảnh hưởng đến tâm trạng của mình không?"
+ },
+ {
+  "so": 48,
+  "cau_hoi": "Hôm nay bạn có làm một điều biết là không tốt nhưng vẫn có muốn làm không?"
+ }
+]

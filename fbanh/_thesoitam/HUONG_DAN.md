@@ -1,0 +1,40 @@
+# Video Thẻ Soi Tâm 7h30 và 21h30, page Bè Gỗ Trên Sông [Lumy, 26/12/2026]
+Anh Trần Anh giao 15h47 ngày 26/12/2026: anh cung cấp ảnh, Lumy tự thiết kế; mỗi ngày 2 bài, 7h30 sáng và 21h30 tối, dùng để tự kiếm khách khi chưa có tiền chạy quảng cáo. Mẫu anh ưng: 3 video đầu (s1.py, s2.py, s3.py).
+
+## Mục tiêu
+Người lạ dừng lại trong 3 giây đầu, xem hết, rồi nhắn tin hỏi bộ thẻ. Sản phẩm hiện trong khoảng 5 giây đầu. 25 đến 50 giây, không quá 60.
+
+## Sự thật được nói (không nói quá)
+48 lá câu hỏi, hộp, tờ hướng dẫn, bảng 60 ô ở nắp hộp; 148.000đ (60 tối, chưa tới 2.500đ một tối). KHÔNG bịa: số người mua, lời khen của khách, giảm giá, quà tặng, số lượng còn lại, phí ship, thời gian giao. Không hứa chữa lành, chữa bệnh, đổi vận. Không hù doạ, không xưng thầy, không mê tín. Không nói thẳng người xem đang có bệnh hay khổ. Câu hỏi trên thẻ lấy đúng từng chữ trong the_soi_tam_48.json (thẻ đã in, không sửa); lệch với chữ trên ảnh thẻ thật thì theo ảnh.
+
+## Hai khung giờ
+- 7h30: nhẹ, sáng, "mang một câu hỏi theo suốt hôm nay". Tối đa 2 bài/tuần nói giá.
+- 21h30: lắng, tối, "trước khi ngủ nhìn lại một ngày". 
+- Lời kêu gọi luân phiên: nhắn tin cho Bè Gỗ Trên Sông / tặng người thương / rút tiếp lá khác. Đừng video nào cũng một câu kết.
+
+## Kiểu hook luân phiên (không lặp kiểu trong 4 bài, không lặp lá trong 10 ngày)
+1. Chuyện nhà ai cũng gặp, có lời thoại bong bóng (s1). 2. Chọn một trong ba lá (s2). 3. Cả ngày bận, chưa hỏi mình (s3). 4. Hai người cùng rút một lá, trả lời khác nhau. 5. Một lá, một ngày: đồng hồ chạy từ sáng tới tối. 6. Câu hỏi khó nhất trong hộp là câu nào. 7. Mở hộp, từng món một. 8. Đếm ngược 5 giây để tự trả lời. 9. Tặng ai lá này (vợ, chồng, bố mẹ, bạn). 10. 60 ô đánh dấu, ngày 1 khác ngày 60 (nói về việc đánh dấu, không hứa kết quả). Tự nghĩ thêm. Xem lượt xem, tin nhắn để dồn vào kiểu ăn khách.
+Mỗi ngày đổi màu nền, cách bày chữ, nhịp cắt.
+
+## Ảnh
+- anh/: ảnh thật đã xử lý. c03 c40 c44 c48 (cầm 1 lá), f35 f47 fan (xoè), back (mặt sau), box1 box2 (hộp), open (hộp mở, bảng 60 ô), sh1 sh1b sh2 (tờ hướng dẫn), flat (bày bàn cà phê). d_*.png là bản đồ độ sâu. k_03 40 44 48 35 47 back box: mặt phẳng để dựng 3D.
+- Ảnh mới của anh: Drive, thư mục id 1bOu9SW7Cm3V8aB7G7v4csfqedjKx2l74 (anh thả vào) và anh gửi trong chat. Còn thư mục "Ảnh lá bài" id 1j-utMGZ6JT1dLcQl0R2AI6MqLS_phf8B (ảnh cũ tháng 11, 12). Tải bằng download_file_content, chạy do_sau.py, NHÌN ảnh trước khi dùng, ghi id đã lấy vào state.json. Ảnh có mặt người khác, trẻ em, biển số, giấy tờ thì không dùng.
+- Lá chưa có ảnh thật thì KHÔNG vẽ giả mặt thẻ: đọc câu hỏi bằng chữ to trên nền mờ, hình đi kèm vẫn là ảnh thật (xoè bài, hộp, mặt sau).
+- Có ảnh chụp thẳng một lá mới: làm mặt phẳng như rect.py (4 góc) và prep.py (chỉnh sáng, vá chỗ ngón tay che bằng tranh giống hệt của lá 40), ra k_NN.png. Hai file này viết cho 6 lá đầu, đọc để làm theo, sửa đường dẫn.
+
+## Dựng (làm ở bản chép NGOÀI repo)
+1. `cp -r fbanh/_thesoitam ~/lam && cd ~/lam && bash cai_dat.sh`.
+2. Giọng mẫu A: tải Drive id 1umCJ7__FlQePhrFJ2NyV1riOEnMHQhiu, lưu GIONG_ANH_A_mau.wav trong thư mục làm. KHÔNG đưa file giọng lên repo (repo công khai). Giọng không chạy được thì báo anh, không đổi giọng.
+3. Lời: vN.txt, mỗi dòng một câu, câu ngắn. `v1/bin/python tts.py vN` ra vN_i.wav và vN.json. Dòng khớp dưới 0.85 mà không phải do máy ghi số thì đổi cách viết. Từ hay bị đọc lệch: "rút trúng", "rút tiếp", "soi xong", "khựng lại".
+4. Cảnh: sN.py, import common, có vo, END, Q (Seq), scene(t); chép s1/s2/s3 mà sửa. Công cụ trong eng.py: cam() ảnh có chiều sâu, card() thẻ 3D lật, box() hộp 3D, bg() nền mờ, text() (*chữ vàng*), bubble(), pill(), caption() chữ chạy. common.ket() là cảnh kết. Tiếng động: thêm `def tieng(fx,S,V)` trong sN.py.
+5. Xem thử: `python3 run.py N 24` ra p_vN.jpg, `python3 big.py N:giây ...` ra big.jpg. NHÌN hết: không tràn, không đè, đúng chính tả, chữ nằm trong khoảng y 220 đến 1500.
+6. `python3 run.py N`, `python3 mix.py N vN_xong.mp4`, `v1/bin/python chk.py` nghe lại. File dưới 20MB, đủ hình và tiếng.
+
+## Đăng
+- mp4: fbanh/YYYY-MM/BGV-YYYYMMDD-0730|2130-<tên>.mp4, đợi https://thaibinh.shop/fbanh/... trả 200.
+- Page 478796995655051: Windsor.ai for Social Media, facebook_organic_create_video_post, LUÔN có scheduled_publish_time (7h30 = 00:30Z, 21h30 = 14:30Z). Thiếu giờ là đăng ngay. Khi page này đã chuyển sang máy đăng riêng thì theo fbanh/_facebook/HUONG_DAN.md.
+- TikTok Bè Gỗ (Buffer org 6acefc590d5449251e967771, kênh 6adeffd82f1f5ed648d5cb02): 7h45, 21h45 +07:00, customScheduled, isAiGenerated true. Buffer miễn phí giữ tối đa 10 bài chờ: hết chỗ thì bỏ TikTok, vẫn đăng page.
+- YouTube: thêm mục vào fbanh/_youtube/hang_doi.json, kenh "be_go", ma bg-YYYYMMDD-0730|2130.
+- Bài viết: 2 đến 4 câu gắn chuyện, một câu hỏi, một dòng ý "cùng Bè Gỗ và mọi người đi cùng nhau tu soi tâm sửa mình" (mỗi bài một cách nói, không bịa số người), một câu mời nhắn tin nhẹ nhàng, #BeGoTrenSong #TheSoiTam #SoiTamSuaMinh và 1 đến 2 hashtag. Không xin bình luận, tag, chia sẻ.
+- Dọn mp4: khi bài đã trong lịch page, đã lên Buffer và mã đã có trong fbanh/_youtube/da_dang.json.
+- Không đụng khung 8h, 11h, 14h, 20h của việc khác.
