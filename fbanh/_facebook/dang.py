@@ -12,6 +12,8 @@ import os, sys, json, re, time, datetime as dt, urllib.request, urllib.parse, ur
 D = os.path.dirname(os.path.abspath(__file__)) + "/"; API = os.environ.get("FB_API", "https://graph.facebook.com/v25.0"); KHO = os.environ.get("KHO", "https://thaibinh.shop/")
 CHI = {x for x in os.environ.get("FB_CHI", "").split(",") if x}
 KHOA = {}
+# Không bao giờ đụng: page của Dũng, 2 page Chuyên hoa của vợ anh
+CAM = {"451392141396323", "417206038152710", "1694849154137203"}
 
 def doc(f, mac): return json.load(open(D + f)) if os.path.exists(D + f) else mac
 def ghi(f, o): json.dump(o, open(D + f, "w"), ensure_ascii=False, indent=1)
@@ -26,7 +28,7 @@ def nap():
     except ValueError:  # dán thiếu ngoặc: nhặt từng cụm
         ds = [dict(re.findall(r'"(access_token|name|id)"\s*:\s*"((?:[^"\\]|\\.)*)"', c)) for c in re.split(r"\}\s*,\s*\{(?=\s*\")", s)]
     for p in ds:
-        if isinstance(p, dict) and p.get("id") and str(p.get("access_token", "")).startswith("EA"):
+        if isinstance(p, dict) and p.get("id") and str(p["id"]) not in CAM and str(p.get("access_token", "")).startswith("EA"):
             KHOA[str(p["id"])] = {"t": p["access_token"], "ten": p.get("name", "")}
             if os.environ.get("GITHUB_ACTIONS"): print("::add-mask::" + p["access_token"])
     return None if KHOA else "FB_PAGES dán chưa đúng: không thấy page nào có access_token"
