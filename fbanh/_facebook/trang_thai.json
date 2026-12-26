@@ -1,11 +1,11 @@
 {
- "chay_luc": "2026-12-26T09:30:55+07:00",
+ "chay_luc": "2026-12-26T09:39:13+07:00",
  "loi": {},
  "page": {
   "1592493080604476": {
    "ten": "Thaibinh.shop",
    "theo_doi": 0,
-   "dang_hen": 3,
+   "dang_hen": 4,
    "khoa": "tốt"
   },
   "1551190391407328": {
@@ -32,12 +32,6 @@
    "dang_hen": 2,
    "khoa": "tốt"
   },
-  "451392141396323": {
-   "ten": "Bất Động Sản Thái Bình",
-   "theo_doi": 9291,
-   "dang_hen": 0,
-   "khoa": "tốt"
-  },
   "279454648582413": {
    "ten": "Mình Là Ci",
    "theo_doi": 3285,
@@ -46,7 +40,7 @@
   },
   "899162226820907": {
    "ten": "Nhà Đất Trần Anh",
-   "theo_doi": 146917,
+   "theo_doi": 146915,
    "dang_hen": 1,
    "khoa": "tốt"
   },
