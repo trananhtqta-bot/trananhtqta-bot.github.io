@@ -57,7 +57,18 @@ def splash(a):
     x=tt(.7);add(F(nz(x),700,5000)*np.minimum(1,x*60)*np.exp(-x*7),a,.08)
 def crowd(a):
     x=tt(3.2);n=F(nz(x),250,1100);e=np.abs(F(nz(x),3,9))*4;add(n*np.minimum(1.5,e)*S(np.pi*x/3.2),a,.05)
-fn=dict(clap=clap,knock=knock,ding=ding,splash=splash,crowd=crowd,press=press,cash=cash,pop=pop,horn=horn,whoosh=whoosh,boom=boom,tick=tick,chime=chime,step=step,paper=paper,ball=ball,musicbox=musicbox,whisper=whisper,creak=creak,slam=slam,low=low,thump=lambda a:thump(a,.42),thumpl=lambda a:(thump(a,.32),thump(a+.26,.2)))
+def bellr(a):bell(a,1047,.05,2.2);bell(a+.12,1568,.05,2.2)
+def noise(a):
+    x=tt(.55);add(F(nz(x),900,5200)*(np.abs(F(nz(x),4,22))*3)*S(np.pi*x/.55),a,.10)
+def hum(a):
+    x=tt(1.8);add((S(P*100*x)+.5*S(P*200*x)+F(nz(x),2000,5000)*.25)*S(np.pi*x/1.8),a,.035)
+def key(a):
+    x=tt(.04);add(F(nz(x),1500,6000)*np.exp(-x*130),a,.13)
+def glitch(a):
+    for i in range(5):
+        x=tt(.05);add(np.sign(S(P*(180+rs.rand()*900)*x))*np.exp(-x*20),a+i*.06,.035,rs.rand()*1.2-.6)
+def laugh(a):[bell(a+i*.13,f,.03,5,(-1)**i*.5) for i,f in enumerate((1760,2093,1760,2349,1976,2637))]
+fn=dict(bellr=bellr,noise=noise,hum=hum,key=key,glitch=glitch,laugh=laugh,clap=clap,knock=knock,ding=ding,splash=splash,crowd=crowd,press=press,cash=cash,pop=pop,horn=horn,whoosh=whoosh,boom=boom,tick=tick,chime=chime,step=step,paper=paper,ball=ball,musicbox=musicbox,whisper=whisper,creak=creak,slam=slam,low=low,thump=lambda a:thump(a,.42),thumpl=lambda a:(thump(a,.32),thump(a+.26,.2)))
 for k,l in E.items():
     for a in l:fn[k](a)
 if M['RAIN']:
@@ -80,6 +91,17 @@ if mode=='dark':
     for k in range(int(T/b)+1):
         c=ch[k%4];pad(k*b,b,[mid(n) for n in c],.013)
         for o,j in((0,2),(1.7,3),(3.4,1),(5.1,3)):note(k*b+o,mid(c[j]+12),.028,3,(-1)**j*.25)
+elif mode=='mys':
+    ch=[[45,57,64,68,71],[41,57,60,64,71],[43,55,62,66,69],[40,56,59,64,71]];b=5.4
+    for k in range(int(T/b)+1):
+        c=ch[k%4];pad(k*b,b,[mid(n) for n in c[:4]],.010);note(k*b,mid(c[0]),.04,3,0,1)
+        for i,j in enumerate((1,3,4,2,4,3)):note(k*b+i*.9,mid(c[j]+12),.024,3,(-1)**i*.4,.9)
+elif mode=='cold':
+    b=4.0
+    for k in range(int(T/b)+1):
+        r=(33,33,32,34)[k%4];pad(k*b,b,[mid(r+12),mid(r+19),mid(r+27)],.013)
+        for o in(0,.42):i0=k*b+o;note(i0,mid(r+12),.05 if o==0 else .03,.7,0,5)
+        note(k*b+2.4,mid(r+51+(k%3)*1),.014,3,.5,1.2)
 elif mode=='love':
     ch=[[48,55,60,64,71],[45,52,60,64,67],[41,48,57,60,64],[43,50,59,62,67]];b=4.8
     for k in range(int(T/b)+1):

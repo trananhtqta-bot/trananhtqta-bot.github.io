@@ -1,0 +1,67 @@
+[
+[
+"Bạn đang ở công ty, mở điện thoại xem camera ở nhà.",
+"",
+0.5
+],
+[
+"Trên ghế sofa, có một người đang ngồi. Người đó là bạn.",
+"Trên ghế sofa có một người đang ngồi. Người đó là bạn.",
+0.9
+],
+[
+"Nó mặc đúng chiếc áo bạn đang mặc.",
+"",
+0.7
+],
+[
+"Bạn thử giơ tay trái lên. Nó cũng giơ tay trái.",
+"",
+0.8
+],
+[
+"Bạn ngồi im. Nó thì không.",
+"",
+0.9
+],
+[
+"Nó đi thẳng tới trước camera, rồi giơ lên một tờ giấy.",
+"",
+0.6
+],
+[
+"Trên giấy ghi: đừng về nhà.",
+"",
+1.0
+],
+[
+"Bạn run run gõ vào ô chat: mày là ai?",
+"",
+0.8
+],
+[
+"Nó không trả lời, chỉ giơ điện thoại của nó lên.",
+"",
+0.7
+],
+[
+"Trong đó, cũng là một camera, đang quay phòng làm việc của bạn.",
+"Trong đó cũng là một camera, đang quay phòng làm việc của bạn.",
+0.7
+],
+[
+"Có bàn, có máy tính, có ly cà phê còn nóng.",
+"",
+0.7
+],
+[
+"Nhưng cái ghế bạn đang ngồi, thì trống không.",
+"Nhưng cái ghế bạn đang ngồi thì trống không.",
+1.4
+],
+[
+"Nếu là bạn, bạn về nhà, hay ở lại?",
+"Nếu là bạn, bạn về nhà hay ở lại?",
+3.5
+]
+]
