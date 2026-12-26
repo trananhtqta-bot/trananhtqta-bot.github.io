@@ -1,5 +1,5 @@
 # Phim ngắn nhiều tập, page Thái Bình [Lumy]
-Anh Trần Anh chốt 13:08 ngày 25/12/2026: mỗi ngày 4 tập, mỗi bộ 12 tập, tròn 3 ngày hết một bộ. Giờ đăng 8h, 14h, 20h, 21h. Đăng đồng bộ: page Facebook "Thái Bình" (1592493080604476), YouTube "Thái Bình Video" (kênh `phim` của máy đăng), web Xem phim. Không cần duyệt, lỗi mới nhắn anh. TikTok cho phim: 8h04 ngày 26/12/2026 anh chốt để kênh KHÁC, chưa có kênh, nên KHÔNG đăng phim lên TikTok. Kênh thaibinh17.shop chỉ dành cho video tổng hợp.
+Anh Trần Anh chốt 13:08 ngày 25/12/2026: mỗi ngày 4 tập, mỗi bộ 12 tập, tròn 3 ngày hết một bộ. Giờ đăng 8h, 14h, 20h, 21h. Đăng đồng bộ: page Facebook "Thái Bình" (1592493080604476), YouTube "Thái Bình Video" (kênh `phim` của máy đăng), web Xem phim. Không cần duyệt, lỗi mới nhắn anh. TikTok cho phim: từ 26/12/2026 có kênh riêng "Video Phim Thaibinh.shop", do việc hẹn giờ RIÊNG "TikTok phim" tự đăng từng tập đúng giờ (đọc mục kenh "phim" trong fbanh/_youtube/hang_doi.json, ghi fbanh/_phim/tiktok_phim.json). Phiên làm phim KHÔNG tự đăng TikTok, nhưng PHẢI xếp đủ tập vào hang_doi.json và không gỡ tập chưa có trong tiktok_phim.json. Kênh thaibinh17.shop chỉ dành cho video tổng hợp, không đăng phim.
 Nick Facebook cá nhân của anh: không đụng.
 
 ## Quy tắc của anh
