@@ -223,3 +223,4 @@ R: Cuốn sổ sắp cháy thành tro. Thắm nên liều đến cướp lại, 
 - Lần đầu cần chạy đọc giọng mẫu khi còn mạng (tải thêm speaker_encoder), sau đó mới đặt HF_HUB_OFFLINE=1. Bị 429 thì đợi 3 phút.
 - Xem khung trước khi có giọng: `python3 ghep.py N thu; python3 shot.py k N`.
 - Đừng đặt tên hằng trùng nv.js, lib.js (NG, TH, HA, LE, MI, TA... đã dùng).
+- 26/12 11:37 máy YouTube gặp 503 nên lên lệch thứ tự: tập 5 (-NPAjZNZqnY) chưa vào danh sách phát (lỗi 409, máy không tự thử lại), tập 8 đứng trước tập 2. Đã nhắn anh. Windsor không nối kênh này nên không sửa từ đây được. Phiên sau xếp hàng đợi xong nhớ xem da_dang.json có danh_sach chưa.
