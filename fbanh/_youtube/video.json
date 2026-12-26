@@ -108,22 +108,22 @@
   "giay": 44
  },
  {
+  "id": "rmBq9PpiDeY",
+  "kenh": "phim",
+  "ten": "Giỗ Tôi, Tôi Về - Tập 4: Không phải con tôi, nhưng tôi vẫn nhận",
+  "tom": "Nhìn bàn tay người dưới sông, bà biết ngay không phải con mình. Nhưng có một kẻ đang đứng sau lưng, chờ bà trả lời.",
+  "bia": "bia/rmBq9PpiDeY.jpg",
+  "luc": "2026-12-26T14:00:03Z",
+  "giay": 93
+ },
+ {
   "id": "7bi9Apb4TGs",
   "kenh": "be_go",
   "ten": "Có một giọng nói mình chỉ dùng với người nhà | Chuyện gia đình",
   "tom": "Người ngoài lỡ lời, mình bỏ qua. Người nhà hỏi thêm một câu, mình đã gắt. Tối nay thử hỏi lại mình một câu.",
   "bia": "bia/7bi9Apb4TGs.jpg",
-  "luc": "2026-12-26T14:30:00Z",
+  "luc": "2026-12-26T14:00:00Z",
   "giay": 40
- },
- {
-  "id": "gs8Ekym81Mk",
-  "kenh": "tong_hop",
-  "ten": "Bánh bao đang tìm cách thoát khỏi nồi hấp",
-  "tom": "Bánh bao đang tìm cách thoát khỏi nồi hấp. 🚪",
-  "bia": "bia/gs8Ekym81Mk.jpg",
-  "luc": "2026-12-26T14:30:00Z",
-  "giay": 29
  },
  {
   "id": "NdzXlZWfdKw",
@@ -135,13 +135,13 @@
   "giay": 50
  },
  {
-  "id": "rmBq9PpiDeY",
-  "kenh": "phim",
-  "ten": "Giỗ Tôi, Tôi Về - Tập 4: Không phải con tôi, nhưng tôi vẫn nhận",
-  "tom": "Nhìn bàn tay người dưới sông, bà biết ngay không phải con mình. Nhưng có một kẻ đang đứng sau lưng, chờ bà trả lời.",
-  "bia": "bia/rmBq9PpiDeY.jpg",
+  "id": "gs8Ekym81Mk",
+  "kenh": "tong_hop",
+  "ten": "Bánh bao đang tìm cách thoát khỏi nồi hấp",
+  "tom": "Bánh bao đang tìm cách thoát khỏi nồi hấp. 🚪",
+  "bia": "bia/gs8Ekym81Mk.jpg",
   "luc": "2026-12-26T14:00:00Z",
-  "giay": 93
+  "giay": 29
  },
  {
   "id": "J9417hgOlwc",
