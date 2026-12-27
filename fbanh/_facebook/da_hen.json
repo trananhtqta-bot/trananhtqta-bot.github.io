@@ -23,6 +23,7 @@
   "gio": "2027-01-20T03:00:00+07:00",
   "loai": "video",
   "hen_luc": "2026-12-27T13:56:35+07:00",
-  "xu_ly": "ready"
+  "xu_ly": "ready",
+  "da_huy": true
  }
 }
