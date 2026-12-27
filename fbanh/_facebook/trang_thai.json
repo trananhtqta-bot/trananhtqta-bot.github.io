@@ -1,11 +1,11 @@
 {
- "chay_luc": "2026-12-27T13:59:29+07:00",
+ "chay_luc": "2026-12-27T16:42:34+07:00",
  "loi": {},
  "page": {
   "1592493080604476": {
    "ten": "Thaibinh.shop",
    "theo_doi": 1,
-   "dang_hen": 7,
+   "dang_hen": 6,
    "khoa": "tốt"
   },
   "1551190391407328": {
@@ -16,7 +16,7 @@
   },
   "1422997534235423": {
    "ten": "Tử Vi - Kinh Dịch - Trần Gia",
-   "theo_doi": 66,
+   "theo_doi": 69,
    "dang_hen": 27,
    "khoa": "tốt"
   },
@@ -34,38 +34,38 @@
   },
   "279454648582413": {
    "ten": "Mình Là Ci",
-   "theo_doi": 3276,
-   "dang_hen": 6,
+   "theo_doi": 3274,
+   "dang_hen": 9,
    "khoa": "tốt"
   },
   "899162226820907": {
    "ten": "Nhà Đất Trần Anh",
-   "theo_doi": 146731,
+   "theo_doi": 146730,
    "dang_hen": 1,
    "khoa": "tốt"
   },
   "327225101370024": {
    "ten": "Ci",
-   "theo_doi": 5779,
+   "theo_doi": 5777,
    "dang_hen": 0,
    "khoa": "tốt"
   },
   "1508935662735415": {
    "ten": "Vô Tri",
    "theo_doi": 386,
-   "dang_hen": 111,
+   "dang_hen": 110,
    "khoa": "tốt"
   },
   "558854310879803": {
    "ten": "Trần Thị Trân Trân",
-   "theo_doi": 2913,
-   "dang_hen": 7,
+   "theo_doi": 2914,
+   "dang_hen": 6,
    "khoa": "tốt"
   },
   "478796995655051": {
    "ten": "Bè Gỗ Trên Sông",
    "theo_doi": 1149,
-   "dang_hen": 9,
+   "dang_hen": 10,
    "khoa": "tốt"
   }
  }
