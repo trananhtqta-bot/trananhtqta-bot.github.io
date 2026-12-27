@@ -2,7 +2,7 @@ name: Dang Facebook
 on:
   push:
     branches: [main]
-    paths: ["fbanh/_facebook/hang_doi.json"]
+    paths: ["fbanh/_facebook/hang_doi.json", "fbanh/_facebook/lam_moi.txt"]
   schedule:
     - cron: "47 */6 * * *"
   workflow_dispatch:
