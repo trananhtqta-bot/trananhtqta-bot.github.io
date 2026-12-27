@@ -81,7 +81,7 @@ def dang(tk, v):
             st["privacyStatus"] = "private"; st["publishAt"] = g.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     tde = v["tieu_de"]
     if len(tde) > 100 or "<" in tde or ">" in tde: raise ValueError("tiêu đề quá 100 chữ hoặc có dấu < >")
-    meta = {"snippet": {"title": tde, "description": v.get("mo_ta", "").replace("<", "").replace(">", ""), "tags": v.get("the", []), "categoryId": v.get("muc", "22"), "defaultLanguage": "vi", "defaultAudioLanguage": "vi"}, "status": st}
+    meta = {"snippet": {"title": tde, "description": v.get("mo_ta", "").replace("<", "").replace(">", ""), "tags": v.get("the", []), "categoryId": v.get("muc", "22"), "defaultLanguage": v.get("tieng", "vi"), "defaultAudioLanguage": v.get("tieng", "vi")}, "status": st}
     p = v["file"]; url = p if p.startswith("http") else KHO + urllib.parse.quote(p)
     _, h, tep = goi(url)
     if len(tep) < 50000: raise RuntimeError("file video quá nhỏ, có thể tải hỏng")
@@ -121,6 +121,7 @@ def cho_web(tk, ds, xong):
     """Danh sách cho trang Video trên web: bỏ bản riêng tư, giữ bản đã hẹn kèm giờ lên."""
     cu = {v["id"]: v for v in doc("video.json", [])}; ra = []
     for k, t in tk.items():
+        if doc("kenh.json", {}).get(k, {}).get("web") is False: continue  # kênh tiếng Anh, không đưa lên web
         m = {xong[v["ma"]]["id"]: v for v in ds if v["kenh"] == k and v["ma"] in xong}; ids = list(m)
         for i in range(0, len(ids), 50):
             for x in json.loads(goi(G_API + "/youtube/v3/videos?part=snippet,status,contentDetails&id=" + ",".join(ids[i:i+50]), headers={"Authorization": "Bearer " + t})[2]).get("items", []):
