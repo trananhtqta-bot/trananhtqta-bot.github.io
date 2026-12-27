@@ -8,7 +8,7 @@ Một mục: {"ma":"phim-x-05","page":"1592493080604476","video":"fbanh/2026-12/
   gio BẮT BUỘC, cách hiện tại từ 11 phút tới 29 ngày. Thiếu hoặc sai giờ thì KHÔNG đăng, báo lỗi.
   "huy": true thì gỡ bài đó khỏi lịch, chỉ khi chính máy này đã hẹn và bài chưa lên.
 Kết quả: da_hen.json (video có xu_ly: "ready" là Facebook xử lý xong, lúc đó mới được gỡ mp4), trang_thai.json (loi phải rỗng),
-  lich.json (bài đang hẹn từng page, đủ lời đăng), da_len.json (bài 7 ngày qua từng page: giờ, lời đăng, link, thích, bình luận, chia sẻ, lượt xem video)."""
+  lich.json (bài đang hẹn từng page, đủ lời đăng), da_len.json (bài 7 ngày qua từng page: giờ, lời đăng, link, thích, chia sẻ, lượt xem video; đọc bình luận cần quyền pages_read_user_content, chưa có)."""
 import os, sys, json, re, time, datetime as dt, urllib.request, urllib.parse, urllib.error
 D = os.path.dirname(os.path.abspath(__file__)) + "/"; API = os.environ.get("FB_API", "https://graph.facebook.com/v25.0"); KHO = os.environ.get("KHO", "https://thaibinh.shop/")
 CHI = {x for x in os.environ.get("FB_CHI", "").split(",") if x}
@@ -65,7 +65,7 @@ def het(duong, d, khoa, trang=6):
 def da_len(p, tt):
     """Bài và số liệu 7 ngày qua. Thiếu quyền phần nào thì ghi vào so_lieu, không coi là lỗi đăng bài."""
     k = KHOA[p]["t"]; tu = int(time.time() - 7 * 86400); vn = lambda s: dt.datetime.strptime(s, "%Y-%m-%dT%H:%M:%S%z").astimezone(dt.timezone(dt.timedelta(hours=7))).isoformat()
-    try: bai = het(f"{p}/published_posts", {"fields": "id,message,created_time,permalink_url,shares,likes.summary(true).limit(0),comments.summary(true).limit(0)", "since": tu, "limit": 50}, k)
+    try: bai = het(f"{p}/published_posts", {"fields": "id,message,created_time,permalink_url,shares,likes.summary(true).limit(0)", "since": tu, "limit": 50}, k)
     except Exception as e:
         tt.setdefault("so_lieu", {})[p] = "bài: " + str(e)[:160]
         try: bai = het(f"{p}/published_posts", {"fields": "id,message,created_time,permalink_url", "since": tu, "limit": 50}, k)
@@ -77,7 +77,7 @@ def da_len(p, tt):
     ra = []
     for b in bai:
         v = xem.get(b["id"]) or xem.get(b["id"].split("_")[-1]) or next((xem[i] for i in re.findall(r"\d{12,}", b.get("permalink_url") or "") if i in xem), {})
-        ra.append({"id": b["id"], "gio": vn(b["created_time"]), "bai": b.get("message") or "", "link": b.get("permalink_url"), "thich": (b.get("likes") or {}).get("summary", {}).get("total_count"), "binh_luan": (b.get("comments") or {}).get("summary", {}).get("total_count"), "chia_se": (b.get("shares") or {}).get("count", 0), "xem": v.get("views"), "dai": v.get("length")})
+        ra.append({"id": b["id"], "gio": vn(b["created_time"]), "bai": b.get("message") or "", "link": b.get("permalink_url"), "thich": (b.get("likes") or {}).get("summary", {}).get("total_count"), "chia_se": (b.get("shares") or {}).get("count", 0), "xem": v.get("views"), "dai": v.get("length")})
     return ra
 
 def xu_ly(xong, tt, moi):
