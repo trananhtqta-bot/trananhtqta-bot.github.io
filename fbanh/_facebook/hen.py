@@ -3,6 +3,7 @@
 Chạy ở gốc repo, SAU khi mp4/ảnh đã push.
   python3 fbanh/_facebook/hen.py muc.json        thêm mục (một mục hoặc danh sách, mẫu ở đầu dang.py), push, chờ máy hẹn, in kết quả. Thoát 0 là đủ.
   python3 fbanh/_facebook/hen.py --xem PAGE [YYYY-MM-DD]   làm mới rồi in lịch đang hẹn của page (thêm ngày thì chỉ in ngày đó).
+  python3 fbanh/_facebook/hen.py --huy MA        gỡ một bài do chính máy này hẹn, khi bài chưa lên.
 Không cần khoá, không động tới khoá. Chỉ ghi thêm mục của mình, không sửa mục người khác."""
 import json, subprocess as sp, sys, time, urllib.request, urllib.parse, datetime as dt
 T = "fbanh/_facebook/"; F = T + "hang_doi.json"; LM = T + "lam_moi.txt"; VN = dt.timezone(dt.timedelta(hours=7))
@@ -37,6 +38,15 @@ def main():
         for x in L:
             if len(sys.argv) < 4 or x["gio"].startswith(sys.argv[3]): print(x["gio"], "|", x["bai"].replace("\n", " ")[:110])
         return
+    if sys.argv[1] == "--huy":
+        k = sys.argv[2]
+        def bo():
+            q = json.load(open(F)); assert any(x["ma"] == k for x in q), ("không có mã này trong hàng đợi", k)
+            for x in q:
+                if x["ma"] == k: x["huy"] = True
+            json.dump(q, open(F, "w"), ensure_ascii=False, indent=1)
+        luc = bay_gio(); day(bo, F, "Facebook: go " + k); cho(lambda: xa("da_hen.json").get(k, {}).get("da_huy") or (xa("trang_thai.json").get("chay_luc", "") >= luc and k in xa("trang_thai.json").get("loi", {})))
+        ok = xa("da_hen.json").get(k, {}).get("da_huy"); print("ĐÃ GỠ" if ok else "CHƯA GỠ", k, "" if ok else xa("trang_thai.json").get("loi", {}).get(k, "")); git("pull", "-q", "--rebase", "--autostash"); sys.exit(0 if ok else 1)
     m = json.load(open(sys.argv[1])); m = m if isinstance(m, list) else [m]; luc = bay_gio()
     co = set(xa("da_hen.json"))
     for v in m:
