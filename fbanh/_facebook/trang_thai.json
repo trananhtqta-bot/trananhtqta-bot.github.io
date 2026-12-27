@@ -1,11 +1,11 @@
 {
- "chay_luc": "2026-12-27T13:53:11+07:00",
+ "chay_luc": "2026-12-27T13:54:34+07:00",
  "loi": {},
  "page": {
   "1592493080604476": {
    "ten": "Thaibinh.shop",
    "theo_doi": 1,
-   "dang_hen": 8,
+   "dang_hen": 7,
    "khoa": "tốt"
   },
   "1551190391407328": {
@@ -68,16 +68,5 @@
    "dang_hen": 9,
    "khoa": "tốt"
   }
- },
- "so_lieu": {
-  "1592493080604476": "bài: Facebook báo lỗi 10/: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://develope",
-  "1422997534235423": "bài: Facebook báo lỗi 10/: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://develope",
-  "1443278228869227": "bài: Facebook báo lỗi 10/: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://develope",
-  "1469021842959462": "bài: Facebook báo lỗi 10/: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://develope",
-  "279454648582413": "bài: Facebook báo lỗi 10/: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://develope",
-  "899162226820907": "bài: Facebook báo lỗi 10/: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://develope",
-  "1508935662735415": "bài: Facebook báo lỗi 10/: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://develope",
-  "558854310879803": "bài: Facebook báo lỗi 10/: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://develope",
-  "478796995655051": "bài: Facebook báo lỗi 10/: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://develope"
  }
 }
