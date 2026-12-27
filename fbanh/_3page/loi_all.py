@@ -402,3 +402,37 @@ BỐI CẢNH: thành phố nhỏ Việt Nam, buổi tối mùa đông cuối nă
 ẢNH 6: Bãi cho thuê xe ban đêm, sân rộng có mái tôn và bóng đèn vàng, một dãy ô tô đậu. Ở giữa, bạn đang đứng cạnh xe đen, đưa chìa khoá trả cho ông chủ bãi mặc áo khoác nâu. Phía trước cảnh là lưng anh vừa bước vào, tay cũng cầm chìa khoá.
 ẢNH 7: Cũng bãi xe đó, anh và bạn đứng đối diện nhau, mỗi người một tay vịn vai người kia, cười ngả nghiêng, mắt ứa nước. Thấy rõ cả hai gương mặt.
 ẢNH 8: Quán mì vỉa hè đêm khuya, bàn ghế nhựa thấp, nồi nước dùng bốc khói, bóng đèn vàng. Anh và bạn đã cởi áo vest vắt lên ghế, xắn tay áo, ngồi ăn mì và nói chuyện, vẻ nhẹ nhõm, thân tình."""
+
+# ---- 28/12/2026 Tử Vi 8h (cho vay ngại đòi, cây lộc), 20h (linh cảm, chuông gió) ----
+V["tv10"]=("C",[
+("mo","Ba con giáp này, hay cho vay mà ngại đòi. Vậy mà tiền bạc, vẫn tìm về.","3 con giáp này hay cho vay, mà ngại đòi. Vậy mà tiền bạc vẫn tìm về."),
+("h3","Hạng ba, tuổi Ngọ. Bạn bè kêu khó, là rút ví ngay. Về nhà mới nhớ, mình cũng đang hết tiền.","Hạng 3, tuổi Ngọ. Bạn bè kêu khó là rút ví ngay. Về nhà mới nhớ, mình cũng đang hết tiền."),
+("h2","Hạng nhì, tuổi Mão. Người ta quên trả, mình thì nhớ rõ. Gặp nhau, lại chỉ mỉm cười.","Hạng 2, tuổi Mão. Người ta quên trả, mình thì nhớ rõ. Gặp nhau lại chỉ mỉm cười."),
+("h1","Hạng nhất, tuổi Hợi. Giúp ai cũng thật lòng, chẳng ghi vào sổ. Đến lúc cần, lại có người tìm đến giúp.","Hạng 1, tuổi Hợi. Giúp ai cũng thật lòng, chẳng ghi vào sổ. Đến lúc cần, lại có người tìm đến giúp."),
+("dan","Tốt bụng là quý. Nhưng cho vay, thì vẫn nên có tờ giấy.",None),
+("ket","Có món nào, bạn cho vay mà đến giờ vẫn ngại đòi không?",None)])
+V["tv11"]=("C",[
+("mo","Ba con giáp này, linh cảm rất nhạy. Nhiều khi vừa nghĩ tới, là có chuyện thật.","3 con giáp này linh cảm rất nhạy. Nhiều khi vừa nghĩ tới là có chuyện thật."),
+("h3","Hạng ba, tuổi Thân. Vừa nhắc tên một người, điện thoại đã reo. Đúng là người ấy gọi.","Hạng 3, tuổi Thân. Vừa nhắc tên một người, điện thoại đã reo. Đúng là người ấy gọi."),
+("h2","Hạng nhì, tuổi Dậu. Người nhà có chuyện buồn, chưa ai nói ra, trong lòng đã thấy bồn chồn.","Hạng 2, tuổi Dậu. Người nhà có chuyện buồn, chưa ai nói ra, trong lòng đã thấy bồn chồn."),
+("h1","Hạng nhất, tuổi Tý. Gặp người lạ mà thấy không yên tâm. Sau này nghĩ lại, thường là đúng.","Hạng 1, tuổi Tý. Gặp người lạ mà thấy không yên tâm. Sau này nghĩ lại, thường là đúng."),
+("dan","Linh cảm là để mình cẩn thận hơn, chứ không phải để lo sợ.",None),
+("ket","Đã có lần nào, bạn linh cảm đúng chưa?",None)])
+# ---- 28/12/2026 Nhà đất 8h (một sổ hai loại đất), 20h (quên sang tên) ----
+V["nd9"]=("A",[
+("mo","Mảnh đất hai trăm mét vuông, có sổ đỏ hẳn hoi. Vậy mà đất ở, chỉ có sáu mươi mét.","Mảnh đất 200 m², có sổ đỏ hẳn hoi. Vậy mà đất ở chỉ có 60 m²."),
+("so","Mở sổ ra xem cho kỹ. Đất ở, sáu mươi mét. Còn lại một trăm bốn mươi mét, là đất trồng cây lâu năm.","Mở sổ ra xem cho kỹ. Đất ở 60 m². Còn lại 140 m² là đất trồng cây lâu năm."),
+("hai","Cùng một cuốn sổ, mà là hai loại đất. Nhà thì xây trên đất ở. Đất trồng cây, thì để trồng cây.",None),
+("phep","Muốn xây sang phần vườn, phải xin chuyển thành đất ở. Được cho phép rồi mới xây, và thường phải nộp thêm tiền.",None),
+("gia","Nên lúc trả giá, đừng lấy cả hai trăm mét, mà nhân với giá đất ở.","Nên lúc trả giá, đừng lấy cả 200 m² mà nhân với giá đất ở."),
+("xem","Trước khi đặt cọc, hãy mở sổ, xem mục loại đất. Rồi ra uỷ ban xã hỏi: phần vườn, có chuyển được không?",None),
+CTA_ND])
+V["nd10"]=("A",[
+("mo","Mua đất, công chứng xong, tiền trả đủ. Anh cất giấy tờ vào tủ, rồi quên luôn việc sang tên.",None),
+("nam","Ba năm sau mang ra bán, mới thấy trên sổ, vẫn là tên người cũ.","3 năm sau mang ra bán, mới thấy trên sổ vẫn là tên người cũ."),
+("luat","Theo Luật Đất đai, trong vòng ba mươi ngày là phải đi đăng ký. Quá hạn, có thể bị phạt từ hai đến ba triệu đồng.","Theo Luật Đất đai, trong vòng 30 ngày là phải đi đăng ký. Quá hạn, có thể bị phạt, từ 2 đến 3 triệu đồng."),
+("lo","Tiền phạt chưa phải là điều đáng lo nhất. Đáng lo là lúc cần bán, cần vay, lại phải chạy đi tìm chủ cũ.",None),
+("lo","Người ta chuyển đi xa, đổi số điện thoại, là mình vất vả.",None),
+("lam","Nên công chứng xong, nộp hồ sơ sang tên ngay trong tuần.",None),
+("nhan","Nhận sổ về, soát lại ba thứ: tên mình, số thửa, và diện tích.","Nhận sổ về, soát lại 3 thứ: tên mình, số thửa và diện tích."),
+CTA_ND])
