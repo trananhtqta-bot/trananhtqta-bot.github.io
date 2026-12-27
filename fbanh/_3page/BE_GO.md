@@ -30,3 +30,8 @@ Phong cách đã dùng: mau_anh_mi.jpg. Mỗi ảnh tả đủ để vẽ độc
 - YouTube: thêm mục vào fbanh/_youtube/hang_doi.json, kenh "be_go", ma bg-YYYYMMDD-HH, chép khung các mục bg có sẵn, gio cùng giờ page; push, xem trang_thai.json. Xong thì đổi `file` không cần, chỉ git rm mp4 sau khi đã có trong da_dang.json.
 - Bài viết: 2 đến 4 câu gắn chuyện, câu hỏi cuối, một dòng rủ đi cùng (ý: cùng Bè Gỗ và mọi người mỗi ngày một tấm thẻ soi tâm sửa mình; mỗi bài một cách nói, không lộ bán hàng, không bịa số người), #BeGoTrenSong #SoiTamSuaMinh và 2 đến 3 hashtag chủ đề. Không xin bình luận, tag, chia sẻ.
 - Khung 11h, 14h của việc khác, không đụng.
+
+## Ghi thêm 27/12/2026 [Lumy]
+- Khung dựng mới: khung9.py (cửa sổ cắt trên ảnh Mi, mép tranh loang vào giấy, số đèn LED, dán chữ vào màn hình hoặc tờ giấy). Mẫu: bg9 (đếm giây), bg10 (bảng tầng), bg11 (app đếm bước), bg12 (giấy thuê xe, đồng hồ). Ảnh đặt a28/<chữ cái><số>.png.
+- Mi hay vẽ đủ mọi nhân vật vào mọi ảnh (bg10: bà đi lạc mà vẫn đứng trong thang). Lệnh vẽ nên ghi rõ ở từng ảnh AI KHÔNG có mặt. Lỡ rồi thì cắt khung cho ra ngoài hình.
+- Anh gửi một lượt cả ảnh của ngày cũ và ngày mới vào cùng chat: tự nhìn mà xếp.
