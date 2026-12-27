@@ -28,11 +28,19 @@
   "id": "UC4gEiZWdeuO_AiNvc1kd6JQ",
   "ten": "Thái Bình Video"
  },
- "possum": {
-  "bi_mat": "YT_REFRESH_POSSUM",
-  "id": "UC6YARwKC_WPfjcyGKgRIH2g",
+ "possum_moi": {
+  "bi_mat": "YT_POSSUM_REFRESH",
+  "khach": [
+   "YT_POSSUM_CLIENT_ID",
+   "YT_POSSUM_CLIENT_SECRET"
+  ],
+  "id": "UCrmjoArsCM5bsFxNFfzrI8A",
   "ten": "The Possum Theory",
   "web": false,
-  "noi_luc": "2026-12-27"
+  "trang_tri": {
+   "anh_bia": "bia_kenh_possum.jpg",
+   "tu_khoa": "\"the possum theory\" \"hypothetical scenarios\" \"what if\" \"50 states\" \"state vs state\" \"who would win\" comparison simulation \"survival scenario\" \"thought experiment\"",
+   "mo_ta": "What if one rule changed? Who wins, who survives, who goes broke first?\nWe set the rules, run the scenario, and a very suspicious possum announces the result.\nEverything here is hypothetical. The arguments in the comments are real.\nThink we got it wrong? Tell us which rule to change next.\n"
+  }
  }
 }

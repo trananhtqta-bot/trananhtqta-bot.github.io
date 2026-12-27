@@ -52,8 +52,9 @@ def loai(x):
 
 def ve(kenh):
     bien = kenh["bi_mat"]; rt = os.environ.get(bien, "").strip()
-    cid, cs = os.environ.get("YT_CLIENT_ID", "").strip(), os.environ.get("YT_CLIENT_SECRET", "").strip()
-    thieu = [n for n, v in (("YT_CLIENT_ID", cid), ("YT_CLIENT_SECRET", cs), (bien, rt)) if not v]
+    ni, ns = kenh.get("khach", ["YT_CLIENT_ID", "YT_CLIENT_SECRET"])  # kênh có thể dùng bộ khoá riêng
+    cid, cs = os.environ.get(ni, "").strip(), os.environ.get(ns, "").strip()
+    thieu = [n for n, v in ((ni, cid), (ns, cs), (bien, rt)) if not v]
     if thieu: raise LookupError("chưa có khoá: " + ", ".join(thieu))
     goc, rt = rt, loc(rt)
     b = urllib.parse.urlencode(dict(client_id=cid, client_secret=cs, refresh_token=rt, grant_type="refresh_token")).encode()
