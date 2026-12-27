@@ -41,4 +41,5 @@ Page của Dũng 451392141396323, 2 page Chuyên hoa 417206038152710 và 1694849
 - 27/12 14:00: thử video trên page phim đạt (hẹn, xử lý "ready", gỡ sạch). Thêm lệnh dùng chung hen.py; lich.json lưu đủ lời đăng; da_len.json có lượt xem 7 ngày.
 - Đợt 1 (phim, 1592493080604476): ĐÃ CHUYỂN lời nhắc, áp dụng từ bài 29/12. Chờ kiểm 2 ngày 29 và 30/12.
 - 27/12 14:06: anh đồng ý; đã đặt việc tự kiểm và chuyển đợt trig_01V89rysDCMut5gg6sT9XQoy, chạy 8h41 và 16h41 hằng ngày, lượt đầu 16h41 27/12.
+- 27/12 16:45 (kiểm chiều): 11 khoá tốt, loi rỗng. Page phim: bài 8h, 14h hôm nay đã lên, còn 20h, 21h; ngày 28/12 đủ 4 khung 8h, 14h, 20h, 21h, mỗi khung một bài, khớp Windsor (các bài này hẹn bằng Windsor từ trước). Chưa có bài 29/12, đúng kế hoạch: việc phim 10h43 ngày 28/12 sẽ hẹn qua máy riêng. Chưa sửa thêm lời nhắc nào.
 - Chưa làm: đợt 2, 3, 4; việc Gom YouTube đọc lich.json + da_len.json thay Windsor; phương án TikTok phim.
