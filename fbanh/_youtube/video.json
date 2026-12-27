@@ -207,22 +207,22 @@
   "giay": 38
  },
  {
+  "id": "McjMaGQEcvA",
+  "kenh": "phim",
+  "ten": "Giỗ Tôi, Tôi Về - Tập 8: Mở ngôi mộ ra, bên trong không có ai",
+  "tom": "Cả làng đứng chết lặng trước ngôi mộ. Ông lão trông nghĩa trang chỉ nói đúng một câu, và mặt ông Lực trắng bệch.",
+  "bia": "bia/McjMaGQEcvA.jpg",
+  "luc": "2026-12-27T14:00:17Z",
+  "giay": 92
+ },
+ {
   "id": "6F_ZGU9T4No",
   "kenh": "be_go",
   "ten": "Cả ngày trả lời mọi người, còn chính mình? | Thẻ Soi Tâm",
   "tom": "Cả ngày trả lời tin nhắn của bao nhiêu người, mà chưa hỏi chính mình lấy một câu. Mỗi tối một lá, vài phút nhìn lại.",
   "bia": "bia/6F_ZGU9T4No.jpg",
-  "luc": "2026-12-27T14:30:00Z",
+  "luc": "2026-12-27T14:00:00Z",
   "giay": 35
- },
- {
-  "id": "5-9TeiOWklY",
-  "kenh": "tong_hop",
-  "ten": "Có nên nhắn tin cho người yêu cũ không? Để quả chanh vô tri trả lời",
-  "tom": "Có nên nhắn tin cho người yêu cũ không? 🎯",
-  "bia": "bia/5-9TeiOWklY.jpg",
-  "luc": "2026-12-27T14:30:00Z",
-  "giay": 26
  },
  {
   "id": "GBW1Z2DYg2w",
@@ -234,13 +234,13 @@
   "giay": 49
  },
  {
-  "id": "McjMaGQEcvA",
-  "kenh": "phim",
-  "ten": "Giỗ Tôi, Tôi Về - Tập 8: Mở ngôi mộ ra, bên trong không có ai",
-  "tom": "Cả làng đứng chết lặng trước ngôi mộ. Ông lão trông nghĩa trang chỉ nói đúng một câu, và mặt ông Lực trắng bệch.",
-  "bia": "bia/McjMaGQEcvA.jpg",
+  "id": "5-9TeiOWklY",
+  "kenh": "tong_hop",
+  "ten": "Có nên nhắn tin cho người yêu cũ không? Để quả chanh vô tri trả lời",
+  "tom": "Có nên nhắn tin cho người yêu cũ không? 🎯",
+  "bia": "bia/5-9TeiOWklY.jpg",
   "luc": "2026-12-27T14:00:00Z",
-  "giay": 92
+  "giay": 26
  },
  {
   "id": "6OydJNfkjuU",
