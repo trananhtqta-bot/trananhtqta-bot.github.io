@@ -200,18 +200,108 @@ R: Trong sân nhà ông Lực, một đống lửa đã cháy sẵn.
 L: Đốt đi, là hết.
 R: Cuốn sổ sắp cháy thành tro. Thắm nên liều đến cướp lại, hay là chờ anh Vinh?
 
-## Đang treo sau tập 8 (tập 9 phải nối vào)
-- Mốc: sáng 14 tháng 10 âm. Lực đang giơ hộp thiếc trước đống lửa trong sân nhà. Tập 9 mở: hộp cháy, bên trong là bánh cáy cháy đen (hộp đã bị tráo).
-- Ai tráo hộp: Lụa. Đã gài: tập 7 có bóng người đứng sau cánh cửa nghe bà Mận nói "cái thứ ở dưới ngôi mộ" (chính là Lụa, đêm 13); tập 8 "chỗ đất vẫn còn mới" dưới chân bia (Lụa vừa đào đêm qua). Trả ở tập 9, 10.
-- Lụa đứng trước cổng nhà Lực cuối tập 6 (câu hỏi "trả món nợ"): cô quay về, KHÔNG báo. Trả ở tập 10, kèm việc lỡ miệng bảy năm trước vì đang nợ tiền Lực.
-- Ai mách Lực rằng Thắm còn sống (tập 7 "có người mách tôi cả rồi"): bà hàng xóm kể chuyện nốt ruồi ở đám giỗ, không phải Lụa. Nói rõ ở tập 9 hoặc 10 để giải oan cho Lụa.
-- Ổ khoá có lỗ hình con cá (đã vẽ trong hopthiec), khớp con cá vàng trên vòng ngọc. Chưa ai nói ra. Trả tập 9.
-- Ông Thuần giấu hộp vào mộ, định cho Lực tự đào lên trước mặt công an. Anh Vinh bị báo tin giả nên tới muộn. Vì sao ông Thuần không nói sớm: hộp khoá không mở được, sợ thêm người chết (chưa nói bằng lời, nên nói ở tập 9).
-- Cả làng đã biết Duyên mất đêm đò chìm, mộ nằm ở vườn ông Thuần. Có người hỏi "còn cái Thắm đâu", không ai trả lời: làng CHƯA biết Thắm sống. Lực ĐÃ biết.
-- Vì Lực đã biết Thắm sống, tập 11 câu "Tao thấy mày chìm rồi mà!" phải là do ông ta tưởng người mặc áo mưa vàng là DUYÊN, không phải Thắm.
-- Anh Vinh tin Thắm nhưng cần chứng cứ. Bé Na chưa biết cô nốt ruồi là mẹ; đã hỏi "mẹ có nhận ra cháu không".
-- Lụa thầm thương Tùng bảy năm, vừa bị từ chối.
-- Tiền gửi mỗi tháng cho bà Mận: CHƯA nhắc lần nào, phải gài ở tập 9 hoặc 10 thì tập 12 mới để ngỏ được.
+## Tập 9: Đốt hộp ra, bên trong toàn bánh cáy
+R: Chiếc hộp cháy đen. Bên trong, toàn là bánh cáy.
+L: Sổ đâu? Cuốn sổ của tao đâu rồi?
+R: Ông Lực cầm gậy, bới tung cả đống lửa. Không có lấy một trang giấy nào.
+R: Đúng lúc ấy, anh Vinh chạy tới cổng. Ông ta vội nặn ra một nụ cười.
+L: Tôi đốt mấy cái bánh hỏng ấy mà. Chú vào làm miếng không?
+R: Không có chứng cứ, anh Vinh đành quay về.
+P: Chiếc hộp mà tôi giấu, lắc lên nghe lộc cộc. Trong ấy là sổ, chứ không phải bánh.
+H: Vậy là có người đã đánh tráo nó, ngay trong đêm qua.
+K: Sao bác không đưa nó cho công an, từ ngày ấy?
+P: Hộp khoá chặt, tôi không mở được. Lão mà biết, tôi sợ lại mất thêm người.
+R: Trên bàn, là chiếc vòng ngọc của Duyên. Con cá vàng, khẽ đung đưa.
+H: Đêm ấy, chị Duyên cứ dặn đi dặn lại. Có chuyện gì, thì nhớ giữ lấy con cá.
+H: Con cá vàng này, chính là cái chìa khoá!
+R: Có chìa khoá rồi. Nhưng chiếc hộp thật, đang ở đâu?
+B: Hay là lấy tiền con gửi mẹ mỗi tháng, nhờ người ta đi tìm?
+H: Tiền nào hả mẹ? Con chưa gửi cho mẹ đồng nào cả.
+R: Chưa ai kịp hỏi thêm, thì cánh cửa bật mở.
+R: Lụa đứng đó. Từ đầu đến chân, lấm đầy bùn đất.
+K: Kìa, Lụa! Cả đêm qua, em đi đâu thế?
+R: Cô đặt lên bàn một chiếc hộp thiếc. Ổ khoá, vẫn còn nguyên.
+Y: Chị mở đi. Mở ra rồi, chị sẽ hận em cả đời.
+R: Trong hộp có gì, mà Lụa sợ đến thế? Tội của ông Lực, hay tội của chính Lụa?
+
+## Tập 10: Đêm ấy, chính em là người đã mách
+Y: Đêm ấy, chính em là người đã mách.
+R: Cả nhà lặng đi. Con cá vàng trên tay Thắm, dừng lại ngay trước ổ khoá.
+Y: Hồi đó em nợ lão Lực một món tiền. Lão hỏi, vợ lão đi đâu.
+Y: Em cứ tưởng vợ chồng cãi nhau. Nên em bảo, chị ấy nhờ chị em chở đò.
+R: Chỉ một câu lỡ miệng. Nửa tiếng sau, tàu cát rời bến, không bật đèn.
+H: Sao bảy năm trời, em không nói với ai?
+Y: Em sợ. Em sợ mẹ nhìn em, đúng như chị đang nhìn em bây giờ.
+Y: Em chăm cái Na bảy năm, là em trả nợ. Chứ em có tốt đẹp gì đâu.
+K: Thế ai đã mách lão, là Thắm còn sống?
+Y: Không phải em. Bà hàng xóm kể chuyện nốt ruồi ngoài chợ, lão nghe được.
+Y: Đêm qua em nghe mẹ nói, dưới mộ giấu một thứ. Nên em ra đào trước.
+R: Năm xưa, Duyên mua hai chiếc hộp giống hệt nhau, tặng Thắm một chiếc. Lụa đổ đầy bánh cáy vào đó, rồi tráo.
+R: Thắm xoay con cá vàng. Tách một tiếng, ổ khoá bật mở.
+H: Đây rồi. Từng chuyến cát hút trộm, ngay sát chân đê.
+R: Dưới cuốn sổ, còn một cuộn băng nhỏ. Tùng lắp nó vào chiếc đài cũ.
+L: Đê sạt thì kệ nó. Tao có tiền, là xong hết.
+R: Nửa đêm, anh Vinh nghe đi nghe lại cuộn băng, tới ba lần.
+T: Vụ hút cát, thế này là đủ. Nhưng vụ đâm chìm đò, thì lão sẽ chối đến cùng.
+H: Vậy thì phải để chính miệng lão nói ra.
+R: Về đến nhà, Thắm cởi chiếc áo khoác, choàng lên vai em gái.
+H: Em có lỗi. Nhưng người đâm chìm đò, không phải là em.
+R: Trên bàn có tờ giấy mời. Ngày mai, ông Lực làm lễ động thổ. Đúng rằm tháng Mười.
+H: Mẹ ơi. Chiếc áo mưa vàng năm ấy, mẹ còn giữ không?
+R: Thắm định làm gì với chiếc áo mưa? Đem nộp làm chứng, hay mặc đến dự lễ?
+
+## Tập 11: Người chết bảy năm đến dự tiệc
+R: Người chết bảy năm, đến dự tiệc của kẻ hại mình.
+R: Rằm tháng Mười. Bến sông cờ hoa đỏ rực, cả làng đến đủ.
+L: Bến này mà làm xong, cả làng ta cùng giàu!
+R: Cuối hàng ghế, anh Vinh đã ngồi đó từ sáng sớm.
+G: Ơ, trời đang nắng, sao tự dưng tối sầm thế này?
+R: Rồi từ dưới bến, có người chậm rãi bước lên. Áo mưa vàng, mũ trùm kín mặt.
+R: Sau lưng áo, vẫn còn ba chữ. Bến đò Thắm.
+G: Ông Thuần bảo rồi mà. Đêm ấy, người mặc áo này, là cái Duyên!
+R: Mặt ông Lực cắt không còn giọt máu. Chiếc micro trên tay, vẫn đang bật.
+L: Duyên... Không thể nào! Rõ ràng tao thấy mày chìm xuống sông rồi mà!
+R: Cả bến sông im phăng phắc. Câu ấy, vừa vang ra từ khắp các loa.
+T: Ông vừa nói gì? Ông nhìn thấy chị ấy chìm, đúng không?
+P: Bảy năm trời, mày bảo cả làng, là con gái tao bỏ đi theo trai.
+L: Tôi... tôi nói nhầm! Người kia là ai? Bỏ mũ ra!
+R: Người mặc áo vàng, từ từ kéo chiếc mũ xuống.
+H: Tôi là Thắm. Người thứ hai, trên con đò ông đâm chìm.
+G: Trời ơi, cái Thắm! Nó còn sống!
+R: Lối về đã bị chặn. Ông Lực túm lấy tay Thắm, kéo chị lùi ra mép bến.
+L: Đứa nào lại gần, tao cho nó xuống sông cùng tao!
+R: Nhưng ông ta quên mất một điều. Chân bến này, chính ông ta đã hút rỗng cát từ lâu.
+R: Rắc một tiếng. Mặt đất dưới chân hai người, nứt toác.
+H: Anh Tùng ơi!
+R: Cả hai rơi xuống sông. Tùng nên cứu cả hai người, hay chỉ cứu vợ mình?
+
+## Tập 12: Cứu vợ xong, anh cứu luôn kẻ thù (cuối)
+R: Anh cứu vợ. Rồi quay lại, cứu luôn kẻ thù.
+R: Con đò cũ này, anh ghép lại từng mảnh suốt bảy năm. Hôm nay, nó mới chạy lại lần đầu.
+L: Sao mày... còn cứu tao?
+K: Để ông còn sống, mà trả lời bác Thuần.
+R: Ông Lực bị đưa đi, ngay trên chính bến của mình.
+R: Chiều hôm ấy, bé Na chạy ra bến, tay xách chiếc đèn của bố.
+N: Cô ơi, tối nay bố cháu, không phải thắp đèn nữa à?
+H: Không cần nữa con ạ. Mẹ về tới nơi rồi.
+N: Thế hôm ở xưởng, mẹ nhận ra con rồi, đúng không?
+H: Mẹ nhận ra con, từ lúc con xách ấm chè ra sân.
+N: Mẹ ơi!
+R: Lụa tự mình đến công an xã, kể lại hết chuyện lỡ lời năm xưa.
+R: Ba tháng sau, toà huỷ quyết định tuyên bố Thắm đã mất.
+R: Việc đầu tiên chị làm, là hạ tấm ảnh của mình, trên bàn thờ xuống.
+B: Bảy năm nay, mẹ toàn thắp hương cho đứa còn sống.
+R: Dưới gốc bưởi, Duyên đã có tấm bia, mang đúng tên mình.
+G: Bác Thuần ơi. Cả làng xin lỗi bác, xin lỗi cái Duyên.
+P: Con gái ơi. Hôm nay đi chợ, bố ngẩng được mặt lên rồi.
+K: Tấm thiệp in rồi, bỏ đi thì phí. Anh chữa lại tên cô dâu nhé?
+R: Tối ấy, bà Mận bê ra một hộp tiền. Tháng nào cũng có người gửi, không ghi tên.
+H: Không phải con. Vậy bảy năm qua, ai gửi tiền cho mẹ?
+T: Trên tàu cát đêm ấy, có ba người. Mà mới có hai người ra khai.
+R: Theo bạn, ai đã gửi tiền? Người thứ ba trên tàu, hay một người khác trong làng?
+
+## Xong 12 tập (27/12/2026), không còn điều phải nối
+- Câu để ngỏ duy nhất: ai gửi tiền mỗi tháng cho bà Mận. Gợi ý ở tập 12: trên tàu cát đêm ấy có ba người, mới hai người ra khai. Nếu làm phần 2 thì nối từ người thứ ba này.
 
 ## Ghi chú kỹ thuật
 - Giọng chị đọc chữ "giỗ" nghe hơi giống "dũ": tránh để Thắm nói chữ này, để lời kể (giọng anh) nói.
@@ -224,3 +314,6 @@ R: Cuốn sổ sắp cháy thành tro. Thắm nên liều đến cướp lại, 
 - Xem khung trước khi có giọng: `python3 ghep.py N thu; python3 shot.py k N`.
 - Đừng đặt tên hằng trùng nv.js, lib.js (NG, TH, HA, LE, MI, TA... đã dùng).
 - 26/12 11:37 máy YouTube gặp 503 nên lên lệch thứ tự: tập 5 (-NPAjZNZqnY) chưa vào danh sách phát (lỗi 409, máy không tự thử lại), tập 8 đứng trước tập 2. Đã nhắn anh. Windsor không nối kênh này nên không sửa từ đây được. Phiên sau xếp hàng đợi xong nhớ xem da_dang.json có danh_sach chưa.
+- Dùng lại được cho bộ sau (ý, không phải nguyên nhân vật): phim.js có thêm đồ vật okhoa, soghi, bangcat, daibang, giaymoi, loapt, phongbi, tien và bối cảnh dongtho, giong, mepben, songngay, chieuben, vuonngay.
+- Kinh nghiệm: viết cả 4 tập rồi cho doc.sh đọc nền, trong lúc đó xem khung bằng ghep.py N thu. Hai tiến trình docb.py bản small chạy cùng lúc thì được; docb.py large cùng doc.sh là tràn bộ nhớ. Chữ một tiếng đứng cuối câu (chìm, tráo) nên viết dài thêm hai ba chữ cho giọng rõ.
+- Biển hiệu, băng rôn trong bối cảnh đặt từ y=300 trở xuống, vì máy quay phóng làm nó trôi lên đè thaibinh.shop.

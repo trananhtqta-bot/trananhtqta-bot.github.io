@@ -1,22 +1,6 @@
 {
  "ghi_chu": "phim_dang_lam = null thi mo phim moi. Tap da hen dang moi tinh vao da_lam.",
- "phim_dang_lam": {
-  "ten": "Giỗ Tôi, Tôi Về",
-  "ma": "gio-toi-toi-ve",
-  "loai": "chuyện làng quê bí ẩn, gia đình",
-  "so_tap": 12,
-  "da_lam": [
-   1,
-   2,
-   3,
-   4,
-   5,
-   6,
-   7,
-   8
-  ],
-  "tom": "Cô lái đò tưởng đã chết 7 năm về ăn giỗ của chính mình; ai nằm trong mộ mang tên chị"
- },
+ "phim_dang_lam": null,
  "da_xong": [
   {
    "ten": "Một Phần Trăm Pin",
@@ -35,10 +19,18 @@
    "loai": "trùng sinh, hôn nhân",
    "so_tap": 10,
    "tom": "Hạ An, Khôi, Vy: cốt truyện gần giống Một Phần Trăm Pin, KHÔNG đăng page này, không làm lại motip"
+  },
+  {
+   "ten": "Giỗ Tôi, Tôi Về",
+   "ma": "gio-toi-toi-ve",
+   "loai": "chuyện làng quê bí ẩn, gia đình",
+   "so_tap": 12,
+   "tom": "Cô lái đò tưởng đã chết 7 năm về ăn giỗ của chính mình; ai nằm trong mộ mang tên chị. Người trong mộ là Duyên, vợ chủ bãi cát; em gái lỡ lời; áo mưa vàng, hộp bánh cáy, con cá vàng là chìa khoá"
   }
  ],
  "ngay_da_lam": [
   "2026-12-26",
-  "2026-12-27"
+  "2026-12-27",
+  "2026-12-28"
  ]
 }

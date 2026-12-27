@@ -8,7 +8,11 @@ T={1:("Hôm nay giỗ tôi, tôi về ăn cỗ","Cả làng tưởng chị đã 
 5:("Tấm thiệp cưới chỉ in đúng một bản","Hai giờ sáng, Thắm lẻn vào xưởng thuyền của chồng. Trong góc tối, một que diêm loé lên, có người đã ngồi chờ sẵn.","Lụa sẽ: 1 là mừng cho chị, 2 là hận chị?"),
 6:("Mẹ cháu về, có nhận ra cháu không cô?","Bảy năm, đêm nào anh cũng thắp đèn chờ vợ. Sáng hôm ấy, con gái hỏi chính mẹ mình một câu mà không hề biết.","Lụa đến nhà ông Lực làm gì: 1 là trả nợ cũ, 2 là tố cáo chị gái?"),
 7:("Giỗ năm sau, sẽ là giỗ thật","Kẻ thù đã biết chị còn sống. Sáu giờ sáng, máy xúc sẽ ra tận mộ. Còn trên giấy tờ, chị đã mất bảy năm.","Vì sao ông Thuần cười: 1 là chờ ngày này lâu rồi, 2 là đã bỏ cuộc?"),
-8:("Mở ngôi mộ ra, bên trong không có ai","Cả làng đứng chết lặng trước ngôi mộ. Ông lão trông nghĩa trang chỉ nói đúng một câu, và mặt ông Lực trắng bệch.","Thắm nên: 1 là chờ anh Vinh, 2 là liều cướp lại chiếc hộp?")}
+8:("Mở ngôi mộ ra, bên trong không có ai","Cả làng đứng chết lặng trước ngôi mộ. Ông lão trông nghĩa trang chỉ nói đúng một câu, và mặt ông Lực trắng bệch.","Thắm nên: 1 là chờ anh Vinh, 2 là liều cướp lại chiếc hộp?"),
+9:("Đốt hộp ra, bên trong toàn bánh cáy","Ông Lực bới tung đống lửa mà không thấy cuốn sổ đâu. Có người đã tráo chiếc hộp, ngay trong đêm qua.","Trong hộp là tội của ai: 1 là ông Lực, 2 là chính Lụa?"),
+10:("Đêm ấy, chính em là người đã mách","Bảy năm Lụa chăm con cho chị, không phải vì tốt, mà vì một câu lỡ miệng trong đêm bão. Ổ khoá bật mở, trong hộp có một cuộn băng.","Chiếc áo mưa vàng để làm gì: 1 là nộp làm chứng, 2 là mặc đến dự lễ?"),
+11:("Người chết bảy năm đến dự tiệc","Giữa buổi lễ, một người mặc áo mưa vàng bước lên từ dưới bến. Chiếc micro trên tay ông Lực vẫn đang bật.","Tùng nên: 1 là cứu cả hai, 2 là chỉ cứu vợ?"),
+12:("Cứu vợ xong, anh cứu luôn kẻ thù (cuối)","Con đò cũ chạy lại sau bảy năm. Bé Na xách đèn ra bến, hỏi một câu làm Thắm bật khóc. Và còn một phong bì không ghi tên.","Ai gửi tiền suốt bảy năm: 1 là người thứ ba trên tàu, 2 là một người trong làng?")}
 def page(n):
     a,b,q=T[n];return f"{TEN.upper()} · Tập {n}/12: {a}\n\n{b}\n\n{q}\n\nBấm {HT} để xem đủ các tập. Phim mới ở https://thaibinh.shop\nTruyện hư cấu, hình và giọng đọc tạo bằng AI.\n\n{HT} #phimngan #chuyenlangque #phimgiadinh"
 def yt(n):
