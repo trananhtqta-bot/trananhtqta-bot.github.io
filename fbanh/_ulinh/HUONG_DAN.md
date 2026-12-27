@@ -61,3 +61,10 @@ Mỗi ngày xem lượt xem các video cũ của page (get_fields rồi get_data
 - Đừng đặt tên hàm là top (trùng tên của trình duyệt). ghost() chỉ vẽ được cỡ tối đa khoảng 11, muốn to hơn thì phóng bằng cam(). Lớp trunks phải kéo cao tới y=-220 kẻo lộ mép trên.
 - Hình mẫu mới trong mau/: km (rừng ma, nến sáp ong, ba hồn, nắm lá), nt (hòn đá, miếu nhỏ, cây thốt nốt, ông lão hiền), hn (dây chăng, ta leo, nhà nấm, thần rừng, ma cỏ ma củi), tv (ngôi đền cháy, tướng giặc mũ sắt, Diêm Vương, quỷ, sông âm phủ, xe trong sương).
 - Câu quá ngắn 4, 5 chữ máy đọc dễ sai ("Họ đang chặn ai?"): viết dài thêm vài chữ.
+
+## Kinh nghiệm phiên 27/12/2026 (làm cho 29/12, 4 video mất khoảng 1 giờ)
+- Phiên này repo có sẵn ở /home/claude/trananhtqta-bot.github.io và không có tool add_repo; git push origin main vẫn chạy.
+- Hình mẫu mới trong mau/: lc (sọ trâu trên cọc, mộ, củ gừng, trâu hồn, khăn xếp), tt (hồn nhỏ h(), nhà sàn sanT, thanh củi cháy, áo, buộc chỉ), cd (chó đá cho(), cổng làng, tre, ruộng lúa, sổ Thiên tào), hau (phòng cửa sổ tròn, thuyền buồm ghe(), bão, Bà trên điện baT, thần mắt sáng, thần tai to).
+- Người mặc áo màu tươi mà mặt cùng màu trông như ma đỏ: gọi da(j,s,mau) tô mặt và tay trước khi vẽ tóc, mũ.
+- Khăn đội đầu có băng trắng trông như mũ công an, mũ đỏ trơn trông như mũ bảo hộ: dùng khăn quấn có sọc (kv trong tt, lc() trong lc).
+- Ảnh cuộn cả video có khung đen thường là trúng lúc chuyển cảnh, dùng blackdetect kiểm lại.
