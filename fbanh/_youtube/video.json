@@ -1,12 +1,30 @@
 [
  {
+  "id": "ZR4FabkcRII",
+  "kenh": "be_go",
+  "ten": "Họp lớp bằng xe thuê | Bạn đang gồng lên cho ai xem?",
+  "tom": "Anh thuê ô tô đi họp lớp cho bằng bạn bằng bè. Tới lúc vào bãi trả xe, anh gặp đúng cậu bạn oách nhất.",
+  "bia": "bia/ZR4FabkcRII.jpg",
+  "luc": "2026-12-29T13:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "MUtit02cFpI",
+  "kenh": "be_go",
+  "ten": "40 bước lúc 2 giờ đêm | Mẹ ở nhà có làm gì đâu?",
+  "tom": "Mẹ ở nhà cả ngày mà cứ kêu mỏi chân. Anh mua cho mẹ chiếc vòng đếm bước chân, rồi lặng người khi mở ra xem.",
+  "bia": "bia/MUtit02cFpI.jpg",
+  "luc": "2026-12-29T01:00:00Z",
+  "giay": 0
+ },
+ {
   "id": "pw_72x0epX8",
   "kenh": "be_go",
   "ten": "Thằng bé bấm hết các tầng | Trước khi gắt, hỏi một câu",
   "tom": "Vừa vào thang máy, thằng bé bấm sáng hết các tầng. Anh gắt lên, rồi mới biết nó đang đi tìm ai.",
   "bia": "bia/pw_72x0epX8.jpg",
   "luc": "2026-12-28T13:00:00Z",
-  "giay": 0
+  "giay": 53
  },
  {
   "id": "gozVo696rSI",
@@ -15,7 +33,7 @@
   "tom": "Anh sốt ruột đếm từng giây đèn đỏ. Con trai ngồi sau lại bảo: bố ơi, con thích đèn đỏ lắm.",
   "bia": "bia/gozVo696rSI.jpg",
   "luc": "2026-12-28T01:00:00Z",
-  "giay": 0
+  "giay": 49
  },
  {
   "id": "6F_ZGU9T4No",
