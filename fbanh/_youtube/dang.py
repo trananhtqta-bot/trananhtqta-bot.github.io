@@ -115,6 +115,18 @@ def trang_tri(tk, k, c, id):
     goi(G_API + "/youtube/v3/channels?part=brandingSettings", json.dumps({"id": id, "brandingSettings": b}).encode(), J, "PUT")
     da[k] = dau; ghi("trang_tri.json", da); print("đã trang trí kênh", k)
 
+def bia_rieng(tk, ds, xong):
+    """Gắn ảnh bìa riêng (mục "anh_bia" trong hang_doi.json) cho video đã lên. Trả về các lỗi."""
+    loi = {}
+    for v in ds:
+        m = v["ma"]
+        if not v.get("anh_bia") or m not in xong or v["kenh"] not in tk or xong[m].get("anh_bia") == v["anh_bia"]: continue
+        try:
+            goi(G_API + "/upload/youtube/v3/thumbnails/set?uploadType=media&videoId=" + xong[m]["id"], open(os.path.join(DAY, v["anh_bia"]), "rb").read(), {"Authorization": "Bearer " + tk[v["kenh"]], "Content-Type": "image/jpeg"}, "POST")
+            xong[m]["anh_bia"] = v["anh_bia"]; ghi("da_dang.json", xong); print("đã gắn ảnh bìa", m)
+        except Exception as e: loi[m + "_anh_bia"] = str(e)
+    return loi
+
 def giay(x):
     m = re.match(r"P(?:\d+D)?T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?", x or ""); return sum(int(a or 0) * b for a, b in zip(m.groups(), (3600, 60, 1))) if m else 0
 
@@ -206,6 +218,7 @@ def main():
     try:
         if tk: doc_phim(next(iter(tk.values())))
     except Exception as e: print("chưa đọc được kênh phim", e)
+    nhat["loi"].update(bia_rieng(tk, ds, xong))
     try: cho_web(tk, ds, xong)
     except Exception as e: hong = True; nhat["loi"]["web"] = str(e)
     ghi("da_dang.json", xong); ghi("trang_thai.json", nhat); sys.exit(1 if hong else 0)
