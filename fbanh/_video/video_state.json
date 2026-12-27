@@ -595,6 +595,36 @@
    "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261227-r14-t5k9wb.mp4",
    "post_id": "1557789119738463",
    "buffer_id": "6b2f77fd73b72b98a4067409"
+  },
+  {
+   "ngay": "2026-12-28",
+   "buoi": "11h",
+   "kieu": 4,
+   "anh": [
+    "fbanh/kho/bego_video/9c3706ef95.jpg",
+    "fbanh/kho/bego_video/99bd122eeb.jpg",
+    "fbanh/kho/bego_video/d02951462b.jpg"
+   ],
+   "cta": 2,
+   "chu_de": "Sai một lỗi nhỏ ở chỗ làm rồi tự trách mình cả ngày",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261228-r11-n4x7hs.mp4",
+   "post_id": "4583130585255642",
+   "buffer_id": "6b30c9813b7750b7ea5eeffd"
+  },
+  {
+   "ngay": "2026-12-28",
+   "buoi": "14h",
+   "kieu": 3,
+   "anh": [
+    "fbanh/kho/bego_video/bcfa3f3c27.jpg",
+    "fbanh/kho/bego_video/7c388470a8.jpg",
+    "fbanh/kho/bego_video/671be8a55b.jpg"
+   ],
+   "cta": 3,
+   "chu_de": "Nghe chuyện người khác rồi kể lại, chưa biết đúng sai",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261228-r14-u9e2jc.mp4",
+   "post_id": "1827920511596556",
+   "buffer_id": "6b30c98108ffecf39ed5fb6a"
   }
  ],
  "chu_de_da_dung": [
@@ -613,7 +643,9 @@
   "Cho bạn thân vay tiền rồi ngại, không dám nhắc",
   "Dọn nhà cuối năm, món gì cũng tiếc không nỡ bỏ",
   "Việc nhỏ mười phút mà để mai mãi cả tháng",
-  "Chê thì nói ngay, khen thì để trong bụng"
+  "Chê thì nói ngay, khen thì để trong bụng",
+  "Sai một lỗi nhỏ ở chỗ làm rồi tự trách mình cả ngày",
+  "Nghe chuyện người khác rồi kể lại, chưa biết đúng sai"
  ],
- "cta_gan_nhat": 1
+ "cta_gan_nhat": 3
 }
