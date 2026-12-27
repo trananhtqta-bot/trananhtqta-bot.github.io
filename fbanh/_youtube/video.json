@@ -1,5 +1,23 @@
 [
  {
+  "id": "pw_72x0epX8",
+  "kenh": "be_go",
+  "ten": "Thằng bé bấm hết các tầng | Trước khi gắt, hỏi một câu",
+  "tom": "Vừa vào thang máy, thằng bé bấm sáng hết các tầng. Anh gắt lên, rồi mới biết nó đang đi tìm ai.",
+  "bia": "bia/pw_72x0epX8.jpg",
+  "luc": "2026-12-28T13:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "gozVo696rSI",
+  "kenh": "be_go",
+  "ten": "Đèn đỏ 90 giây | Con chỉ mong bố quay lại nói chuyện",
+  "tom": "Anh sốt ruột đếm từng giây đèn đỏ. Con trai ngồi sau lại bảo: bố ơi, con thích đèn đỏ lắm.",
+  "bia": "bia/gozVo696rSI.jpg",
+  "luc": "2026-12-28T01:00:00Z",
+  "giay": 0
+ },
+ {
   "id": "6F_ZGU9T4No",
   "kenh": "be_go",
   "ten": "Cả ngày trả lời mọi người, còn chính mình? | Thẻ Soi Tâm",
@@ -63,6 +81,15 @@
   "giay": 20
  },
  {
+  "id": "-NPAjZNZqnY",
+  "kenh": "phim",
+  "ten": "Giỗ Tôi, Tôi Về - Tập 5: Tấm thiệp cưới chỉ in đúng một bản",
+  "tom": "Hai giờ sáng, Thắm lẻn vào xưởng thuyền của chồng. Trong góc tối, một que diêm loé lên, có người đã ngồi chờ sẵn.",
+  "bia": "bia/-NPAjZNZqnY.jpg",
+  "luc": "2026-12-27T01:00:14Z",
+  "giay": 96
+ },
+ {
   "id": "-r2-6gG4RpU",
   "kenh": "be_go",
   "ten": "Vợ mua gì mà lắm thế? | Chuyện vợ chồng",
@@ -90,21 +117,12 @@
   "giay": 36
  },
  {
-  "id": "-NPAjZNZqnY",
-  "kenh": "phim",
-  "ten": "Giỗ Tôi, Tôi Về - Tập 5: Tấm thiệp cưới chỉ in đúng một bản",
-  "tom": "Hai giờ sáng, Thắm lẻn vào xưởng thuyền của chồng. Trong góc tối, một que diêm loé lên, có người đã ngồi chờ sẵn.",
-  "bia": "bia/-NPAjZNZqnY.jpg",
-  "luc": "2026-12-27T01:00:00Z",
-  "giay": 96
- },
- {
   "id": "IvbLdmWjWbg",
   "kenh": "be_go",
   "ten": "Chọn một lá: 1, 2 hay 3? | Thẻ Soi Tâm",
   "tom": "Ba lá úp, ba câu hỏi. Chọn một lá rồi thì đừng đổi.",
   "bia": "bia/IvbLdmWjWbg.jpg",
-  "luc": "2026-12-27T00:30:00Z",
+  "luc": "2026-12-27T00:00:00Z",
   "giay": 44
  },
  {
