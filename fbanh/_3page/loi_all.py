@@ -339,3 +339,66 @@ V["nd8"]=("A",[
 ("xem","Rồi xin xem hợp đồng thuê. Còn bao lâu? Tiền cọc của khách, ai đang giữ?",None),
 ("ngay","Muốn nhận nhà trống, thì ghi rõ ngày giao nhà vào giấy đặt cọc.",None),
 CTA_ND])
+
+# 29/12/2026
+V["bg11"]=("A",[
+("mo","Mẹ ở nhà cả ngày, có làm gì đâu, mà cứ kêu mỏi chân.",None),
+("vong","Anh nghĩ, chắc mẹ ngồi nhiều. Anh mua cho mẹ chiếc vòng đếm bước chân.",None),
+("app","Một tuần sau, anh mở ra xem. Mười hai nghìn bước. Ngày nào cũng thế.","Một tuần sau, anh mở ra xem. 12.000 bước. Ngày nào cũng thế."),
+("sang","Năm giờ sáng, mẹ đã đi lại dưới bếp. Nấu cháo cho cháu, nấu cơm cho con.","5 giờ sáng, mẹ đã đi lại dưới bếp. Nấu cháo cho cháu, nấu cơm cho con."),
+("trua","Buổi trưa, ba nghìn bước. Mẹ bế cháu đi quanh nhà, vì đặt xuống là cháu khóc.","Buổi trưa, 3.000 bước. Mẹ bế cháu đi quanh nhà, vì đặt xuống là cháu khóc."),
+("app","Rồi anh thấy, lúc hai giờ đêm, có bốn mươi bước.","Rồi anh thấy, lúc 2 giờ đêm, có 40 bước."),
+("dem","Từ giường mẹ, sang phòng cháu, rồi sang phòng anh. Mẹ đi đắp lại chăn.",None),
+("lang","Vậy mà anh cứ tưởng, đêm nào mình cũng ngủ ngoan, không đạp chăn.",None),
+("bop","Tối ấy, anh bưng chậu nước ấm, ngồi xuống bóp chân cho mẹ.",None),
+("ket","Hôm nay, bạn đã hỏi mẹ có mỏi chân không?",None),
+])
+V["bg12"]=("A",[
+("mo","Họp lớp cuối năm. Anh thuê một chiếc ô tô, để đi cho bằng bạn bằng bè.",None),
+("giay","Mười giờ đêm phải trả xe. Trễ một giờ, phạt hai trăm nghìn.","10 giờ đêm phải trả xe. Trễ một giờ, phạt 200 nghìn."),
+("tiec","Vào tiệc, ai cũng khen anh dạo này khá. Anh cười, mà mắt cứ liếc đồng hồ.",None),
+("ban","Cậu bạn ngồi cạnh còn oách hơn. Xe to hơn, chuyện làm ăn toàn tiền tỉ.",None),
+("ve","Anh xin về sớm, lòng buồn thiu. Sao bạn bè, ai cũng hơn mình?",None),
+("bai","Mười giờ kém năm, anh vào bãi trả xe. Phía trước, có người cũng đang trả xe.","10 giờ kém 5, anh vào bãi trả xe. Phía trước, có người cũng đang trả xe."),
+("nhin","Là cậu bạn lúc nãy. Hai đứa nhìn nhau, rồi cùng cười chảy cả nước mắt.",None),
+("mi","Đêm ấy, bên hai bát mì vỉa hè, họ mới kể cho nhau nghe chuyện thật.",None),
+("mi","Tới lúc ấy, buổi họp lớp mới thật sự bắt đầu.",None),
+("ket","Hôm nay, bạn đang gồng lên, để cho ai xem?",None),
+])
+LENH["bg11"]="""Vẽ 8 ảnh cho video "Chiếc vòng đếm bước chân". MỖI ẢNH VẼ RIÊNG thành một file, KHÔNG ghép lưới, KHÔNG chia khung. Vẽ lần lượt từ ảnh 1 đến ảnh 8, xong ảnh này tự vẽ tiếp ảnh sau, không cần hỏi lại.
+
+PHONG CÁCH CHUNG (mọi ảnh giống nhau): ảnh DỌC 9:16. Tranh màu nước vẽ tay trên giấy, chi tiết, ấm, có không khí điện ảnh, ánh đèn vàng. Cảnh vẽ nằm ở 2/3 phía trên, phía dưới loang dần thành nền giấy be #F8E8CE TRỐNG hoàn toàn (chừa 1/3 dưới để đặt chữ). Người Việt Nam, gương mặt Á Đông, quần áo đời thường kín đáo, nhà cửa đồ đạc Việt Nam. Không chữ, không số, không logo, không khung viền. Màn hình điện thoại để sáng trắng TRỐNG. Bàn tay đúng năm ngón.
+
+NHÂN VẬT (giữ y hệt ở mọi ảnh):
+MẸ: khoảng 65 tuổi, dáng nhỏ, tóc hoa râm búi thấp, mặt hiền, áo bà ba màu tím nhạt, quần đen. Từ ảnh 2 trở đi, cổ tay trái đeo vòng đếm bước chân dây cao su màu đen, mặt vòng nhỏ đen trơn.
+CON TRAI: khoảng 35 tuổi, tóc đen ngắn, mặt hơi vuông, áo phông màu xanh lam, quần dài ở nhà màu xám.
+CHÁU: em bé khoảng 10 tháng tuổi, má tròn, tóc tơ, mặc áo liền quần màu vàng nhạt.
+BỐI CẢNH: căn nhà nhỏ của gia đình Việt Nam bình dân, nền gạch hoa, tường vàng nhạt, tủ gỗ cũ, bếp nhỏ cạnh phòng khách.
+
+ẢNH 1: Ban ngày, phòng khách. Mẹ ngồi trên ghế gỗ, cúi xuống lấy tay bóp bắp chân mình, vẻ mỏi. Con trai đứng phía sau ở cửa, tay cầm chìa khoá xe, nhìn mẹ, nhíu mày khó hiểu. Mẹ chưa đeo vòng.
+ẢNH 2: Cận cảnh hai bàn tay con trai đang cài chiếc vòng đen vào cổ tay trái gầy, da nhăn của mẹ. Không thấy mặt.
+ẢNH 3: Buổi tối, nhìn qua vai con trai đang ngồi trên ghế, hai tay cầm điện thoại dựng đứng. Màn hình thật to, nhìn thẳng chính diện, sáng trắng TRỐNG, nằm giữa cảnh.
+ẢNH 4: Trời còn tối, ngoài cửa sổ xanh thẫm. Mẹ đứng một mình trong bếp nhỏ, khuấy nồi cháo bốc khói, ánh đèn vàng ấm chiếu lên mặt.
+ẢNH 5: Buổi trưa nắng, mẹ bế cháu đang ngủ gục trên vai, đi trong phòng khách, một tay vỗ lưng cháu. Mẹ mệt mà vẫn mỉm cười. Đồ chơi rải rác dưới sàn.
+ẢNH 6: Nửa đêm, nhìn từ góc cao trong phòng ngủ tối, ánh trăng xanh qua cửa sổ. Con trai nằm ngủ say trên giường, chăn tuột xuống. Mẹ đi chân trần, cúi xuống nhẹ nhàng kéo chăn đắp cho con.
+ẢNH 7: Cận mặt con trai buổi tối, ánh sáng điện thoại hắt lên mặt, mắt đỏ hoe, lặng người.
+ẢNH 8: Buổi tối, đèn vàng ấm. Con trai ngồi dưới sàn, xắn tay áo, bóp chân cho mẹ trong chậu nước ấm bốc hơi. Mẹ ngồi trên ghế gỗ, ngạc nhiên rồi cười hiền. Thấy rõ cả hai gương mặt."""
+LENH["bg12"]="""Vẽ 8 ảnh cho video "Họp lớp bằng xe thuê". MỖI ẢNH VẼ RIÊNG thành một file, KHÔNG ghép lưới, KHÔNG chia khung. Vẽ lần lượt từ ảnh 1 đến ảnh 8, xong ảnh này tự vẽ tiếp ảnh sau, không cần hỏi lại.
+
+PHONG CÁCH CHUNG (mọi ảnh giống nhau): ảnh DỌC 9:16. Tranh màu nước vẽ tay trên giấy, chi tiết, ấm, có không khí điện ảnh, ánh đèn vàng. Cảnh vẽ nằm ở 2/3 phía trên, phía dưới loang dần thành nền giấy be #F8E8CE TRỐNG hoàn toàn (chừa 1/3 dưới để đặt chữ). Người Việt Nam, gương mặt Á Đông, quần áo đời thường kín đáo, nhà cửa đồ đạc Việt Nam. Không chữ, không số, không logo, không khung viền. Màn hình điện thoại để sáng trắng TRỐNG. Bàn tay đúng năm ngón.
+
+NHÂN VẬT (giữ y hệt ở mọi ảnh):
+ANH: khoảng 40 tuổi, tóc đen ngắn, mặt hơi gầy, áo sơ mi trắng, áo vest màu xanh đen hơi rộng, quần tây đen.
+BẠN: khoảng 40 tuổi, dáng đậm, mặt tròn, tóc chải ngược, áo sơ mi màu đỏ đô, áo vest xám sáng.
+XE CỦA ANH: ô tô 4 chỗ màu trắng, không nhãn hiệu, biển số trắng trống.
+XE CỦA BẠN: ô tô gầm cao 7 chỗ màu đen bóng, không nhãn hiệu, biển số trắng trống.
+BỐI CẢNH: thành phố nhỏ Việt Nam, buổi tối mùa đông cuối năm, phố lên đèn. Trên bàn tiệc chỉ có nước trà, nước ngọt và đồ ăn, KHÔNG có bia rượu.
+
+ẢNH 1: Chập tối, trước cửa nhà hàng có đèn lồng. Anh bước xuống từ xe trắng, chỉnh lại cổ áo vest, cố nở nụ cười tự tin. Vài người bạn cùng lớp đứng ở cửa vẫy tay.
+ẢNH 2: Cận cảnh trong xe, tay anh cầm một tờ giấy trắng TRỐNG khổ A4 đặt trên vô lăng, tờ giấy to, nhìn thẳng chính diện, nằm giữa cảnh. Đèn phố hắt vàng qua kính xe.
+ẢNH 3: Trong phòng tiệc ấm đèn vàng, bạn bè quây quanh bàn tròn cười nói, có người vỗ vai anh. Anh cười gượng, mắt liếc nhìn đồng hồ đeo tay.
+ẢNH 4: Cũng bàn tiệc đó, bạn ngồi ngả lưng, tay giơ chìa khoá ô tô, kể chuyện hào hứng, mọi người trầm trồ. Anh ngồi cạnh, cúi mặt nhìn cốc nước trà.
+ẢNH 5: Đêm, anh lái xe trắng một mình, nhìn từ ghế bên cạnh, thấy nghiêng mặt anh buồn, đèn phố lướt ngoài cửa kính.
+ẢNH 6: Bãi cho thuê xe ban đêm, sân rộng có mái tôn và bóng đèn vàng, một dãy ô tô đậu. Ở giữa, bạn đang đứng cạnh xe đen, đưa chìa khoá trả cho ông chủ bãi mặc áo khoác nâu. Phía trước cảnh là lưng anh vừa bước vào, tay cũng cầm chìa khoá.
+ẢNH 7: Cũng bãi xe đó, anh và bạn đứng đối diện nhau, mỗi người một tay vịn vai người kia, cười ngả nghiêng, mắt ứa nước. Thấy rõ cả hai gương mặt.
+ẢNH 8: Quán mì vỉa hè đêm khuya, bàn ghế nhựa thấp, nồi nước dùng bốc khói, bóng đèn vàng. Anh và bạn đã cởi áo vest vắt lên ghế, xắn tay áo, ngồi ăn mì và nói chuyện, vẻ nhẹ nhõm, thân tình."""
