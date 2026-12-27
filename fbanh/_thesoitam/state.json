@@ -40,8 +40,32 @@
    "mau": "nau go toi",
    "gia": true,
    "ma": "s3.py"
+  },
+  {
+   "ngay": "2026-12-28",
+   "gio": "7h30",
+   "ten": "cam-dien-thoai-len",
+   "kieu": 5,
+   "la": [
+    46
+   ],
+   "mau": "kem sang, cam san ho, dien thoai xanh co vit",
+   "gia": false,
+   "ma": "s4.py"
+  },
+  {
+   "ngay": "2026-12-28",
+   "gio": "21h30",
+   "ten": "hai-vo-chong-mot-la",
+   "kieu": 4,
+   "la": [
+    43
+   ],
+   "mau": "chia doi ho phach va xanh dem",
+   "gia": false,
+   "ma": "s5.py"
   }
  ],
  "anh_drive_da_lay": [],
- "ghi_chu": "Phien dau tien cua viec hang ngay lam cho 28/12/2026. The minh hoa da du 48 la (anh gui trong chat 26/12), them mback va bang60. Da sua dau thua o la 16 (gian) va dau huyen la 7 (nhieu)."
+ "ghi_chu": "Phien dau tien cua viec hang ngay lam cho 28/12/2026. The minh hoa da du 48 la (anh gui trong chat 26/12), them mback va bang60. Da sua dau thua o la 16 (gian) va dau huyen la 7 (nhieu). | 27/12: page tuan qua an khach nhat la chuyen quat con (15.000 nguoi) va tin nhan gian vo chong (5.000), khong quang cao; hai bai The Soi Tam dau khoang 220 nguoi moi bai. Hop thoai hai vo chong trong s5 co ghi 'tinh huong minh hoa' de khong bi hieu la loi khach. Cau co chu 'The Soi Tam' may nghe lai hay ghi 'the soi tam/xoay tam', do giong, khong phai loi. s4 co san dien thoai ve bang code (man, phone), chu mau tren nen sang (tx). Buffer gioi han 10 bai cho tinh theo TUNG kenh."
 }
