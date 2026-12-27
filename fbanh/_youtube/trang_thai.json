@@ -1,5 +1,5 @@
 {
- "chay_luc": "2026-12-27T12:03:21+07:00",
+ "chay_luc": "2026-12-27T12:09:03+07:00",
  "kenh": {
   "be_go": {
    "id": "UCIO8oqQBSMHJq-s5nIW4eLg",
@@ -62,9 +62,9 @@
    "id": "UCrmjoArsCM5bsFxNFfzrI8A",
    "ten": "The Possum Theory",
    "tay_cam": "@possumtheoryshow",
-   "mo_ta": "",
-   "tu_khoa": "",
-   "anh_bia": false,
+   "mo_ta": "What if one rule changed? Who wins, who survives, who goes broke first?\nWe set the rules, run the scenario, and a very suspicious possum announces the result.\nEverything here is hypothetical. The arguments in the comments are real.\nThink we got it wrong? Tell us which rule to change next.\n",
+   "tu_khoa": "\"the possum theory\" \"hypothetical scenarios\" \"what if\" \"50 states\" \"state vs state\" \"who would win\" comparison simulation \"survival scenario\" \"thought experiment\"",
+   "anh_bia": true,
    "logo": "https://yt3.ggpht.com/Y8Qtt6GvKoAJAc0U_DHBKoXk4Tc2u_M1SCcNugZ2_MhT0C5ofCYuLi5vmyS9Cb26Jvm4f-zVAw=s240-c-k-c0x00ffffff-no-rj",
    "so_video": "0",
    "xac_minh": "allowed",
