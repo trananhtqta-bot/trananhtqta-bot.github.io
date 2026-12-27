@@ -1,5 +1,5 @@
 {
- "chay_luc": "2026-12-27T12:56:30+07:00",
+ "chay_luc": "2026-12-27T20:24:49+07:00",
  "kenh": {
   "be_go": {
    "id": "UCIO8oqQBSMHJq-s5nIW4eLg",
@@ -9,7 +9,7 @@
    "tu_khoa": "",
    "anh_bia": true,
    "logo": "https://yt3.ggpht.com/eBMNwQCb7U_GYa0vhyuXb89SS7mOxek9o9wf_ElRIrhkotvn1wxh1G45fL8vastTpBSp9R-Psw=s240-c-k-c0x00ffffff-no-rj",
-   "so_video": "11",
+   "so_video": "12",
    "xac_minh": "eligible",
    "quyen": [
     "youtube.readonly",
@@ -24,7 +24,7 @@
    "tu_khoa": "\"tử vi\" \"12 con giáp\" \"phong thủy nhà ở\" \"kinh dịch\" \"xem tử vi 2027\" \"con giáp may mắn\" \"tuổi hợp nhau\" \"mua nhà đất\" \"tử vi trần gia\" \"vận hạn\"",
    "anh_bia": true,
    "logo": "https://yt3.ggpht.com/iufpeqRKiEG8pdZY7mpnqa2qO6t741L2YHPzmH31vWukN8hS-Q6IoovSW5Rg96YKeDtovKSwXw=s240-c-k-c0x00ffffff-no-rj",
-   "so_video": "19",
+   "so_video": "20",
    "xac_minh": "allowed",
    "quyen": [
     "youtube"
@@ -52,7 +52,7 @@
    "tu_khoa": "\"thái bình video\" \"thái bình\" \"phim ngắn\" \"phim hoạt hình\" \"phim nhiều tập\" \"phim phá án\" \"phim kinh dị\" \"truyện rùng rợn\" \"trùng sinh\" \"ngôn tình\" \"cuộc gọi lúc 2 giờ 13\" thaibinh.shop",
    "anh_bia": true,
    "logo": "https://yt3.ggpht.com/UePkcv60BZuU6Wh-gB35iuM5RrRp9HOey7Z4zpKXpFWHFJPue0wp5euJX3pUe8X3BZOPOX3Y=s240-c-k-c0x00ffffff-no-rj",
-   "so_video": "25",
+   "so_video": "27",
    "xac_minh": "allowed",
    "quyen": [
     "youtube"
@@ -75,7 +75,6 @@
  },
  "loi": {},
  "cho": {
-  "tong_hop": "hết lượt đăng hôm nay, lần chạy sau đăng tiếp: ulv-20261225-08, vtv-20261225-0845, ttt-20261225-09, ulv-20261225-11, ulv-20261227-08, vtv-20261227-0845, ttt-20261227-09, ulv-20261227-11, ulv-20261227-14, ttt-20261227-15, vtv-20261227-15, vtv-20261227-1945, ttt-20261227-20, ulv-20261227-20, ttt-20261227-21, vtv-20261227-2130",
-  "tu_vi": "hết lượt đăng hôm nay, lần chạy sau đăng tiếp: tvv-20261227-20"
+  "tong_hop": "hết lượt đăng hôm nay, lần chạy sau đăng tiếp: ulv-20261225-08, vtv-20261225-0845, ttt-20261225-09, ulv-20261225-11, ulv-20261227-08, vtv-20261227-0845, ttt-20261227-09, ulv-20261227-11, ulv-20261227-14, ttt-20261227-15, vtv-20261227-15, vtv-20261227-1945, ttt-20261227-20, ulv-20261227-20, ttt-20261228-20, ulv-20261228-20, ttt-20261228-21, vtv-20261228-2130"
  }
 }
