@@ -38,4 +38,6 @@ Vô Tri và phong thuỷ 9h đã hẹn sẵn tới 22-23/01; việc làm loạt 
 Page của Dũng 451392141396323, 2 page Chuyên hoa 417206038152710 và 1694849154137203 (đã chặn trong dang.py). Không in, không hỏi, không ghi khoá. Không cần anh duyệt từng bài; xong mỗi đợt nhắn anh một tin ngắn, lỗi thì nhắn ngay.
 
 ## Tiến độ
-(chưa bắt đầu)
+- 27/12 14:00: thử video trên page phim đạt (hẹn, xử lý "ready", gỡ sạch). Thêm lệnh dùng chung hen.py; lich.json lưu đủ lời đăng; da_len.json có lượt xem 7 ngày.
+- Đợt 1 (phim, 1592493080604476): ĐÃ CHUYỂN lời nhắc, áp dụng từ bài 29/12. Chờ kiểm 2 ngày 29 và 30/12.
+- Chưa làm: đợt 2, 3, 4; việc Gom YouTube đọc lich.json + da_len.json thay Windsor; phương án TikTok phim.
