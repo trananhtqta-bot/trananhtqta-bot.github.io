@@ -1613,29 +1613,6 @@
   "che_do": "public"
  },
  {
-  "ma": "possum-20261228-06",
-  "kenh": "possum",
-  "file": "fbanh/2026-12/POSSUM-ep1-teaser.mp4",
-  "tieu_de": "America Loses Power for a Year. Pick Your State! (Episode 1 Teaser)",
-  "mo_ta": "All fifty states lose power at the same second. No grid. No generators. No crossing state lines. For one full year.\nWhich state is the last one standing?\n\nWe score every state on water, food, climate and population, then run it 1,000 times. The possum has already made a prediction. The possum is extremely confident.\n\nPick your state in the comments before the full episode drops. Then tell us why the possum is wrong.\n\nThis is a hypothetical scenario. Narration uses a synthetic voice.\n\n#WhatIf #50States #ThePossumTheory",
-  "the": [
-   "the possum theory",
-   "what if",
-   "50 states",
-   "state vs state",
-   "hypothetical scenario",
-   "power outage",
-   "blackout",
-   "which state would survive",
-   "survival scenario",
-   "simulation"
-  ],
-  "muc": "24",
-  "tieng": "en-US",
-  "gio": "2026-12-28T06:00:00+07:00",
-  "che_do": "public"
- },
- {
   "ma": "phim-gio-toi-toi-ve-09",
   "kenh": "phim",
   "file": "https://raw.githubusercontent.com/trananhtqta-bot/trananhtqta-bot.github.io/faf5d3f6a87d750e0943372aa75a0d0fbbd2a286/fbanh/2026-12/PHIM-gio-toi-toi-ve-09.mp4",
@@ -1730,5 +1707,28 @@
    "ten": "Giỗ Tôi, Tôi Về",
    "mo_ta": "Bảy năm trước, cô lái đò trên sông Trà Lý mất tích giữa đêm bão, cả làng đã làm đám tang. Đúng ngày giỗ, chị trở về, bịt khẩu trang ngồi ăn cỗ của chính mình. Vậy ai đang nằm trong ngôi mộ mang tên chị?\n\nPhim ngắn 12 tập của Thái Bình Video. Xem từ tập 1.\nXem thêm: https://thaibinh.shop\n\nTruyện hư cấu, hình và giọng đọc tạo bằng AI."
   }
+ },
+ {
+  "ma": "possum-chi-20261228-06",
+  "kenh": "possum_moi",
+  "file": "fbanh/2026-12/POSSUM-ep1-teaser.mp4",
+  "tieu_de": "America Loses Power for a Year. Pick Your State! (Episode 1 Teaser)",
+  "mo_ta": "All fifty states lose power at the same second. No grid. No generators. No crossing state lines. For one full year.\nWhich state is the last one standing?\n\nWe score every state on water, food, climate and population, then run it 1,000 times. The possum has already made a prediction. The possum is extremely confident.\n\nPick your state in the comments before the full episode drops. Then tell us why the possum is wrong.\n\nThis is a hypothetical scenario. Narration uses a synthetic voice.\n\n#WhatIf #50States #ThePossumTheory",
+  "the": [
+   "the possum theory",
+   "what if",
+   "50 states",
+   "state vs state",
+   "hypothetical scenario",
+   "power outage",
+   "blackout",
+   "which state would survive",
+   "survival scenario",
+   "simulation"
+  ],
+  "muc": "24",
+  "tieng": "en-US",
+  "gio": "2026-12-28T06:00:00+07:00",
+  "che_do": "public"
  }
 ]
