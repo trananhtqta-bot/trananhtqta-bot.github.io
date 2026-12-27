@@ -355,7 +355,7 @@ V["bg11"]=("A",[
 ])
 V["bg12"]=("A",[
 ("mo","Họp lớp cuối năm. Anh thuê một chiếc ô tô, để đi cho bằng bạn bằng bè.",None),
-("giay","Mười giờ đêm phải trả xe. Trễ một giờ, phạt hai trăm nghìn.","10 giờ đêm phải trả xe. Trễ một giờ, phạt 200 nghìn."),
+("giay","Mười giờ đêm phải trả xe. Quá một giờ, phạt hai trăm nghìn.","10 giờ đêm phải trả xe. Quá một giờ, phạt 200 nghìn."),
 ("tiec","Vào tiệc, ai cũng khen anh dạo này khá. Anh cười, mà mắt cứ liếc đồng hồ.",None),
 ("ban","Cậu bạn ngồi cạnh còn oách hơn. Xe to hơn, chuyện làm ăn toàn tiền tỉ.",None),
 ("ve","Anh xin về sớm, lòng buồn thiu. Sao bạn bè, ai cũng hơn mình?",None),
