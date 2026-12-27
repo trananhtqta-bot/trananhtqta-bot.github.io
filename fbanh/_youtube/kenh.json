@@ -30,10 +30,6 @@
  },
  "possum_moi": {
   "bi_mat": "YT_POSSUM_REFRESH",
-  "khach": [
-   "YT_POSSUM_CLIENT_ID",
-   "YT_POSSUM_CLIENT_SECRET"
-  ],
   "id": "UCrmjoArsCM5bsFxNFfzrI8A",
   "ten": "The Possum Theory",
   "web": false,

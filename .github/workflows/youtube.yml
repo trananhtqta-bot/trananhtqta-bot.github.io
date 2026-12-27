@@ -28,8 +28,6 @@ jobs:
           YT_REFRESH_BEGO: ${{ secrets.YT_REFRESH_BEGO }}
           YT_REFRESH_PHIM: ${{ secrets.YT_REFRESH_PHIM }}
           YT_REFRESH_TUVI: ${{ secrets.YT_REFRESH_TUVI }}
-          YT_POSSUM_CLIENT_ID: ${{ secrets.YT_POSSUM_CLIENT_ID }}
-          YT_POSSUM_CLIENT_SECRET: ${{ secrets.YT_POSSUM_CLIENT_SECRET }}
           YT_POSSUM_REFRESH: ${{ secrets.YT_POSSUM_REFRESH }}
           YT_REFRESH_TONGHOP: ${{ secrets.YT_REFRESH_VIDEOTHAIBINHTONGHOP }}
         run: python3 fbanh/_youtube/dang.py
