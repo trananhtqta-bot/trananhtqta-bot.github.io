@@ -90,6 +90,30 @@
    "mau": "tim than, anh den vang, tuong 48 la",
    "gia": true,
    "ma": "s7.py"
+  },
+  {
+   "ngay": "2026-12-30",
+   "gio": "7h30",
+   "ten": "tang-dung-mot-la",
+   "kieu": 9,
+   "la": [
+    41
+   ],
+   "mau": "hong dao, xanh la non",
+   "gia": false,
+   "ma": "Lu2 lam"
+  },
+  {
+   "ngay": "2026-12-30",
+   "gio": "21h30",
+   "ten": "mo-hop-bon-mon",
+   "kieu": 7,
+   "la": [
+    17
+   ],
+   "mau": "xanh luc dem, den cam",
+   "gia": false,
+   "ma": "Lu2 lam"
   }
  ],
  "anh_drive_da_lay": [],
