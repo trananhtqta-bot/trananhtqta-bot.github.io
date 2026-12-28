@@ -68,3 +68,13 @@ Mỗi ngày xem lượt xem các video cũ của page (get_fields rồi get_data
 - Người mặc áo màu tươi mà mặt cùng màu trông như ma đỏ: gọi da(j,s,mau) tô mặt và tay trước khi vẽ tóc, mũ.
 - Khăn đội đầu có băng trắng trông như mũ công an, mũ đỏ trơn trông như mũ bảo hộ: dùng khăn quấn có sọc (kv trong tt, lc() trong lc).
 - Ảnh cuộn cả video có khung đen thường là trúng lúc chuyển cảnh, dùng blackdetect kiểm lại.
+
+## Kinh nghiệm phiên 28/12/2026 (làm cho 30/12, 4 video)
+- Windsor đã về gói Free từ 28/12: get_data báo khoá vì có 15 tài khoản nối (gói Free chỉ 1), nên KHÔNG đọc được số liệu. Hẹn bài và xem danh sách hẹn vẫn chạy.
+- e.js = chung.js cộng các hàm hay dùng (tinh, da, ghe, denL, river, panel, vong, sanT, thang, si, thaymo, bird, kv). Viết <ten>/_s.js rồi sh lam.sh <ten>. sfxh.py: hàm tiếng động chung, ghép đầu mỗi sfx.py.
+- bash xuat.sh <ten> <file ra> <maxrate>: ghép nhạc rồi nén một mạch. Video 92 giây dùng 1850, khoảng 83 giây dùng 2000 để dưới 24 MB. Chạy nền bằng setsid nohup, lệnh quá 2 phút bị ngắt giữa chừng thì file ra bị cụt (kiểm thời lượng bằng ffprobe).
+- export HF_HUB_OFFLINE=1 trước khi đọc giọng, không thì bị giới hạn tải chờ 100 giây.
+- Chữ máy đọc sai: "mồng" thành "một" (viết "Vào ngày mùng năm"), "Brâu" viết "Bờ Râu", "Gươl" viết "Gươn", rồi dùng va.py để chữ hiện vẫn đúng.
+- Đừng vẽ mặt có miệng lên đồ thờ, trông như hình vui: chỉ vẽ đôi mắt sáng. Dùng tay() (trong mau/tha) cho cánh tay thò từ mép vào, hand() trơn bị lộ khúc cụt.
+- Người ngồi (sit): ghế cao khoảng 21 lần cỡ người so với bàn chân, xem ghe2 trong mau/ks.
+- Hình mẫu mới trong mau/: cg (cây gạo hoa đỏ gao(), quan tài, cô gái áo tím nk(), cầu gỗ, lều dây leo, lính đầu trâu, lá bùa), ks (cành si nh(), nia gạo, người Mường nu() na(), thầy mo mo(), cụ già cu()), tha (chiêng chg(), hang đá, nhà rông, ghè rượu, thác nước, con ruồi), tr (quả trứng cắt vỏ và trào trung(), gà trống gatr(), nhà Gươl, già làng Cơ Tu ct(), ma quỷ quy()).
