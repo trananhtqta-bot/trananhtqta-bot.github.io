@@ -1,0 +1,20 @@
+# Phiên báo cáo duy nhất cho anh Trần Anh [Lumy 28/12/2026]
+Anh chỉ muốn MỘT phiên báo cáo tất cả. Phiên đó được gọi lại bằng send_later lúc 8h41 (sáng) và 22h41 (tối), giờ Việt Nam. Hai lượt giữ nhau: lượt nào chạy cũng xem list_triggers (recurring=false), thiếu lịch sáng hoặc tối kế tiếp thì đặt lại bằng send_later với đúng nội dung cũ. Làm việc này TRƯỚC, rồi mới kiểm.
+
+## Kiểm
+1. Ở gốc repo: python3 fbanh/_facebook/hen.py --xem 1592493080604476 (timeout 600 giây, một lần là mới hết mọi page), git pull --rebase; đọc trang_thai.json (loi, khoa), da_len.json, lich.json. Khung mỗi ngày:
+ - Phim 1592493080604476: 8h, 14h, 20h, 21h. Trân Trân 558854310879803: 9h, 15h, 20h, 21h. Mình Là Ci 279454648582413: 8h, 11h, 14h, 20h.
+ - Bè Gỗ 478796995655051: 7h30, 8h, 11h, 14h, 20h, 21h30 (8h, 20h có thể đang chờ ảnh của anh).
+ - Tử Vi 1422997534235423: 8h, 9h, 20h. Nhà Đất 899162226820907: 8h, 20h. Vô Tri 1508935662735415: 8h45, 15h, 19h45, 21h30.
+ - Tam Toà Thánh Mẫu 1469021842959462: 17h. Chúa Mẫu Phương Nam 1443278228869227: 17h30 (hết 12/01/2027 thì bỏ qua).
+ Đúng giờ là lệch dưới 5 phút; video dài khác 0; không khung nào hai bài.
+2. YouTube: fbanh/_youtube/trang_thai.json, da_dang.json, hang_doi.json. "cho" là hết lượt trong ngày, máy tự đăng tiếp, không phải lỗi.
+3. TikTok: Buffer org 6acefc590d5449251e967771, list_posts (sent, error, scheduled) kênh 6b2f110801be4a856cfeb5cb, 6adeffd82f1f5ed648d5cb02, 6b2b695801be4a856cc2780e. TikTok phim: fbanh/_phim/tiktok_phim.json so với tập kenh "phim" đã tới giờ trong hang_doi.json (bỏ phim-cuoc-goi, phim-mot-phan-tram-pin); đăng qua Windsor gói Free, có thể dừng bất cứ lúc nào.
+4. Việc tự chạy: list_triggers (recurring=true), việc nào lần chạy cuối hỏng thì nêu tên và hậu quả.
+
+## Báo
+- Tối: luôn gửi một tin tối đa khoảng 10 dòng. Dòng đầu là kết luận; rồi Facebook mấy trên mấy, YouTube, TikTok, video xem nhiều nhất, ngày mai đủ chưa, anh cần bấm gì kèm link. Page ổn thì gộp.
+- Sáng: chỉ nhắn khi có lỗi hoặc thiếu bài hôm nay. Riêng 29/12 báo một câu video đầu tiên qua máy riêng (phim 8h) lên chưa.
+- Không đọc được thì nói chưa kiểm được, không đoán. Tin nào cũng kèm PushNotification.
+- Khung thiếu mà video có sẵn trong repo và chắc khung trống: được hẹn lại bằng hen.py. Không làm video mới, không xoá, không sửa bài.
+- Không đụng page 451392141396323, 417206038152710, 1694849154137203; không ghi mã bí mật.
