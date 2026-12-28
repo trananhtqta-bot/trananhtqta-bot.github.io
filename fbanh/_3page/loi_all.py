@@ -453,7 +453,7 @@ V["bg13"]=("A",[
 V["bg14"]=("A",[
 ("mo","Cả một năm, trên cuốn lịch của bố, chỉ có bốn ngày được khoanh đỏ.","Cả một năm, trên cuốn lịch của bố, chỉ có 4 ngày được khoanh đỏ."),
 ("doan","Cuối năm về quê thay lịch, anh mới thấy. Anh đoán, chắc là ngày giỗ.",None),
-("nhan","Nhìn kỹ, anh sững người. Đó là bốn ngày, anh về thăm bố.","Nhìn kỹ, anh sững người. Đó là 4 ngày, anh về thăm bố."),
+("nhan","Nhìn kỹ lại, anh lặng người. Đó là bốn ngày, anh về nhà với bố.","Nhìn kỹ lại, anh lặng người. Đó là 4 ngày, anh về nhà với bố."),
 ("chi","Rồi anh thấy những vòng bút chì, mờ mờ, đã bị tẩy đi.",None),
 ("hua","Đó là những lần anh gọi về, bảo: tuần này con về. Rồi lại thôi.",None),
 ("cong","Lần nào khoanh xong, bố cũng ra cổng ngóng. Chiều muộn, bố vào nhà, lấy cục tẩy.",None),
