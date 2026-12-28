@@ -69,7 +69,7 @@
   "tom": "Căn nhà đẹp, giá rẻ hơn hẳn hàng xóm. Hỏi mãi, chủ nhà mới chịu nói: trên bản đồ quy hoạch có một con đường chạy qua đúng giữa phòng khách.",
   "bia": "bia/8r9dAYMC1Hg.jpg",
   "luc": "2026-12-29T13:00:00Z",
-  "giay": 0
+  "giay": 47
  },
  {
   "id": "vtHXceW-7Zo",
@@ -78,7 +78,7 @@
   "tom": "3 con giáp trong lòng ghen rồi, mà miệng vẫn bảo: em có ghen đâu! Xem hạng 1 có phải tuổi bạn không?",
   "bia": "bia/vtHXceW-7Zo.jpg",
   "luc": "2026-12-29T13:00:00Z",
-  "giay": 0
+  "giay": 35
  },
  {
   "id": "fA-nA_WS3-g",
@@ -96,7 +96,7 @@
   "tom": "Bao nhiêu cái bánh bao thì đầy cái lọ này? 🫙",
   "bia": "bia/6SiZkh7yh6Y.jpg",
   "luc": "2026-12-29T12:45:00Z",
-  "giay": 0
+  "giay": 32
  },
  {
   "id": "BYgVvYZXMyM",
@@ -114,7 +114,7 @@
   "tom": "Chọn một đứa đi. Rồi nhìn nó rơi. 🌀",
   "bia": "bia/7oISHqn8d3E.jpg",
   "luc": "2026-12-29T08:00:00Z",
-  "giay": 0
+  "giay": 31
  },
  {
   "id": "m5kaq4vTXSc",
@@ -225,22 +225,22 @@
   "giay": 40
  },
  {
+  "id": "yhB-imvs8Wk",
+  "kenh": "phim",
+  "ten": "Giỗ Tôi, Tôi Về - Tập 12: Cứu vợ xong, anh cứu luôn kẻ thù (cuối)",
+  "tom": "Con đò cũ chạy lại sau bảy năm. Bé Na xách đèn ra bến, hỏi một câu làm Thắm bật khóc. Và còn một phong bì không ghi tên.",
+  "bia": "bia/yhB-imvs8Wk.jpg",
+  "luc": "2026-12-28T14:00:11Z",
+  "giay": 85
+ },
+ {
   "id": "GQv4qRRdvrY",
   "kenh": "be_go",
   "ten": "Hai vợ chồng cùng rút một lá, trả lời khác nhau | Thẻ Soi Tâm",
   "tom": "Một người im lặng để chờ được hỏi. Một người thấy mà ngại hỏi. Có khi giữa hai vợ chồng chỉ thiếu một câu hỏi.",
   "bia": "bia/GQv4qRRdvrY.jpg",
-  "luc": "2026-12-28T14:30:00Z",
+  "luc": "2026-12-28T14:00:00Z",
   "giay": 39
- },
- {
-  "id": "si6_Kw6karQ",
-  "kenh": "tong_hop",
-  "ten": "Bao giờ thì mình giàu? Để đồng xu vô tri trả lời",
-  "tom": "Bao giờ thì mình giàu? Hỏi đồng xu xem. 🎯",
-  "bia": "bia/si6_Kw6karQ.jpg",
-  "luc": "2026-12-28T14:30:00Z",
-  "giay": 30
  },
  {
   "id": "s9d1wMMMhb4",
@@ -252,13 +252,13 @@
   "giay": 55
  },
  {
-  "id": "yhB-imvs8Wk",
-  "kenh": "phim",
-  "ten": "Giỗ Tôi, Tôi Về - Tập 12: Cứu vợ xong, anh cứu luôn kẻ thù (cuối)",
-  "tom": "Con đò cũ chạy lại sau bảy năm. Bé Na xách đèn ra bến, hỏi một câu làm Thắm bật khóc. Và còn một phong bì không ghi tên.",
-  "bia": "bia/yhB-imvs8Wk.jpg",
+  "id": "si6_Kw6karQ",
+  "kenh": "tong_hop",
+  "ten": "Bao giờ thì mình giàu? Để đồng xu vô tri trả lời",
+  "tom": "Bao giờ thì mình giàu? Hỏi đồng xu xem. 🎯",
+  "bia": "bia/si6_Kw6karQ.jpg",
   "luc": "2026-12-28T14:00:00Z",
-  "giay": 85
+  "giay": 30
  },
  {
   "id": "s46pVGO6iUM",
