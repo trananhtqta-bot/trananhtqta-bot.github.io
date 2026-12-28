@@ -1,12 +1,21 @@
 [
  {
+  "id": "XwqNXNA6LW8",
+  "kenh": "be_go",
+  "ten": "Mở hộp Thẻ Soi Tâm: món thứ tư không nằm trong hộp",
+  "tom": "Mở hộp Thẻ Soi Tâm từng món một. Món thứ tư không nằm trong hộp, mà là mấy phút yên lặng trước khi ngủ.",
+  "bia": "bia/XwqNXNA6LW8.jpg",
+  "luc": "2026-12-30T14:30:00Z",
+  "giay": 0
+ },
+ {
   "id": "vWLdjZ7via4",
   "kenh": "be_go",
   "ten": "4 ngày khoanh đỏ trên cuốn lịch của bố | Về thăm cha mẹ",
   "tom": "Cả năm, trên cuốn lịch của bố chỉ có 4 ngày khoanh đỏ. Con trai đoán là ngày giỗ, cho tới khi nhìn kỹ lại.",
   "bia": "bia/vWLdjZ7via4.jpg",
   "luc": "2026-12-30T13:00:00Z",
-  "giay": 0
+  "giay": 48
  },
  {
   "id": "c-j-7xV75nY",
@@ -15,6 +24,15 @@
   "tom": "Vợ chỉ nhầm một ngã rẽ, anh gắt lên. Rồi chính anh rẽ nhầm ba lần, mà cái máy chỉ đường vẫn không trách một câu.",
   "bia": "bia/c-j-7xV75nY.jpg",
   "luc": "2026-12-30T01:00:00Z",
+  "giay": 52
+ },
+ {
+  "id": "QQSWN1Okwkc",
+  "kenh": "be_go",
+  "ten": "Tặng đúng một lá câu hỏi này, bạn sẽ tặng ai? | Thẻ Soi Tâm lá 41",
+  "tom": "Tặng đúng một lá câu hỏi cho một người, bạn sẽ tặng ai? Đọc lần đầu nghĩ tới người khác, đọc lần hai mới nhớ tới mình.",
+  "bia": "bia/QQSWN1Okwkc.jpg",
+  "luc": "2026-12-30T00:30:00Z",
   "giay": 0
  },
  {
