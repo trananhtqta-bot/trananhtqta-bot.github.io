@@ -1,11 +1,11 @@
 {
- "chay_luc": "2026-12-28T20:23:16+07:00",
+ "chay_luc": "2026-12-28T22:42:09+07:00",
  "loi": {},
  "page": {
   "1592493080604476": {
    "ten": "Thaibinh.shop",
    "theo_doi": 1,
-   "dang_hen": 5,
+   "dang_hen": 4,
    "khoa": "tốt"
   },
   "1551190391407328": {
@@ -40,7 +40,7 @@
   },
   "899162226820907": {
    "ten": "Nhà Đất Trần Anh",
-   "theo_doi": 146592,
+   "theo_doi": 146586,
    "dang_hen": 2,
    "khoa": "tốt"
   },
@@ -53,19 +53,19 @@
   "1508935662735415": {
    "ten": "Vô Tri",
    "theo_doi": 386,
-   "dang_hen": 105,
+   "dang_hen": 104,
    "khoa": "tốt"
   },
   "558854310879803": {
    "ten": "Trần Thị Trân Trân",
    "theo_doi": 2913,
-   "dang_hen": 5,
+   "dang_hen": 4,
    "khoa": "tốt"
   },
   "478796995655051": {
    "ten": "Bè Gỗ Trên Sông",
-   "theo_doi": 1148,
-   "dang_hen": 11,
+   "theo_doi": 1150,
+   "dang_hen": 10,
    "khoa": "tốt"
   }
  }
