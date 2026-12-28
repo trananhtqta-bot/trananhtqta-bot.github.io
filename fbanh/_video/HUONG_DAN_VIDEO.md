@@ -1,3 +1,5 @@
+**TẠM DỪNG 11h và 14h Bè Gỗ (anh Trần Anh chốt chiều 28/12/2026):** việc tự chạy "Video 11h và 14h Bè Gỗ" đã tắt, page còn 4 khung 7h30, 8h, 20h, 21h30. Không tự làm hay bù bài 11h, 14h cho tới khi anh bảo làm lại. [Lumy]
+
 # AI CHẠY MÁY NÀY (cập nhật chiều 23/12/2026, anh Trần Anh chốt 16:30, Lumy ghi)
 
 **DU: VẪN DỪNG.** Du không làm, không đăng video nào lên page Bè Gỗ nữa. Lần chạy tới: dừng ngay ở đây, nhắn anh một câu "Lumy đã nhận máy video này, anh tắt giúp việc hẹn giờ của em nhé", không làm bước nào bên dưới (làm là đăng trùng).

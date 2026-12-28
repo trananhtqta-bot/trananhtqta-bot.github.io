@@ -35,3 +35,6 @@ Phong cách đã dùng: mau_anh_mi.jpg. Mỗi ảnh tả đủ để vẽ độc
 - Khung dựng mới: khung9.py (cửa sổ cắt trên ảnh Mi, mép tranh loang vào giấy, số đèn LED, dán chữ vào màn hình hoặc tờ giấy). Mẫu: bg9 (đếm giây), bg10 (bảng tầng), bg11 (app đếm bước), bg12 (giấy thuê xe, đồng hồ). Ảnh đặt a28/<chữ cái><số>.png.
 - Mi hay vẽ đủ mọi nhân vật vào mọi ảnh (bg10: bà đi lạc mà vẫn đứng trong thang). Lệnh vẽ nên ghi rõ ở từng ảnh AI KHÔNG có mặt. Lỡ rồi thì cắt khung cho ra ngoài hình.
 - Anh gửi một lượt cả ảnh của ngày cũ và ngày mới vào cùng chat: tự nhìn mà xếp.
+
+## 28/12/2026 [Lumy]
+- **TẠM DỪNG 11h và 14h Bè Gỗ (anh Trần Anh chốt chiều 28/12/2026):** việc tự chạy "Video 11h và 14h Bè Gỗ" đã tắt, page còn 4 khung 7h30, 8h, 20h, 21h30. Không tự làm hay bù bài 11h, 14h cho tới khi anh bảo làm lại. [Lumy]
