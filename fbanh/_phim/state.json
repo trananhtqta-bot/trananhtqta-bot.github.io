@@ -1,6 +1,17 @@
 {
  "ghi_chu": "phim_dang_lam = null thi mo phim moi. Tap da hen dang moi tinh vao da_lam.",
- "phim_dang_lam": null,
+ "phim_dang_lam": {
+  "ten": "Thuê Bố Một Ngày",
+  "ma": "thue-bo-mot-ngay",
+  "loai": "hài lật kèo, tình cảm gia đình",
+  "so_tap": 12,
+  "da_lam": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
  "da_xong": [
   {
    "ten": "Một Phần Trăm Pin",
@@ -31,6 +42,7 @@
  "ngay_da_lam": [
   "2026-12-26",
   "2026-12-27",
-  "2026-12-28"
+  "2026-12-28",
+  "2026-12-29"
  ]
 }
