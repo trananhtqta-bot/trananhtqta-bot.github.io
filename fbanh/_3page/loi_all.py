@@ -495,3 +495,37 @@ BỐI CẢNH: nhà cấp bốn ở quê miền Bắc Việt Nam, mái ngói, tư
 ẢNH 6: Chiều muộn, trời tím vàng, nhìn từ trong sân ra: bố một mình đứng ở cổng sắt xanh, quay lưng lại, tay vịn cánh cổng, nhìn ra con đường làng vắng. KHÔNG có con trai.
 ẢNH 7: Tối, dưới bóng đèn vàng, bố một mình ngồi bên bàn có mâm cơm đậy lồng bàn, đeo kính lão, cúi xuống tờ lịch, tay cầm cục tẩy, vẻ buồn mà vẫn hiền. KHÔNG có con trai.
 ẢNH 8: Ban ngày, nắng ấm. Con trai đứng trước tường cầm bút đỏ viết lên cuốn lịch mới, ngoái lại cười. Bố ngồi ở ghế gỗ bên bàn trà, ngước nhìn, cười móm mém, mắt ướt. Thấy rõ cả hai gương mặt."""
+
+V["tv12"]=("C",[
+("mo","Ba con giáp này, lúc khó thì hay bị coi thường. Vậy mà sau này, ai cũng phải nể.","3 con giáp này, lúc khó thì hay bị coi thường. Vậy mà sau này ai cũng phải nể."),
+("h3","Hạng ba, tuổi Tuất. Bị chê là thật thà quá, sao mà giàu được. Vậy mà nhờ chữ tín, khách cứ tìm về.","Hạng 3, tuổi Tuất. Bị chê là thật thà quá, sao mà giàu được. Vậy mà nhờ chữ tín, khách cứ tìm về."),
+("h2","Hạng nhì, tuổi Mùi. Hiền lành, ít nói, tưởng dễ bắt nạt. Âm thầm học nghề, rồi tự mở được cửa hàng.","Hạng 2, tuổi Mùi. Hiền lành, ít nói, tưởng dễ bắt nạt. Âm thầm học nghề, rồi tự mở được cửa hàng."),
+("h1","Hạng nhất là con trâu, tuổi Sửu. Ai cười cũng mặc, cứ làm đều từng ngày. Mười năm sau, quay lại mua đất, xây nhà.","Hạng 1 là con trâu, tuổi Sửu. Ai cười cũng mặc, cứ làm đều từng ngày. 10 năm sau, quay lại mua đất, xây nhà."),
+("dan","Lúc khó mà có người vẫn tin mình, thì nhớ ơn người ấy cả đời.",None),
+("ket","Hồi khó khăn nhất, ai là người vẫn tin bạn?",None)])
+V["tv13"]=("C",[
+("mo","Đây là ba con giáp, trong lòng ghen rồi, mà miệng vẫn bảo: em có ghen đâu.","Đây là 3 con giáp trong lòng ghen rồi, mà miệng vẫn bảo: em có ghen đâu."),
+("h3","Hạng ba, tuổi Thìn. Bảo là đi đâu thì đi. Mười phút sau, đã gọi hỏi bao giờ về.","Hạng 3, tuổi Thìn. Bảo là đi đâu thì đi. 10 phút sau, đã gọi hỏi bao giờ về."),
+("h2","Hạng nhì, tuổi Tỵ. Không hỏi một câu nào. Chỉ im lặng, mà người kia tự khai hết.","Hạng 2, tuổi Tỵ. Không hỏi một câu nào. Chỉ im lặng, mà người kia tự khai hết."),
+("h1","Hạng nhất, tuổi Dần. Vẫn cười nói như thường. Nhưng tối đó rửa bát, tiếng kêu to hẳn lên.","Hạng 1, tuổi Dần. Vẫn cười nói như thường. Nhưng tối đó rửa bát, tiếng kêu to hẳn lên."),
+("dan","Ghen một chút là còn thương. Nói ra nhẹ nhàng, thì người ta mới hiểu.",None),
+("ket","Nhà bạn, ai là người hay ghen mà không chịu nhận?",None)])
+SDT="Bạn cần mua hay bán nhà hoặc đất tại Thái Bình, thì liên hệ số: không chín bảy bốn, không bảy bốn, không sáu chín."
+SDS="Bạn cần mua hay bán nhà hoặc đất tại Thái Bình thì liên hệ 0974 074 069"
+V["nd11"]=("A",[
+("mo","Đi mua nhà, ưng lắm rồi. Hỏi xem sổ đỏ, chủ nhà đưa ra một tờ phô tô.",None),
+("ket_sat","Hỏi sổ gốc đâu, chủ nhà mới nói: sổ đang nằm ở ngân hàng, anh ạ.","Hỏi sổ gốc đâu, chủ nhà mới nói: sổ đang nằm ở ngân hàng anh ạ."),
+("hoi","Nhà đang thế chấp, có mua được không? Được, nhưng ngân hàng phải đồng ý.",None),
+("so","Đáng sợ nhất, là đưa tiền thẳng cho chủ nhà, rồi chờ họ tự đi trả nợ. Lỡ họ không trả, thì sổ vẫn nằm trong két.",None),
+("lam","Cách chắc hơn: cả ba bên cùng ra ngân hàng. Ghi rõ còn nợ bao nhiêu.","Cách chắc hơn: cả 3 bên cùng ra ngân hàng, ghi rõ còn nợ bao nhiêu."),
+("lam","Tiền của mình trả thẳng vào khoản nợ. Lấy sổ ra, xoá thế chấp, rồi mới công chứng sang tên.",None),
+("dan","Nên trước khi đặt cọc, hãy xin xem sổ gốc. Đừng chỉ xem bản phô tô.",None),
+("ket",SDT,SDS)])
+V["nd12"]=("A",[
+("mo","Căn nhà đẹp, giá rẻ hơn hẳn hàng xóm. Hỏi mãi, chủ nhà mới chịu nói lý do.",None),
+("duong","Trên bản đồ quy hoạch, có một con đường, chạy qua đúng giữa phòng khách.","Trên bản đồ quy hoạch, có một con đường chạy qua đúng giữa phòng khách."),
+("hoi","Nhà nằm trong quy hoạch, có mua bán được không? Còn tuỳ, đã tới kế hoạch làm đường hay chưa.",None),
+("chua","Nếu mới là quy hoạch, chưa tới kế hoạch làm, thì vẫn được ở, và vẫn được mua bán.",None),
+("co","Còn khi đã có kế hoạch làm đường, thì thường không được xây nhà mới. Sau này còn bị thu hồi.","Còn khi đã có kế hoạch làm đường thì thường không được xây nhà mới. Sau này còn bị thu hồi."),
+("xem","Nên trước khi đặt cọc, hãy ra uỷ ban xã, hoặc văn phòng đăng ký đất đai, hỏi thông tin quy hoạch của đúng thửa đất đó.",None),
+("ket",SDT,SDS)])
