@@ -1,6 +1,6 @@
 """Gom video các page khác vào hàng đợi YouTube. [Lumy 25/12/2026]
 Dùng: python3 fbanh/_youtube/gom.py TU_NGAY DEN_NGAY bai.json [--ghi]
-bai.json: {"NDV":[{"luc":"2026-12-26T01:00:00Z","bai":"..."}], "TVV":[...], "TTT":[...], "ULV":[...]} lấy từ danh sách hẹn/đã đăng của Windsor.
+bai.json: {"NDV":[{"luc":"2026-12-26T01:00:00Z","bai":"..."}], "TVV":[...], "TTT":[...], "ULV":[...]} tạo bằng lay_bai.py (đọc máy đăng Facebook riêng).
 VTV và PTV tự đọc lich.json, lich_tiktok.json. Video đã gỡ khỏi repo vẫn lấy được qua lịch sử git (cần clone đủ lịch sử, dùng --filter=blob:none).
 Không có --ghi thì chỉ in ra để xem và sửa tiêu đề. Bảng "tieu_de" trong bai.json ({"ma":"tiêu đề"}) thắng tiêu đề tự rút."""
 import json, os, re, subprocess, sys, datetime as dt
