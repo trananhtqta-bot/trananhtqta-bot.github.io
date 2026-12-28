@@ -38,3 +38,4 @@ Phong cách đã dùng: mau_anh_mi.jpg. Mỗi ảnh tả đủ để vẽ độc
 
 ## 28/12/2026 [Lumy]
 - **TẠM DỪNG 11h và 14h Bè Gỗ (anh Trần Anh chốt chiều 28/12/2026):** việc tự chạy "Video 11h và 14h Bè Gỗ" đã tắt, page còn 4 khung 7h30, 8h, 20h, 21h30. Không tự làm hay bù bài 11h, 14h cho tới khi anh bảo làm lại. [Lumy]
+- Khung dựng khung30.py (ảnh Mi ở a30/, ảnh 1024x1536; vien() thẻ một dòng). Mẫu: bg13 (bản đồ điện thoại, dán màn hình bằng mặt nạ trắng), bg14 (lịch tháng thật dán lên tờ lịch trống, khoanh vòng). "giá mà anh" máy đọc hay lệch, dùng "ước gì"; "ừ, bận" cũng lệch. lai6.py: từ khoá không được có dấu phẩy, dấu |; không để | thừa ở cuối.
