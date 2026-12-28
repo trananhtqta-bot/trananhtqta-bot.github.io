@@ -4,7 +4,7 @@ Anh chỉ muốn MỘT phiên báo cáo tất cả. Phiên đó được gọi l
 ## Kiểm
 1. Ở gốc repo: python3 fbanh/_facebook/hen.py --xem 1592493080604476 (timeout 600 giây, một lần là mới hết mọi page), git pull --rebase; đọc trang_thai.json (loi, khoa), da_len.json, lich.json. Khung mỗi ngày:
  - Phim 1592493080604476: 8h, 14h, 20h, 21h. Trân Trân 558854310879803: 9h, 15h, 20h, 21h. Mình Là Ci 279454648582413: 8h, 11h, 14h, 20h.
- - Bè Gỗ 478796995655051: 7h30, 8h, 11h, 14h, 20h, 21h30 (8h, 20h có thể đang chờ ảnh của anh).
+ - Bè Gỗ 478796995655051: 7h30, 8h, 20h, 21h30 (anh bỏ khung 11h, 14h chiều 28/12/2026; riêng 28 và 29/12 còn bài 11h, 14h đã hẹn từ trước; 8h, 20h có thể đang chờ ảnh của anh).
  - Tử Vi 1422997534235423: 8h, 9h, 20h. Nhà Đất 899162226820907: 8h, 20h. Vô Tri 1508935662735415: 8h45, 15h, 19h45, 21h30.
  - Tam Toà Thánh Mẫu 1469021842959462: 17h. Chúa Mẫu Phương Nam 1443278228869227: 17h30 (hết 12/01/2027 thì bỏ qua).
  Đúng giờ là lệch dưới 5 phút; video dài khác 0; không khung nào hai bài.
