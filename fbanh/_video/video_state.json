@@ -625,6 +625,36 @@
    "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261228-r14-u9e2jc.mp4",
    "post_id": "1827920511596556",
    "buffer_id": "6b30c98108ffecf39ed5fb6a"
+  },
+  {
+   "ngay": "2026-12-29",
+   "buoi": "11h",
+   "kieu": 0,
+   "anh": [
+    "fbanh/kho/bego_video/75e248ac2b.jpg",
+    "fbanh/kho/bego_video/151b7153ac.jpg",
+    "fbanh/kho/bego_video/10720440bd.jpg"
+   ],
+   "cta": 0,
+   "chu_de": "Hỏi ý kiến cả nhà mà trong lòng đã chọn sẵn",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261229-r11-m3x8qk.mp4",
+   "post_id": "1735082428007642",
+   "buffer_id": "6b321d521ba997d51635178f"
+  },
+  {
+   "ngay": "2026-12-29",
+   "buoi": "14h",
+   "kieu": 1,
+   "anh": [
+    "fbanh/kho/bego_video/245a3218fc.jpg",
+    "fbanh/kho/bego/46cd1898ab.jpg",
+    "fbanh/kho/bego/1b7a6be0ac.jpg"
+   ],
+   "cta": 1,
+   "chu_de": "Đồ đẹp để dành cho khách, nhà mình dùng đồ sứt",
+   "video_url": "https://thaibinh.shop/fbanh/2026-12/BGV-20261229-r14-z7f4wa.mp4",
+   "post_id": "41022388664076012",
+   "buffer_id": "6b321d5371989f398806f18b"
   }
  ],
  "chu_de_da_dung": [
@@ -645,7 +675,9 @@
   "Việc nhỏ mười phút mà để mai mãi cả tháng",
   "Chê thì nói ngay, khen thì để trong bụng",
   "Sai một lỗi nhỏ ở chỗ làm rồi tự trách mình cả ngày",
-  "Nghe chuyện người khác rồi kể lại, chưa biết đúng sai"
+  "Nghe chuyện người khác rồi kể lại, chưa biết đúng sai",
+  "Hỏi ý kiến cả nhà mà trong lòng đã chọn sẵn",
+  "Đồ đẹp để dành cho khách, nhà mình dùng đồ sứt"
  ],
- "cta_gan_nhat": 3
+ "cta_gan_nhat": 1
 }
