@@ -599,5 +599,32 @@
   "link": "https://youtu.be/4uzTSLr73jM",
   "che_do": "public",
   "len_luc": ""
+ },
+ "phim-thue-bo-mot-ngay-01": {
+  "id": "6FSS7mLWvb0",
+  "link": "https://youtu.be/6FSS7mLWvb0",
+  "che_do": "private",
+  "len_luc": "2026-12-29T01:00:00Z"
+ },
+ "phim-thue-bo-mot-ngay-02": {
+  "id": "2ZlspAq9Xbo",
+  "link": "https://youtu.be/2ZlspAq9Xbo",
+  "che_do": "private",
+  "len_luc": "2026-12-29T07:00:00Z",
+  "danh_sach": "PLFX9RYqL4ySc"
+ },
+ "phim-thue-bo-mot-ngay-03": {
+  "id": "fA-nA_WS3-g",
+  "link": "https://youtu.be/fA-nA_WS3-g",
+  "che_do": "private",
+  "len_luc": "2026-12-29T13:00:00Z",
+  "danh_sach": "PLFX9RYqL4ySc"
+ },
+ "phim-thue-bo-mot-ngay-04": {
+  "id": "8cN7c4aPmlM",
+  "link": "https://youtu.be/8cN7c4aPmlM",
+  "che_do": "private",
+  "len_luc": "2026-12-29T14:00:00Z",
+  "danh_sach": "PLFX9RYqL4ySc"
  }
 }

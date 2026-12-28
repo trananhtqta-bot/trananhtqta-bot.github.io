@@ -1,5 +1,14 @@
 [
  {
+  "id": "8cN7c4aPmlM",
+  "kenh": "phim",
+  "ten": "Thuê Bố Một Ngày - Tập 4: Bố thuê bị bắt quả tang giữa chợ",
+  "tom": "Đại gia ngành giày hoá ra ngồi khâu dép ở cổng chợ. Bà Phượng huỷ cưới, cho tới khi ông bỏ kính ra và hỏi đúng một câu.",
+  "bia": "bia/8cN7c4aPmlM.jpg",
+  "luc": "2026-12-29T14:00:00Z",
+  "giay": 0
+ },
+ {
   "id": "ZR4FabkcRII",
   "kenh": "be_go",
   "ten": "Họp lớp bằng xe thuê | Bạn đang gồng lên cho ai xem?",
@@ -9,6 +18,24 @@
   "giay": 53
  },
  {
+  "id": "fA-nA_WS3-g",
+  "kenh": "phim",
+  "ten": "Thuê Bố Một Ngày - Tập 3: Khách lần đầu đến, mà thuộc nhà như nhà mình",
+  "tom": "Cầu dao nhảy, cả nhà tối om. Ông khách lần đầu đến chơi, lại đi thẳng tới sau cái tủ bạc.",
+  "bia": "bia/fA-nA_WS3-g.jpg",
+  "luc": "2026-12-29T13:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "2ZlspAq9Xbo",
+  "kenh": "phim",
+  "ten": "Thuê Bố Một Ngày - Tập 2: Thuê phải ông bố không biết nói dối",
+  "tom": "Bố thuê ra mắt nhà trai bằng bộ vest mượn của ông hàng phở. Ông không nói sai câu nào, mà cả nhà lại tưởng gặp đại gia.",
+  "bia": "bia/2ZlspAq9Xbo.jpg",
+  "luc": "2026-12-29T07:00:00Z",
+  "giay": 0
+ },
+ {
   "id": "MUtit02cFpI",
   "kenh": "be_go",
   "ten": "40 bước lúc 2 giờ đêm | Mẹ ở nhà có làm gì đâu?",
@@ -16,6 +43,15 @@
   "bia": "bia/MUtit02cFpI.jpg",
   "luc": "2026-12-29T01:00:00Z",
   "giay": 53
+ },
+ {
+  "id": "6FSS7mLWvb0",
+  "kenh": "phim",
+  "ten": "Thuê Bố Một Ngày - Tập 1: Cháu muốn thuê một ông bố, một ngày",
+  "tom": "Không có bố thì khỏi cưới. Ngân đành cầm năm trăm nghìn ra quán trà đá, tuyển gấp một ông bố.",
+  "bia": "bia/6FSS7mLWvb0.jpg",
+  "luc": "2026-12-29T01:00:00Z",
+  "giay": 87
  },
  {
   "id": "GQv4qRRdvrY",
@@ -144,15 +180,6 @@
   "giay": 50
  },
  {
-  "id": "NsDS-joqr8U",
-  "kenh": "tong_hop",
-  "ten": "Giải đua vô tri: cuộc đua của những đứa không có chân, bạn chọn đứa nào?",
-  "tom": "Cuộc đua của những đứa không có chân. Chọn một đứa đi. 🏁",
-  "bia": "bia/NsDS-joqr8U.jpg",
-  "luc": "2026-12-28T01:45:00Z",
-  "giay": 36
- },
- {
   "id": "VttFYvg35vc",
   "kenh": "phim",
   "ten": "Giỗ Tôi, Tôi Về - Tập 9: Đốt hộp ra, bên trong toàn bánh cáy",
@@ -196,6 +223,15 @@
   "bia": "bia/B8DY6nR8lhQ.jpg",
   "luc": "2026-12-28T01:00:00Z",
   "giay": 76
+ },
+ {
+  "id": "NsDS-joqr8U",
+  "kenh": "tong_hop",
+  "ten": "Giải đua vô tri: cuộc đua của những đứa không có chân, bạn chọn đứa nào?",
+  "tom": "Cuộc đua của những đứa không có chân. Chọn một đứa đi. 🏁",
+  "bia": "bia/NsDS-joqr8U.jpg",
+  "luc": "2026-12-28T01:00:00Z",
+  "giay": 36
  },
  {
   "id": "_s2MMjbHq_0",
