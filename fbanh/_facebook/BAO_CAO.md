@@ -29,3 +29,6 @@ Anh chỉ muốn MỘT phiên báo cáo tất cả. Phiên đó được gọi l
 - Đạo Mẫu tự dừng sau 12/01/2027, chờ anh quyết có chạy tiếp không.
 - Bè Gỗ: anh bỏ khung 11h, 14h; việc đó để tắt. Hai việc "Tổng kết đăng bài mỗi tối" và "Chuyển page sang máy đăng Facebook riêng" cũng để TẮT, không bật, không xoá.
 - Lịch gắn phiên cũ, xoá sau khi phiên mới đặt đủ: Kiểm chiều trig_01PdYXGYKnifPxPpHq23rP7m, Kiểm sáng trig_01QUPV9tx1xTSoyiib3aswNF, Báo cáo tối trig_018wtL92rYQnGXbhYkZdRpEv, Kiểm TikTok phim trig_01PMR6kcjciMLdH9U8smetzz.
+
+## Tạm thời đến hết 01/01/2027 [Lumy, 28/12/2026]
+Anh cho Lu2 (Duet) làm video các page tới hết thứ Sáu 01/01; chỉ còn Bè Gỗ 8h, 20h là Lumy dựng (ảnh Mi vẽ). Đã tạm dừng các việc tự chạy: Thẻ Soi Tâm, Phim, Trân Trân, Tâm linh; Tử Vi và Nhà đất chỉ chạy nốt tối 28/12. Các việc này không chạy là đúng, không phải lỗi. Video Lu2 nộp ở Drive thư mục NOP_VIDEO_LU2 (id 1Z-wS9QibU05hvO5QLIuioNifeubPL1Gn), Lumy lấy về hẹn đăng. Ngày mai khung nào vẫn trống thì báo anh, và xem Lu2 đã nộp video đó chưa. TikTok Thẻ Soi Tâm 30/12 7h45, 21h45 chưa hẹn vì Buffer đủ 10 bài chờ.
