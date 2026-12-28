@@ -44,3 +44,6 @@ Mỗi ngày đổi màu nền, cách bày chữ, nhịp cắt.
 - Bài viết: 2 đến 4 câu gắn chuyện, một câu hỏi, một dòng ý "cùng Bè Gỗ và mọi người đi cùng nhau tu soi tâm sửa mình" (mỗi bài một cách nói, không bịa số người), một câu mời nhắn tin nhẹ nhàng, #BeGoTrenSong #TheSoiTam #SoiTamSuaMinh và 1 đến 2 hashtag. Không xin bình luận, tag, chia sẻ.
 - Dọn mp4: khi bài đã trong lịch page, đã lên Buffer và mã đã có trong fbanh/_youtube/da_dang.json.
 - Không đụng khung 8h, 11h, 14h, 20h của việc khác.
+- Số liệu (từ 28/12/2026): Windsor khoá get_data vì hết dùng thử. Lấy lượt xem page ở fbanh/_facebook/da_len.json (khoá 478796995655051), TikTok ở Buffer list_posts includeMetrics. Hẹn page: thử Windsor trước, Windsor báo lỗi thì xem lịch, chắc khung còn trống rồi hẹn bằng fbanh/_facebook/hen.py, không hẹn cả hai nơi.
+- mp4: gỡ của ngày hôm trước, giữ của ngày mai tới lần chạy sau (phòng phải hẹn lại).
+- sang.py: đồ nghề nền sáng (nen, sun, tx, vong) và tim() tìm giờ của một chữ.

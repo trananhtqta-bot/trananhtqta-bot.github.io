@@ -3,7 +3,7 @@ import re,json,difflib,sys,numpy as np,soundfile as sf
 from vieneu import Vieneu
 from faster_whisper import WhisperModel
 tts=Vieneu();sr=tts.sample_rate;W=WhisperModel('small',device='cpu',compute_type='int8',cpu_threads=2)
-S={'48':'bốn mươi tám','1':'một','6':'sáu','7':'bảy','9':'chín'}
+S={'48':'bốn mươi tám','5':'năm','1':'một','6':'sáu','7':'bảy','9':'chín'}
 chu=lambda s:' '.join(S.get(x,x) for x in re.findall(r'\w+',s.lower())).split()
 for a in sys.argv[1:]:
   v,i=a.split(':');i=int(i);l=[x.strip() for x in open(v+'.txt') if x.strip()][i];best=None
