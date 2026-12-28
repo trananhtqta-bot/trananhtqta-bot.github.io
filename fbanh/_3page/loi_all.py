@@ -436,3 +436,62 @@ V["nd10"]=("A",[
 ("lam","Nên công chứng xong, nộp hồ sơ sang tên ngay trong tuần.",None),
 ("nhan","Nhận sổ về, soát lại ba thứ: tên mình, số thửa, và diện tích.","Nhận sổ về, soát lại 3 thứ: tên mình, số thửa và diện tích."),
 CTA_ND])
+
+# ---- 30/12/2026: 8h máy chỉ đường, 20h tờ lịch của bố [Lumy] ----
+V["bg13"]=("A",[
+("mo","Vợ chỉ nhầm một ngã rẽ. Anh gắt lên: có mỗi cái đường, mà cũng chỉ sai!",None),
+("gan","Anh cầm lấy điện thoại, gắn lên đầu xe. Thôi, để máy nó chỉ.",None),
+("im","Chị ngồi sau, không nói gì nữa.",None),
+("sai1","Được một đoạn, chính anh rẽ nhầm. Máy nói: đang tìm lại đường.",None),
+("sai2","Rồi anh nhầm lần thứ hai. Máy vẫn nói, giọng y như cũ: đang tìm lại đường.",None),
+("sai3","Đến lần thứ ba, anh tự thấy ngượng. Vậy mà máy, vẫn không trách một câu.",None),
+("vo","Sau lưng anh, chị nói nhỏ: giá mà anh, cũng nói với em như thế.",None),
+("dung","Anh dừng xe bên đường, lặng người. Cùng là rẽ nhầm, sao mình nỡ gắt với vợ?",None),
+("dua","Anh đưa lại điện thoại cho chị. Em chỉ đi, nhầm thì mình cùng quay lại.",None),
+("ket","Hôm nay, người nhà lỡ sai, bạn sẽ mắng, hay cùng tìm lại đường?",None),
+])
+V["bg14"]=("A",[
+("mo","Cả một năm, trên cuốn lịch của bố, chỉ có bốn ngày được khoanh đỏ.","Cả một năm, trên cuốn lịch của bố, chỉ có 4 ngày được khoanh đỏ."),
+("doan","Cuối năm về quê thay lịch, anh mới thấy. Anh đoán, chắc là ngày giỗ.",None),
+("nhan","Nhìn kỹ, anh sững người. Đó là bốn ngày, anh về thăm bố.","Nhìn kỹ, anh sững người. Đó là 4 ngày, anh về thăm bố."),
+("chi","Rồi anh thấy những vòng bút chì, mờ mờ, đã bị tẩy đi.",None),
+("hua","Đó là những lần anh gọi về, bảo: tuần này con về. Rồi lại thôi.",None),
+("cong","Lần nào khoanh xong, bố cũng ra cổng ngóng. Chiều muộn, bố vào nhà, lấy cục tẩy.",None),
+("trach","Bố chưa trách anh một câu nào. Bố chỉ bảo: ừ, bận thì thôi con.",None),
+("moi","Anh mở cuốn lịch mới, cầm bút đỏ, khoanh sẵn mỗi tháng một ngày.",None),
+("ket","Năm vừa rồi, trên cuốn lịch của bố mẹ bạn, có mấy ngày được khoanh đỏ?",None),
+])
+_CHUNG="""Vẽ 8 ảnh cho video "%s". MỖI ẢNH VẼ RIÊNG thành một file, KHÔNG ghép lưới, KHÔNG chia khung. Vẽ lần lượt từ ảnh 1 đến ảnh 8, xong ảnh này tự vẽ tiếp ảnh sau, không cần hỏi lại.
+
+PHONG CÁCH CHUNG (mọi ảnh giống nhau): ảnh DỌC 9:16. Tranh màu nước vẽ tay trên giấy, chi tiết, ấm, có không khí điện ảnh, ánh nắng hoặc ánh đèn vàng. Cảnh vẽ nằm ở 2/3 phía trên, phía dưới loang dần thành nền giấy be #F8E8CE TRỐNG hoàn toàn (chừa 1/3 dưới để đặt chữ). Người Việt Nam, gương mặt Á Đông, quần áo đời thường kín đáo, nhà cửa đồ đạc Việt Nam. Không chữ, không số, không logo, không khung viền. %s Bàn tay đúng năm ngón. Mỗi ảnh CHỈ có những người được nhắc tới trong ảnh đó, không thêm ai khác.
+
+"""
+LENH["bg13"]=_CHUNG%("Máy chỉ đường không biết mắng","Màn hình điện thoại để sáng trắng TRỐNG.")+"""NHÂN VẬT (giữ y hệt ở mọi ảnh):
+CHỒNG: khoảng 38 tuổi, mặt vuông, da ngăm, áo khoác gió màu nâu đất, quần dài xanh đen, đội mũ bảo hiểm nửa đầu màu trắng trơn.
+VỢ: khoảng 35 tuổi, mặt trái xoan, tóc đen dài buộc thấp, áo khoác màu hồng đất, khăn len màu kem, quần dài đen, đội mũ bảo hiểm nửa đầu màu xanh ngọc trơn.
+XE: xe máy tay ga màu xanh dương đậm, không nhãn hiệu, biển số trắng trống. Giữa tay lái có giá kẹp điện thoại.
+ĐIỆN THOẠI: màu đen, màn hình lớn.
+BỐI CẢNH: đường làng miền Bắc Việt Nam một ngày nắng nhẹ mùa đông, ruộng rau, hàng cau, tường gạch cũ, nhiều ngã ba nhỏ.
+
+ẢNH 1: Ở một ngã ba đường làng, xe đang dừng. Chồng ngồi trước ngoái đầu lại, cau mày, đang gắt. Vợ ngồi sau cầm điện thoại, vai co lại, mặt bối rối. Thấy rõ cả hai gương mặt.
+ẢNH 2: Cận cảnh nhìn từ chỗ người lái xuống tay lái xe: hai bàn tay chồng đang kẹp điện thoại vào giá. Màn hình điện thoại dựng đứng, thật to, nhìn thẳng chính diện, sáng trắng TRỐNG, nằm giữa cảnh. Không thấy mặt ai.
+ẢNH 3: Cận nửa người vợ ngồi sau xe, quay mặt nhìn ra cánh đồng, buồn, im lặng, hai tay để trên đùi mình. Phía trước chỉ thấy một phần lưng áo nâu của chồng.
+ẢNH 4: Nhìn từ trên cao, xe chở hai vợ chồng chạy lạc vào một ngõ cụt, trước mặt là bức tường gạch và đống rơm, một con gà chạy tránh. Chồng chống chân, ngơ ngác.
+ẢNH 5: Cảnh khác: xe dừng bên bờ ao cuối đường, trước mặt là mặt nước và đàn vịt. Chồng một tay gãi mũ bảo hiểm, cười gượng, ngượng ngùng, mắt nhìn xuống điện thoại trên tay lái. Vợ ngồi sau nhìn anh.
+ẢNH 6: Cận mặt vợ ngồi sau xe, hơi nghiêng đầu nói nhỏ về phía trước, nụ cười buồn, mắt hơi ướt. Nắng chiều chiếu lên má. Phía trước mờ là vai áo nâu của chồng.
+ẢNH 7: Xe dựng bên đường làng dưới bóng cây. Chồng đã xuống xe, đứng đối diện vợ, hai tay đưa điện thoại cho vợ, vẻ hối lỗi, dịu dàng. Vợ ngạc nhiên, đưa tay nhận. Thấy rõ cả hai gương mặt.
+ẢNH 8: Nhìn từ phía sau, xe chạy chậm trên con đường làng giữa cánh đồng nắng vàng chiều. Vợ một tay cầm điện thoại, một tay chỉ về phía trước, chồng nghiêng đầu nghe, cả hai cười vui."""
+LENH["bg14"]=_CHUNG%("Bốn ngày khoanh đỏ","Tờ lịch chỉ có các ô kẻ mờ TRỐNG, không chữ, không số, không vòng khoanh.")+"""NHÂN VẬT (giữ y hệt ở mọi ảnh):
+BỐ: khoảng 72 tuổi, gầy, tóc bạc cắt ngắn, mặt nhiều nếp nhăn, hiền, áo len cổ tim màu xanh rêu mặc ngoài sơ mi trắng cũ, quần vải nâu, đi dép.
+CON TRAI: khoảng 40 tuổi, tóc đen ngắn, mặt dài, đeo kính gọng đen mảnh, áo khoác màu xám than, áo len cổ tròn màu be.
+CUỐN LỊCH: lịch treo tường loại tờ tháng, khổ to, giấy trắng ngà, treo bằng đinh trên tường vôi vàng.
+BỐI CẢNH: nhà cấp bốn ở quê miền Bắc Việt Nam, mái ngói, tường vôi vàng, bàn ghế gỗ cũ, ấm chén trà, sân gạch, cổng sắt sơn xanh, giàn trầu.
+
+ẢNH 1: Nhìn thẳng chính diện vào tường: cuốn lịch treo tường thật to nằm giữa cảnh, tờ lịch có các ô kẻ mờ TRỐNG. Bên cạnh có một cây bút đỏ buộc dây treo ở đinh. Nắng cửa sổ hắt xiên lên tường. Không có người.
+ẢNH 2: Con trai đứng trước tường, hai tay gỡ cuốn lịch cũ xuống, mắt nhìn vào tờ lịch, tò mò. KHÔNG có bố.
+ẢNH 3: Cận mặt con trai sau cặp kính, sững người, mắt đỏ dần, ánh nắng cửa sổ chiếu một bên mặt. KHÔNG có bố.
+ẢNH 4: Cận cảnh nhìn thẳng từ trên xuống: một tờ lịch trải phẳng trên mặt bàn gỗ, các ô kẻ mờ TRỐNG, chiếm gần hết cảnh, một ngón tay của con trai đang chạm nhẹ lên tờ giấy ở mép dưới. Không thấy mặt.
+ẢNH 5: Buổi sáng, bố một mình đứng trước tường, tay cầm bút chì giơ lên cuốn lịch, miệng mỉm cười, mắt sáng, tay kia cầm điện thoại nút bấm cũ. KHÔNG có con trai.
+ẢNH 6: Chiều muộn, trời tím vàng, nhìn từ trong sân ra: bố một mình đứng ở cổng sắt xanh, quay lưng lại, tay vịn cánh cổng, nhìn ra con đường làng vắng. KHÔNG có con trai.
+ẢNH 7: Tối, dưới bóng đèn vàng, bố một mình ngồi bên bàn có mâm cơm đậy lồng bàn, đeo kính lão, cúi xuống tờ lịch, tay cầm cục tẩy, vẻ buồn mà vẫn hiền. KHÔNG có con trai.
+ẢNH 8: Ban ngày, nắng ấm. Con trai đứng trước tường cầm bút đỏ viết lên cuốn lịch mới, ngoái lại cười. Bố ngồi ở ghế gỗ bên bàn trà, ngước nhìn, cười móm mém, mắt ướt. Thấy rõ cả hai gương mặt."""
