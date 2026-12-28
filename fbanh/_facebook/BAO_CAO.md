@@ -21,3 +21,11 @@ Anh chỉ muốn MỘT phiên báo cáo tất cả. Phiên đó được gọi l
 - Không đọc được thì nói chưa kiểm được, không đoán. Tin nào cũng kèm PushNotification.
 - Khung thiếu mà video có sẵn trong repo và chắc khung trống: được hẹn lại bằng hen.py. Không làm video mới, không xoá, không sửa bài.
 - Không đụng page 451392141396323, 417206038152710, 1694849154137203; không ghi mã bí mật.
+
+## Bàn giao 28/12/2026 (phiên cũ session_01393CDPdNxeSrjj5qWu3j8Z sang chat mới anh tự mở)
+- Mọi page đã hẹn bằng máy riêng từ 28/12. Video ĐẦU TIÊN qua máy riêng lên thật: phim 8h ngày 29/12, lượt sáng 29/12 phải báo anh lên hay chưa.
+- TikTok phim: 21h20 tối 28/12 kiểm tập 11 (20h04) và 12 (21h04) trong fbanh/_phim/tiktok_phim.json; tập nào không lên thì báo anh, không tự đăng lại. Windsor gói Free có thể dừng, Buffer đã đầy 3/3 kênh. Đã nêu 3 cách: anh đăng tay (em nghiêng về cách này), nhường một kênh Buffer, mua thêm chỗ. Anh CHƯA chọn.
+- Page phim: tập 7 và 8 Giỗ Tôi (20h, 21h ngày 27/12) ghi 0 lượt xem, chưa rõ do số liệu chậm hay Facebook không phát. Kiểm lại.
+- Đạo Mẫu tự dừng sau 12/01/2027, chờ anh quyết có chạy tiếp không.
+- Bè Gỗ: anh bỏ khung 11h, 14h; việc đó để tắt. Hai việc "Tổng kết đăng bài mỗi tối" và "Chuyển page sang máy đăng Facebook riêng" cũng để TẮT, không bật, không xoá.
+- Lịch gắn phiên cũ, xoá sau khi phiên mới đặt đủ: Kiểm chiều trig_01PdYXGYKnifPxPpHq23rP7m, Kiểm sáng trig_01QUPV9tx1xTSoyiib3aswNF, Báo cáo tối trig_018wtL92rYQnGXbhYkZdRpEv, Kiểm TikTok phim trig_01PMR6kcjciMLdH9U8smetzz.
