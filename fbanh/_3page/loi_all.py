@@ -445,7 +445,7 @@ V["bg13"]=("A",[
 ("sai1","Được một đoạn, chính anh rẽ nhầm. Máy nói: đang tìm lại đường.",None),
 ("sai2","Rồi anh nhầm lần thứ hai. Máy vẫn nói, giọng y như cũ: đang tìm lại đường.",None),
 ("sai3","Đến lần thứ ba, anh tự thấy ngượng. Vậy mà máy, vẫn không trách một câu.",None),
-("vo","Sau lưng anh, chị nói nhỏ: giá mà anh, cũng nói với em như thế.",None),
+("vo","Sau lưng anh, chị nói nhỏ: ước gì, anh cũng nói với em như thế.",None),
 ("dung","Anh dừng xe bên đường, lặng người. Cùng là rẽ nhầm, sao mình nỡ gắt với vợ?",None),
 ("dua","Anh đưa lại điện thoại cho chị. Em chỉ đi, nhầm thì mình cùng quay lại.",None),
 ("ket","Hôm nay, người nhà lỡ sai, bạn sẽ mắng, hay cùng tìm lại đường?",None),
@@ -457,7 +457,7 @@ V["bg14"]=("A",[
 ("chi","Rồi anh thấy những vòng bút chì, mờ mờ, đã bị tẩy đi.",None),
 ("hua","Đó là những lần anh gọi về, bảo: tuần này con về. Rồi lại thôi.",None),
 ("cong","Lần nào khoanh xong, bố cũng ra cổng ngóng. Chiều muộn, bố vào nhà, lấy cục tẩy.",None),
-("trach","Bố chưa trách anh một câu nào. Bố chỉ bảo: ừ, bận thì thôi con.",None),
+("trach","Bố chưa trách anh một câu nào. Bố chỉ bảo: bận thì thôi con.",None),
 ("moi","Anh mở cuốn lịch mới, cầm bút đỏ, khoanh sẵn mỗi tháng một ngày.",None),
 ("ket","Năm vừa rồi, trên cuốn lịch của bố mẹ bạn, có mấy ngày được khoanh đỏ?",None),
 ])
