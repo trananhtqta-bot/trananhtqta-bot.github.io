@@ -7,10 +7,10 @@
 3. 19h tối trước ngày đăng mà chưa có ảnh: tự vẽ bằng code và kho hình cho khỏi trống bài, báo anh một câu.
 
 ## Kiểu ăn khách
-45 đến 60 giây, 8 đến 9 câu, giọng anh mẫu A. Camera an ninh, camera hành trình, màn hình điện thoại, bảng tỉ số... có đồng hồ chạy; vào thẳng cảnh nhà ai cũng gặp ngay giây đầu; giữa có cú lật; kết bằng một câu hỏi soi lại mình. Hai video cùng ngày khác bối cảnh, khác không khí; không lặp giao diện 10 ngày gần nhất. Dạy bằng chuyện, không giảng. Bám Phật pháp nguyên thủy, không nhắc tên kinh nếu chưa tra nguồn, không vẽ thầy Thích Nhất Hạnh, không gán lời. Đề tài đã làm: state.json mục be_go; cũng tránh trùng video chữ 11h, 14h (fbanh/_video/video_state.json).
+DÀI HƠN 1 PHÚT: 65 đến 90 giây (anh chốt chiều 28/12/2026, bắt đầu từ video 31/12), 12 đến 15 câu, khoảng 185 đến 240 chữ, giọng anh mẫu A. Camera an ninh, camera hành trình, màn hình điện thoại, bảng tỉ số... có đồng hồ chạy; vào thẳng cảnh nhà ai cũng gặp ngay giây đầu; giữa có cú lật; kết bằng một câu hỏi soi lại mình. Hai video cùng ngày khác bối cảnh, khác không khí; không lặp giao diện 10 ngày gần nhất. Dạy bằng chuyện, không giảng. Bám Phật pháp nguyên thủy, không nhắc tên kinh nếu chưa tra nguồn, không vẽ thầy Thích Nhất Hạnh, không gán lời. Đề tài đã làm: state.json mục be_go; cũng tránh trùng video chữ 11h, 14h (fbanh/_video/video_state.json).
 Lời mẫu: V["bg5"], V["bg6"] trong loi_all.py. Mã mẫu: bg5.py, bg6.py (cần ảnh của Mi, để đọc cách viết). Chữ chạy theo lời đặt ở y khoảng 1640, trên phần giấy trống dưới ảnh.
 
-## Mẫu lệnh gửi Mi (mỗi video một khối, 6 đến 9 ảnh)
+## Mẫu lệnh gửi Mi (mỗi video một khối, 9 đến 11 ảnh)
 ```
 Vẽ [N] ảnh cho video "[tên]". MỖI ẢNH VẼ RIÊNG thành một file, KHÔNG ghép lưới, KHÔNG chia khung. Vẽ lần lượt từ ảnh 1 đến ảnh [N], xong ảnh này tự vẽ tiếp ảnh sau, không cần hỏi lại.
 
@@ -39,3 +39,4 @@ Phong cách đã dùng: mau_anh_mi.jpg. Mỗi ảnh tả đủ để vẽ độc
 ## 28/12/2026 [Lumy]
 - **TẠM DỪNG 11h và 14h Bè Gỗ (anh Trần Anh chốt chiều 28/12/2026):** việc tự chạy "Video 11h và 14h Bè Gỗ" đã tắt, page còn 4 khung 7h30, 8h, 20h, 21h30. Không tự làm hay bù bài 11h, 14h cho tới khi anh bảo làm lại. [Lumy]
 - Khung dựng khung30.py (ảnh Mi ở a30/, ảnh 1024x1536; vien() thẻ một dòng). Mẫu: bg13 (bản đồ điện thoại, dán màn hình bằng mặt nạ trắng), bg14 (lịch tháng thật dán lên tờ lịch trống, khoanh vòng). "giá mà anh" máy đọc hay lệch, dùng "ước gì"; "ừ, bận" cũng lệch. lai6.py: từ khoá không được có dấu phẩy, dấu |; không để | thừa ở cuối.
+- Video dài hơn 1 phút: thêm tình tiết và một nhịp lật nữa, không kéo dài bằng câu giảng; vẫn vào thẳng chuyện ở giây đầu, mỗi cảnh không quá 6 giây. Đọc giọng xong đo tổng thời lượng, chưa quá 62 giây thì viết thêm câu. Xuất ra thường nặng hơn 22MB: nén lại (ffmpeg -c:v libx264 -b:v 1700k -maxrate 2200k -bufsize 4400k -c:a copy) rồi nhìn lại hình trước khi đẩy.
