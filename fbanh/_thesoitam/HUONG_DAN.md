@@ -2,7 +2,7 @@
 Anh Trần Anh giao 15h47 ngày 26/12/2026: anh cung cấp ảnh, Lumy tự thiết kế; mỗi ngày 2 bài, 7h30 sáng và 21h30 tối, dùng để tự kiếm khách khi chưa có tiền chạy quảng cáo. Mẫu anh ưng: 3 video đầu (s1.py, s2.py, s3.py).
 
 ## Mục tiêu
-Người lạ dừng lại trong 3 giây đầu, xem hết, rồi nhắn tin hỏi bộ thẻ. Sản phẩm hiện trong khoảng 5 giây đầu. 25 đến 50 giây, không quá 60.
+Người lạ dừng lại trong 3 giây đầu, xem hết, rồi nhắn tin hỏi bộ thẻ. Sản phẩm hiện trong khoảng 5 giây đầu. DÀI HƠN 1 PHÚT: 65 đến 90 giây (anh chốt 28/12/2026); thêm tình tiết và câu hỏi, không kéo dài bằng lời mời mua. File quá 22MB thì nén lại (ffmpeg -c:v libx264 -b:v 1700k -maxrate 2200k -bufsize 4400k -c:a copy) rồi nhìn lại hình.
 
 ## Sự thật được nói (không nói quá)
 48 lá câu hỏi, hộp, tờ hướng dẫn, bảng 60 ô ở nắp hộp; 148.000đ (60 tối, chưa tới 2.500đ một tối). KHÔNG bịa: số người mua, lời khen của khách, giảm giá, quà tặng, số lượng còn lại, phí ship, thời gian giao. Không hứa chữa lành, chữa bệnh, đổi vận. Không hù doạ, không xưng thầy, không mê tín. Không nói thẳng người xem đang có bệnh hay khổ. Câu hỏi trên thẻ lấy đúng từng chữ trong the_soi_tam_48.json (thẻ đã in, không sửa); lệch với chữ trên ảnh thẻ thật thì theo ảnh.
