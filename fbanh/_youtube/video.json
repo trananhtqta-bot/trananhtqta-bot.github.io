@@ -1,12 +1,30 @@
 [
  {
+  "id": "vWLdjZ7via4",
+  "kenh": "be_go",
+  "ten": "4 ngày khoanh đỏ trên cuốn lịch của bố | Về thăm cha mẹ",
+  "tom": "Cả năm, trên cuốn lịch của bố chỉ có 4 ngày khoanh đỏ. Con trai đoán là ngày giỗ, cho tới khi nhìn kỹ lại.",
+  "bia": "bia/vWLdjZ7via4.jpg",
+  "luc": "2026-12-30T13:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "c-j-7xV75nY",
+  "kenh": "be_go",
+  "ten": "Cái máy không biết mắng | Vợ chồng và một lần rẽ nhầm",
+  "tom": "Vợ chỉ nhầm một ngã rẽ, anh gắt lên. Rồi chính anh rẽ nhầm ba lần, mà cái máy chỉ đường vẫn không trách một câu.",
+  "bia": "bia/c-j-7xV75nY.jpg",
+  "luc": "2026-12-30T01:00:00Z",
+  "giay": 0
+ },
+ {
   "id": "DgRlEhM67ys",
   "kenh": "be_go",
   "ten": "48 câu hỏi, câu nào khó trả lời nhất?",
   "tom": "Có câu đọc xong mình gật đầu liền. Và có một câu, đọc xong chỉ muốn úp lại.",
   "bia": "bia/DgRlEhM67ys.jpg",
   "luc": "2026-12-29T14:30:00Z",
-  "giay": 0
+  "giay": 38
  },
  {
   "id": "8cN7c4aPmlM",
@@ -69,7 +87,7 @@
   "tom": "Có khi chuyện nhỏ quá, qua một đêm là mình quên mất. Chỉ có người bị mình gắt là vẫn còn nhớ.",
   "bia": "bia/nD4pAGTms2s.jpg",
   "luc": "2026-12-29T00:30:00Z",
-  "giay": 0
+  "giay": 40
  },
  {
   "id": "GQv4qRRdvrY",
@@ -153,6 +171,15 @@
   "giay": 33
  },
  {
+  "id": "SNoBRTo7xZ8",
+  "kenh": "phim",
+  "ten": "Giỗ Tôi, Tôi Về - Tập 10: Đêm ấy, chính em là người đã mách",
+  "tom": "Bảy năm Lụa chăm con cho chị, không phải vì tốt, mà vì một câu lỡ miệng trong đêm bão. Ổ khoá bật mở, trong hộp có một cuộn băng.",
+  "bia": "bia/SNoBRTo7xZ8.jpg",
+  "luc": "2026-12-28T07:00:08Z",
+  "giay": 96
+ },
+ {
   "id": "6o-s8kX_Nz0",
   "kenh": "tong_hop",
   "ten": "Ngô Tử Văn đốt đền và phiên tòa dưới âm phủ, Truyền kỳ mạn lục",
@@ -160,15 +187,6 @@
   "bia": "bia/6o-s8kX_Nz0.jpg",
   "luc": "2026-12-28T07:00:00Z",
   "giay": 82
- },
- {
-  "id": "SNoBRTo7xZ8",
-  "kenh": "phim",
-  "ten": "Giỗ Tôi, Tôi Về - Tập 10: Đêm ấy, chính em là người đã mách",
-  "tom": "Bảy năm Lụa chăm con cho chị, không phải vì tốt, mà vì một câu lỡ miệng trong đêm bão. Ổ khoá bật mở, trong hộp có một cuộn băng.",
-  "bia": "bia/SNoBRTo7xZ8.jpg",
-  "luc": "2026-12-28T07:00:00Z",
-  "giay": 96
  },
  {
   "id": "lZ0UUP5whiI",
