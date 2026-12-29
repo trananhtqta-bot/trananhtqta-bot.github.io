@@ -15,7 +15,7 @@
   "tom": "Đôi hạc bạc về đình, bà Phượng xin lỗi cả làng. Ngân thuê bố thêm một lần, lần này là trọn đời.",
   "bia": "bia/Dr_7KUdFh0U.jpg",
   "luc": "2026-12-31T14:00:00Z",
-  "giay": 0
+  "giay": 89
  },
  {
   "id": "GKwkugstLwk",
@@ -33,7 +33,7 @@
   "tom": "Cả chợ bày kế dụ Long mang con hạc ra. Ông Khiêm lại được thuê, và lần này ông vẫn chỉ nói thật.",
   "bia": "bia/6Cjx04H_lmg.jpg",
   "luc": "2026-12-31T13:00:00Z",
-  "giay": 0
+  "giay": 87
  },
  {
   "id": "Rzz8918bx7c",
@@ -42,7 +42,7 @@
   "tom": "Đêm ăn hỏi, Kiều đưa ra một tấm ảnh chụp trong két nhà mình. Bà Phượng nhìn chiếc trâm trên tóc Ngân và hiểu ra tất cả.",
   "bia": "bia/Rzz8918bx7c.jpg",
   "luc": "2026-12-31T07:00:00Z",
-  "giay": 0
+  "giay": 82
  },
  {
   "id": "eYWJDozfp70",
@@ -60,7 +60,7 @@
   "tom": "Ông Cường đứng ra nhận hết. Nhưng thầy của ông nghe giọng là biết ngay trò đang nói dối.",
   "bia": "bia/mnGjQm8V6Vg.jpg",
   "luc": "2026-12-31T01:00:00Z",
-  "giay": 0
+  "giay": 83
  },
  {
   "id": "-JyvPmgeWPU",
@@ -99,6 +99,24 @@
   "giay": 48
  },
  {
+  "id": "oRGFwg_ZHS0",
+  "kenh": "tu_vi",
+  "ten": "Đất mặt đường giá rẻ bất ngờ: 3 cách kiểm tra quy hoạch trước khi cọc",
+  "tom": "Đất mặt đường mà giá rẻ hơn hẳn xung quanh? Khoan vội mừng.",
+  "bia": "bia/oRGFwg_ZHS0.jpg",
+  "luc": "2026-12-30T13:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "hlRDdtr7Ry0",
+  "kenh": "tu_vi",
+  "ten": "3 con giáp tiền đến muộn, nhưng đã đến là ở lại rất lâu",
+  "tom": "3 con giáp tiền đến muộn, nhưng đã đến là ở lại rất lâu. Xem hạng 1 có phải tuổi bạn không?",
+  "bia": "bia/hlRDdtr7Ry0.jpg",
+  "luc": "2026-12-30T13:00:00Z",
+  "giay": 0
+ },
+ {
   "id": "EY4oeBsoaSs",
   "kenh": "phim",
   "ten": "Thuê Bố Một Ngày - Tập 7: Trả hợp đồng",
@@ -106,6 +124,42 @@
   "bia": "bia/EY4oeBsoaSs.jpg",
   "luc": "2026-12-30T13:00:00Z",
   "giay": 86
+ },
+ {
+  "id": "K78yd2GVREQ",
+  "kenh": "tong_hop",
+  "ten": "Sáng mai có dậy sớm không? Để trò vô tri quyết định hộ",
+  "tom": "Sáng mai có dậy sớm không? 🎯",
+  "bia": "bia/K78yd2GVREQ.jpg",
+  "luc": "2026-12-30T12:45:00Z",
+  "giay": 0
+ },
+ {
+  "id": "cBRH2goOfZg",
+  "kenh": "tong_hop",
+  "ten": "Nếu bạn quay về năm 1993, lúc bố mẹ còn chưa quen nhau?",
+  "tom": "Bạn quay về năm 1993, đúng một ngày, và thấy bố mẹ mình lúc còn chưa quen nhau. Bố cứ ngồi im, mẹ sắp ra về, và bạn bắt đầu mờ dần.",
+  "bia": "bia/cBRH2goOfZg.jpg",
+  "luc": "2026-12-30T08:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "SKjswGW0qpY",
+  "kenh": "tong_hop",
+  "ten": "Vòng loại vô tri: đứa bạn chọn sẽ rơi thứ mấy?",
+  "tom": "Căn phòng này đang mời từng đứa ra ngoài. 🌀",
+  "bia": "bia/SKjswGW0qpY.jpg",
+  "luc": "2026-12-30T08:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "ypLOftxVRLg",
+  "kenh": "tong_hop",
+  "ten": "Đốt trứng gà xem đất có ma không: cách chọn đất của người Cơ Tu",
+  "tom": "Muốn biết mảnh đất có ma hay không, họ đốt một quả trứng gà. Một bên là người, bên kia là ma quỷ. Trứng sôi trào về phía nào thì được ở lại?",
+  "bia": "bia/ypLOftxVRLg.jpg",
+  "luc": "2026-12-30T07:00:00Z",
+  "giay": 82
  },
  {
   "id": "SHlyADS4DRI",
@@ -117,6 +171,42 @@
   "giay": 86
  },
  {
+  "id": "WesPgzxaAJ8",
+  "kenh": "tong_hop",
+  "ten": "Chiêng Tha của người Brâu: phải cho chiêng ăn rồi mới được đánh",
+  "tom": "Trước khi đánh, người ta phải cho chiếc chiêng này ăn đã. Chiêng chồng ăn trước, nhưng chiêng vợ mới là người lên tiếng trước.",
+  "bia": "bia/WesPgzxaAJ8.jpg",
+  "luc": "2026-12-30T04:00:00Z",
+  "giay": 87
+ },
+ {
+  "id": "zQIN8G9oHKw",
+  "kenh": "tu_vi",
+  "ten": "Phong thủy vợ chồng: vợ hay giận vô cớ, thử nhìn phía Tây ngôi nhà",
+  "tom": "Chồng chẳng làm gì cũng thấy vợ giận. Khoan, thử nhìn phía Tây ngôi nhà. Các anh về ngó thử phía Tây, rồi nhớ rửa bát giúp vợ nhé.",
+  "bia": "bia/zQIN8G9oHKw.jpg",
+  "luc": "2026-12-30T02:00:00Z",
+  "giay": 21
+ },
+ {
+  "id": "f4rG-sr3HGI",
+  "kenh": "tong_hop",
+  "ten": "Nếu một sáng bạn bỗng nghe hiểu tiếng chó mèo?",
+  "tom": "Một sáng bạn bỗng nghe hiểu tiếng chó mèo. Rắc rối là chúng biết hết bí mật của bạn, và cả xóm chó mèo tối nào cũng họp.",
+  "bia": "bia/f4rG-sr3HGI.jpg",
+  "luc": "2026-12-30T02:00:00Z",
+  "giay": 47
+ },
+ {
+  "id": "ChYfbm3WySo",
+  "kenh": "tong_hop",
+  "ten": "Giải đua vô tri: cả căn bếp đang bỏ trốn, bạn chọn đứa nào?",
+  "tom": "Cả căn bếp đang bỏ trốn. Chọn một đứa đi. 🏁",
+  "bia": "bia/ChYfbm3WySo.jpg",
+  "luc": "2026-12-30T01:45:00Z",
+  "giay": 35
+ },
+ {
   "id": "c-j-7xV75nY",
   "kenh": "be_go",
   "ten": "Cái máy không biết mắng | Vợ chồng và một lần rẽ nhầm",
@@ -124,6 +214,33 @@
   "bia": "bia/c-j-7xV75nY.jpg",
   "luc": "2026-12-30T01:00:00Z",
   "giay": 52
+ },
+ {
+  "id": "LFUA3tIi5yo",
+  "kenh": "tu_vi",
+  "ten": "Sổ đỏ cấp cho hộ gia đình, một người ký bán đất có đủ không?",
+  "tom": "Sổ đỏ ghi \"cấp cho hộ ông...\", một mình người đứng tên ký bán có đủ không?",
+  "bia": "bia/LFUA3tIi5yo.jpg",
+  "luc": "2026-12-30T01:00:00Z",
+  "giay": 48
+ },
+ {
+  "id": "jorMLz60tfw",
+  "kenh": "tu_vi",
+  "ten": "3 con giáp ngoài lạnh trong ấm, đã thương ai là thương thật lòng",
+  "tom": "3 con giáp bề ngoài lạnh lùng, nhưng đã thương ai là thương thật lòng. Xem hạng 1 có phải tuổi bạn không?",
+  "bia": "bia/jorMLz60tfw.jpg",
+  "luc": "2026-12-30T01:00:00Z",
+  "giay": 30
+ },
+ {
+  "id": "AydSXigWFso",
+  "kenh": "tong_hop",
+  "ten": "Tục người Mường: nhà đủ gạo, vì sao dâu trưởng vẫn đi xin gạo?",
+  "tom": "Nhà không thiếu gạo, vậy mà nàng dâu trưởng vẫn đội nón đi xin gạo từng nhà. Mùng năm xin đủ năm nhà, mùng bảy xin đủ bảy nhà.",
+  "bia": "bia/AydSXigWFso.jpg",
+  "luc": "2026-12-30T01:00:00Z",
+  "giay": 85
  },
  {
   "id": "2P_P1a63Sos",
@@ -153,6 +270,24 @@
   "giay": 38
  },
  {
+  "id": "5qK1Rih797c",
+  "kenh": "tong_hop",
+  "ten": "Ước gì tiền của bạn cũng nhân đôi như thế này",
+  "tom": "Ước gì tiền của bạn cũng như thế này. 😵",
+  "bia": "bia/5qK1Rih797c.jpg",
+  "luc": "2026-12-29T14:30:00Z",
+  "giay": 33
+ },
+ {
+  "id": "3hNzYBjH14o",
+  "kenh": "tong_hop",
+  "ten": "Tắt tivi rồi, màn hình vẫn chiếu căn phòng bạn đang ngồi",
+  "tom": "Nửa đêm, bạn đã tắt tivi, nhưng màn hình vẫn chiếu đúng căn phòng bạn đang ngồi. Rồi người trong đó cầm điều khiển, chĩa về phía bạn. 📺",
+  "bia": "bia/3hNzYBjH14o.jpg",
+  "luc": "2026-12-29T14:00:00Z",
+  "giay": 52
+ },
+ {
   "id": "8cN7c4aPmlM",
   "kenh": "phim",
   "ten": "Thuê Bố Một Ngày - Tập 4: Bố thuê bị bắt quả tang giữa chợ",
@@ -160,6 +295,15 @@
   "bia": "bia/8cN7c4aPmlM.jpg",
   "luc": "2026-12-29T14:00:00Z",
   "giay": 89
+ },
+ {
+  "id": "fA-nA_WS3-g",
+  "kenh": "phim",
+  "ten": "Thuê Bố Một Ngày - Tập 3: Khách lần đầu đến, mà thuộc nhà như nhà mình",
+  "tom": "Cầu dao nhảy, cả nhà tối om. Ông khách lần đầu đến chơi, lại đi thẳng tới sau cái tủ bạc.",
+  "bia": "bia/fA-nA_WS3-g.jpg",
+  "luc": "2026-12-29T13:00:12Z",
+  "giay": 91
  },
  {
   "id": "ZR4FabkcRII",
@@ -189,21 +333,12 @@
   "giay": 35
  },
  {
-  "id": "fA-nA_WS3-g",
-  "kenh": "phim",
-  "ten": "Thuê Bố Một Ngày - Tập 3: Khách lần đầu đến, mà thuộc nhà như nhà mình",
-  "tom": "Cầu dao nhảy, cả nhà tối om. Ông khách lần đầu đến chơi, lại đi thẳng tới sau cái tủ bạc.",
-  "bia": "bia/fA-nA_WS3-g.jpg",
-  "luc": "2026-12-29T13:00:00Z",
-  "giay": 91
- },
- {
   "id": "6SiZkh7yh6Y",
   "kenh": "tong_hop",
   "ten": "Đố bạn: bao nhiêu cái bánh bao thì đầy cái lọ này?",
   "tom": "Bao nhiêu cái bánh bao thì đầy cái lọ này? 🫙",
   "bia": "bia/6SiZkh7yh6Y.jpg",
-  "luc": "2026-12-29T12:45:00Z",
+  "luc": "2026-12-29T12:00:00Z",
   "giay": 32
  },
  {
