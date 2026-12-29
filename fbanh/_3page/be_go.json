@@ -3,7 +3,8 @@
   "2026-12-27": "8h bg7 Gio hang cua vo, 20h bg8 Con gau biet nhai: gui 25/12, cho anh gui anh (loi doc va lenh ve trong loi_all.py: V, LENH)",
   "2026-12-28": "8h bg9 Den do 90 giay, 20h bg10 Thang be bam het cac tang: gui 26/12, cho anh gui anh (loi doc va lenh ve trong loi_all.py: V, LENH) -> DA NHAN ANH, DA HEN 27/12",
   "2026-12-29": "8h bg11 Chiec vong dem buoc chan, 20h bg12 Hop lop bang xe thue: gui 27/12, cho anh gui anh (loi doc va lenh ve trong loi_all.py: V, LENH) -> DA NHAN ANH, DA HEN 27/12",
-  "2026-12-30": "8h bg13 May chi duong khong biet mang, 20h bg14 Bon ngay khoanh do tren lich cua bo: gui 28/12, cho anh gui anh (loi doc va lenh ve trong loi_all.py: V, LENH) -> DA NHAN ANH, DA HEN 28/12"
+  "2026-12-30": "8h bg13 May chi duong khong biet mang, 20h bg14 Bon ngay khoanh do tren lich cua bo: gui 28/12, cho anh gui anh (loi doc va lenh ve trong loi_all.py: V, LENH) -> DA NHAN ANH, DA HEN 28/12",
+  "2026-12-31": "8h bg15 Cuoc goi duoc ghi am, 20h bg16 Ba tam anh cua vo: gui 29/12, cho anh gui anh (loi doc va lenh ve trong loi_all.py: V, LENH)"
  },
  "da_hen": [
   "2026-12-25 8h, 20h",

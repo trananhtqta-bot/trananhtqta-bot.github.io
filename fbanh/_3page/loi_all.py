@@ -529,3 +529,76 @@ V["nd12"]=("A",[
 ("co","Còn khi đã có kế hoạch làm đường, thì thường không được xây nhà mới. Sau này còn bị thu hồi.","Còn khi đã có kế hoạch làm đường thì thường không được xây nhà mới. Sau này còn bị thu hồi."),
 ("xem","Nên trước khi đặt cọc, hãy ra uỷ ban xã, hoặc văn phòng đăng ký đất đai, hỏi thông tin quy hoạch của đúng thửa đất đó.",None),
 ("ket",SDT,SDS)])
+
+# ---- 31/12/2026 (dài hơn 1 phút): 8h cuộc gọi được ghi âm, 20h ba tấm ảnh của vợ ----
+V["bg15"]=("A",[
+("mo","Cuộc gọi của quý khách sẽ được ghi âm. Vừa nghe xong câu đó, anh bắt đầu quát.",None),
+("quat","Mạng nhà anh mất từ sáng. Anh mắng một mạch, bốn phút không nghỉ.","Mạng nhà anh mất từ sáng. Anh mắng một mạch, 4 phút không nghỉ."),
+("dau","Đầu dây bên kia, một cô gái chỉ nói nhỏ: dạ, cháu xin lỗi chú.",None),
+("cup","Anh tắt máy, thấy nhẹ cả người. Mạng có lại, anh cũng quên luôn.",None),
+("ve","Tối ấy, con gái anh đi làm về. Công việc đầu tiên của nó, là trực tổng đài.",None),
+("com","Con ngồi vào mâm cơm, mắt đỏ hoe, mà vẫn cười: con không sao đâu bố.",None),
+("ke","Hôm nay có một chú, mắng con suốt mấy phút. Con không dám tắt máy.",None),
+("lang","Miếng cơm nghẹn lại. Chú ấy không phải là anh. Nhưng sáng nay, anh cũng vừa làm y như thế.",None),
+("gap","Con gái gắp cho anh miếng cá: chắc chú ấy đang có chuyện buồn, bố ạ.",None),
+("dem","Đêm đó, anh nằm mãi không ngủ. Cô gái ban sáng, chắc cũng có một người bố.",None),
+("goi","Sáng hôm sau, anh gọi lại tổng đài. Mạng không hỏng nữa. Chú gọi, để xin lỗi.",None),
+("im","Đầu dây im lặng một lúc. Cháu làm ở đây hai năm, chú là người đầu tiên gọi lại như thế.","Đầu dây im lặng một lúc. Cháu làm ở đây 2 năm, chú là người đầu tiên gọi lại như thế."),
+("ket","Người ở đầu dây bên kia, cũng là con của một ai đó.",None),
+("ket","Hôm nay, bạn sẽ nói với người lạ bằng giọng nào?",None),
+])
+V["bg16"]=("A",[
+("mo","Cả năm, hai nghìn một trăm tấm ảnh. Mà ảnh của vợ, chỉ có ba tấm.","Cả năm, 2.100 tấm ảnh. Mà ảnh của vợ, chỉ có 3 tấm."),
+("day","Tối cuối năm, điện thoại báo đầy bộ nhớ. Anh ngồi xoá bớt ảnh.",None),
+("nhom","Máy tự xếp ảnh theo từng khuôn mặt. Con gái, chín trăm tấm. Con mèo, hai trăm tấm.","Máy tự xếp ảnh theo từng khuôn mặt. Con gái, 900 tấm. Con mèo, 200 tấm."),
+("ba","Tới lượt vợ, ba tấm. Anh cứ tưởng máy bị lỗi.","Tới lượt vợ, 3 tấm. Anh cứ tưởng máy bị lỗi."),
+("t1","Tấm thứ nhất, vợ ở tít phía sau, đang cúi rửa bát.",None),
+("t2","Tấm thứ hai, chỉ thấy nửa khuôn mặt, đang giữ xe cho con tập đi.",None),
+("t3","Tấm thứ ba, vợ giơ tay che mặt: thôi, em đang xấu lắm.",None),
+("hoi","Anh hỏi con gái: sao nhà mình đi chơi, chẳng tấm nào có mẹ?",None),
+("con","Con bé đáp luôn: vì mẹ là người chụp mà bố.",None),
+("may","Anh mở điện thoại của vợ. Trong đó, toàn là ảnh anh. Anh ngủ gật ôm con. Anh sửa xe. Anh cười.",None),
+("lang","Hoá ra cả năm nay, vẫn có một người lặng lẽ nhìn mình như thế.",None),
+("hen","Anh dựng điện thoại lên bàn, hẹn mười giây, rồi kéo vợ đứng vào giữa.","Anh dựng điện thoại lên bàn, hẹn 10 giây, rồi kéo vợ đứng vào giữa."),
+("dep","Vợ vuốt vội mái tóc: em đang mặc đồ ở nhà mà. Anh bảo: đẹp rồi.",None),
+("ket","Trong điện thoại của bạn, người hay chụp ảnh cho cả nhà, năm nay có được mấy tấm?",None),
+])
+_CHUNGN="""Vẽ {n} ảnh cho video "{t}". MỖI ẢNH VẼ RIÊNG thành một file, KHÔNG ghép lưới, KHÔNG chia khung. Vẽ lần lượt từ ảnh 1 đến ảnh {n}, xong ảnh này tự vẽ tiếp ảnh sau, không cần hỏi lại.
+
+PHONG CÁCH CHUNG (mọi ảnh giống nhau): ảnh DỌC 9:16. Tranh màu nước vẽ tay trên giấy, chi tiết, ấm, có không khí điện ảnh, ánh nắng hoặc ánh đèn vàng. Cảnh vẽ nằm ở 2/3 phía trên, phía dưới loang dần thành nền giấy be #F8E8CE TRỐNG hoàn toàn (chừa 1/3 dưới để đặt chữ). Người Việt Nam, gương mặt Á Đông, quần áo đời thường kín đáo, nhà cửa đồ đạc Việt Nam. Không chữ, không số, không logo, không khung viền. Màn hình điện thoại, máy tính để sáng trắng TRỐNG. Bàn tay đúng năm ngón. Mỗi ảnh CHỈ có những người được nhắc tới trong ảnh đó, không thêm ai khác.
+
+"""
+LENH["bg15"]=_CHUNGN.format(n=10,t="Cuộc gọi được ghi âm")+"""NHÂN VẬT (giữ y hệt ở mọi ảnh):
+BỐ: khoảng 50 tuổi, mặt vuông, tóc ngắn muối tiêu, da ngăm, áo len cài khuy màu nâu mặc ngoài áo phông trắng, quần vải đen.
+CON GÁI: khoảng 22 tuổi, mặt tròn, tóc đen dài ngang vai buộc thấp, sơ mi trắng, áo khoác mỏng màu xanh lá nhạt, quần dài đen.
+CÔ TỔNG ĐÀI: khoảng 26 tuổi, mặt trái xoan, tóc đen ngắn ngang cằm, đeo kính tròn gọng mảnh, sơ mi màu xanh da trời, đeo tai nghe có mic. Là người KHÁC, không giống con gái.
+BỐI CẢNH: nhà ống bình dân Việt Nam mùa đông, bàn ghế gỗ, bếp nhỏ ấm cúng. Phòng tổng đài có vách ngăn thấp, đèn bàn, chậu cây nhỏ.
+
+ẢNH 1: Phòng khách ban ngày. Bố đứng áp điện thoại vào tai, cau mày, miệng đang quát, tay kia chỉ mạnh ra phía trước. Trên bàn có cục phát wifi. Cận nửa người, thấy rõ mặt. Chỉ có bố.
+ẢNH 2: Cận cảnh một bàn tay đàn ông tay áo len nâu cầm điện thoại dựng đứng, thật to, nhìn thẳng chính diện, màn hình sáng trắng TRỐNG, nằm giữa cảnh. Nền phòng khách mờ. Không thấy mặt ai.
+ẢNH 3: Phòng tổng đài. Cô tổng đài ngồi trước máy tính, đeo tai nghe, cúi đầu, cắn môi, mắt rưng rưng, một tay giữ mic, tay kia nắm chặt trên bàn. Chỉ có cô tổng đài.
+ẢNH 4: Phòng khách. Bố ngả lưng trên ghế gỗ, một tay cầm chén trà, mặt thoải mái, nhẹ nhõm, điện thoại úp trên bàn, nắng trưa ngoài cửa sổ. Chỉ có bố.
+ẢNH 5: Buổi tối, ở cửa nhà. Con gái vừa đi làm về, đeo túi vải, một tay vịn cửa, vai xuôi mệt mỏi, trên cổ còn dây thẻ nhân viên trống trơn. Ánh đèn vàng trong nhà hắt ra. Chỉ có con gái.
+ẢNH 6: Bữa cơm tối dưới đèn vàng. Con gái ngồi bên mâm cơm có đĩa cá kho, bát canh, mắt đỏ hoe mà vẫn cố cười. Bố ngồi đối diện, cầm bát cơm, nhìn con lo lắng. Thấy rõ cả hai gương mặt.
+ẢNH 7: Cận mặt bố bên mâm cơm, đũa dừng giữa chừng, sững người, mắt nhìn xuống, ân hận. Ánh đèn vàng chiếu một bên mặt. Chỉ có bố.
+ẢNH 8: Con gái mỉm cười dịu dàng, cầm đũa gắp miếng cá đặt vào bát của bố. Bố nhìn con, mắt ướt. Thấy rõ cả hai gương mặt.
+ẢNH 9: Đêm khuya, phòng ngủ ánh trăng xanh. Bố ngồi ở mép giường, lưng hơi còng, tay cầm điện thoại, màn hình hắt sáng lên mặt, trầm ngâm. Chỉ có bố.
+ẢNH 10: Buổi sáng nắng ấm trong phòng tổng đài. Cô tổng đài đeo tai nghe, một tay che miệng, mắt ướt mà đang cười, nhìn lên. Trên bàn có chậu cây nhỏ và cốc nước. Chỉ có cô tổng đài."""
+LENH["bg16"]=_CHUNGN.format(n=11,t="Ba tấm ảnh của vợ")+"""NHÂN VẬT (giữ y hệt ở mọi ảnh):
+CHỒNG: khoảng 36 tuổi, mặt dài, tóc đen ngắn hơi rối, râu cạo sạch, áo len cổ tròn màu xanh than, quần thun xám.
+VỢ: khoảng 33 tuổi, mặt trái xoan, tóc đen dài búi thấp hơi xoã, áo len mỏng màu vàng nghệ, quần dài hoa nhí màu nâu.
+CON GÁI: khoảng 6 tuổi, mặt tròn, tóc đen tết hai bím, áo len đỏ, quần dài be.
+MÈO: mèo mướp vàng, bụng trắng.
+BỐI CẢNH: căn hộ nhỏ ở Việt Nam, tối cuối năm mùa đông, ghế sofa vải, bàn trà gỗ, bếp nhỏ phía sau, cành hoa đào trong bình, đèn vàng.
+
+ẢNH 1: Buổi tối, chồng ngồi trên sofa, cúi nhìn điện thoại, nhíu mày ngạc nhiên, ánh màn hình hắt lên mặt. Cận nửa người. Chỉ có chồng.
+ẢNH 2: Cận cảnh một bàn tay đàn ông tay áo xanh than cầm điện thoại dựng đứng, thật to, nhìn thẳng chính diện, màn hình sáng trắng TRỐNG, nằm giữa cảnh. Nền phòng khách mờ. Không thấy mặt ai.
+ẢNH 3: Con gái cười tít mắt ôm con mèo vào lòng, nhìn thẳng ra ngoài, cận nửa người, nắng ban ngày. Chỉ có con gái và mèo.
+ẢNH 4: Con gái thổi bóng bay to ở phía trước, thật rõ. Tít phía sau, nhỏ và hơi mờ, vợ đứng quay lưng nghiêng, cúi rửa bát ở bếp. Không có chồng.
+ẢNH 5: Ngoài sân, con gái tập đi xe đạp nhỏ, cười vui, ở giữa cảnh. Ở mép phải, vợ cúi giữ yên xe, chỉ thấy nửa khuôn mặt vì bị cắt ở mép ảnh. Không có chồng.
+ẢNH 6: Trong bếp, vợ cười ngượng, giơ một bàn tay ra phía trước che gần hết mặt, tay kia cầm đũa nấu ăn, tóc xoã vài sợi. Chỉ có vợ.
+ẢNH 7: Con gái ngồi trên thảm ôm mèo, ngước lên trả lời, mặt hồn nhiên, một tay chỉ về phía bếp. Chồng ngồi trên sofa cúi xuống nhìn con, sững lại. Không có vợ.
+ẢNH 8: Ban ngày, chồng ngủ gật trên sofa, đầu ngả ra sau, con gái ngủ trên ngực bố, chăn mỏng đắp ngang, nắng cửa sổ. Chỉ có chồng và con gái.
+ẢNH 9: Ngoài hiên, chồng ngồi xổm sửa chiếc xe đạp nhỏ của con, tay dính dầu, ngẩng lên cười tươi. Chỉ có chồng.
+ẢNH 10: Buổi tối, vợ đứng ở bếp, một tay cầm khăn lau bát, quay nghiêng, dịu dàng nhìn về phía trước. Chồng đứng ở cửa bếp, tay cầm điện thoại, nhìn vợ, mắt ướt, thương. Thấy rõ cả hai gương mặt. Không có con gái.
+ẢNH 11: Buổi tối bên cành đào, cả nhà đứng sát nhau nhìn thẳng ra ngoài như đang chụp ảnh: vợ ở GIỮA, một tay vuốt tóc, cười ngượng mà hạnh phúc; chồng quàng vai vợ, cười; con gái đứng phía trước ôm mèo, cười tít mắt. Thấy rõ mọi gương mặt."""
