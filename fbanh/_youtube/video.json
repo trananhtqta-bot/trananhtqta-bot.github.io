@@ -6,7 +6,7 @@
   "tom": "Sáu mươi ô vuông nhỏ nằm ngay trong nắp hộp. Mỗi tối lật một lá, tự trả lời trong lòng, rồi đánh dấu một ô.",
   "bia": "bia/yUv7hmSPeys.jpg",
   "luc": "2026-12-31T14:30:00Z",
-  "giay": 0
+  "giay": 51
  },
  {
   "id": "GKwkugstLwk",
@@ -33,7 +33,7 @@
   "tom": "Ngày cuối cùng của năm, chọn một lá thôi, chọn rồi thì đừng đổi. Lá nào làm bạn chững lại?",
   "bia": "bia/-JyvPmgeWPU.jpg",
   "luc": "2026-12-31T00:30:00Z",
-  "giay": 0
+  "giay": 44
  },
  {
   "id": "XwqNXNA6LW8",
@@ -153,6 +153,15 @@
   "giay": 31
  },
  {
+  "id": "2ZlspAq9Xbo",
+  "kenh": "phim",
+  "ten": "Thuê Bố Một Ngày - Tập 2: Thuê phải ông bố không biết nói dối",
+  "tom": "Bố thuê ra mắt nhà trai bằng bộ vest mượn của ông hàng phở. Ông không nói sai câu nào, mà cả nhà lại tưởng gặp đại gia.",
+  "bia": "bia/2ZlspAq9Xbo.jpg",
+  "luc": "2026-12-29T07:00:05Z",
+  "giay": 82
+ },
+ {
   "id": "m5kaq4vTXSc",
   "kenh": "tong_hop",
   "ten": "Chuyện con chó đá trước cổng, chỉ mừng một cậu học trò",
@@ -160,15 +169,6 @@
   "bia": "bia/m5kaq4vTXSc.jpg",
   "luc": "2026-12-29T07:00:00Z",
   "giay": 77
- },
- {
-  "id": "2ZlspAq9Xbo",
-  "kenh": "phim",
-  "ten": "Thuê Bố Một Ngày - Tập 2: Thuê phải ông bố không biết nói dối",
-  "tom": "Bố thuê ra mắt nhà trai bằng bộ vest mượn của ông hàng phở. Ông không nói sai câu nào, mà cả nhà lại tưởng gặp đại gia.",
-  "bia": "bia/2ZlspAq9Xbo.jpg",
-  "luc": "2026-12-29T07:00:00Z",
-  "giay": 82
  },
  {
   "id": "78-vYaBFKlI",
