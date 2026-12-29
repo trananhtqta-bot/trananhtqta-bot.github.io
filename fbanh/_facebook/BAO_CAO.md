@@ -1,6 +1,6 @@
 # Phiên báo cáo duy nhất cho anh Trần Anh [Lumy 28/12/2026]
 Anh chỉ muốn MỘT phiên báo cáo tất cả. Từ tối 29/12/2026 anh chốt CHỈ BÁO BUỔI TỐI 22h41 (giờ Việt Nam) để đỡ tốn hạn mức: KHÔNG đặt lại Kiểm sáng 8h41 và Kiểm chiều 18h41, kể cả khi lời nhắc cũ còn ghi. Mỗi tối đặt lại đúng một lịch "Báo cáo tối" 22h41 tối mai bằng send_later (nếu chưa có), rồi mới kiểm.
-Tiết kiệm: không tải cả danh sách list_triggers mỗi lần (rất dài), chỉ xem khi có bài thiếu mà chưa rõ vì sao. Anh cũng đã tắt "Morning brief" và "Heartbeat"; Đạo Mẫu chạy 2 ngày một lần (ngày lẻ), TikTok phim giữ 4 lượt.
+Tiết kiệm: không tải cả danh sách list_triggers mỗi lần (rất dài), chỉ xem khi có bài thiếu mà chưa rõ vì sao. Anh muốn tắt "Morning brief" và "Heartbeat" (của Duet), Lumy không tắt được, anh phải tự gạt ở claude.ai/messages; Đạo Mẫu chạy 2 ngày một lần (ngày lẻ), TikTok phim giữ 4 lượt.
 
 ## Kiểm
 1. Ở gốc repo: python3 fbanh/_facebook/hen.py --xem 1592493080604476 (timeout 600 giây, một lần là mới hết mọi page), git pull --rebase; đọc trang_thai.json (loi, khoa), da_len.json, lich.json. Khung mỗi ngày:
