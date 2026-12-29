@@ -1,0 +1,22 @@
+let EPN=8;
+EP=[
+["R","Cả đám đông im lặng. Bà Tư cầm chiếc đèn, quay sang Hưng.",.4,'h',()=>{Z.S(bg('tiem'),()=>{batuK(380,780,1.35,{...Z.o,m:'n'});hung(760,800,1.35,{...Z.o,m:'sad'})},{z1:1.1});HK('T.86','')},''],
+["G","Năm tám mươi sáu, khu mình góp tiền làm chiếc đèn này. Người làm là ông Toàn, thợ đồng ở tầng một.",.45,'w',()=>S1('tiem','G',{m:'n'},{z:1.14}),''],
+["N","Ông Toàn là ai hả bà?",.3,'q',()=>S1('tiem','N',{m:'n'},{y:820}),''],
+["G","Người khéo tay nhất khu. Rồi năm chín mươi, cả nhà ông ấy dọn đi trong một đêm. Không ai biết đi đâu.",.45,'s',()=>S1('tiem','G',{m:'sad'},{z:1.14}),''],
+["G","Ông ấy làm cái gì cũng khắc hai chữ: T, tám sáu. Chữ T là Toàn.",.45,'w',()=>PR('tiem',()=>{khac86(540,900,1.2)},1.14),'Q'],
+["G","Hưng. Cháu là con ông Toàn, phải không?",.6,'q',()=>S1('tiem','G',{m:'soft'},{z:1.18}),''],
+["R","Hưng gật đầu. Lần đầu tiên, anh khóc.",.6,'s',()=>S1('tiem','K',{m:'cry'},{z:1.18}),'L'],
+["K","Bố cháu hay kể về chiếc đèn. Bố bảo, đó là thứ đẹp nhất bố từng làm.",.45,'s',()=>S1('tiem','K',{m:'cry'}),''],
+["K","Hôm giao hàng ra tiệm, cháu thấy nó nằm trong góc. Thấy chữ của bố. Cháu không chịu được.",.45,'s',()=>PR('tiem',()=>{denkq(540,820,1.15,Z.t,0)},1.1),''],
+["N","Vậy anh chuộc đèn, vì đó là đồ bố anh làm ạ?",.4,'q',()=>S1('tiem','N',{m:'sad'},{y:820}),''],
+["K","Ừ. Anh chỉ muốn nó được treo lại giữa sân. Như hồi bố còn.",.5,'s',()=>S2('tiem','K',{m:'sad'},'N',{m:'sad'}),''],
+["R","Cả đám đông lặng đi. Bà Hạnh quay mặt, lấy vạt áo chấm nước mắt.",.45,'s',()=>S1('tiem','B',{m:'cry'},{z:1.14}),''],
+["G","Còn ai bán chiếc đèn cho tiệm, cháu có biết không?",.4,'q',()=>S1('tiem','G',{m:'n'}),''],
+["K","Cháu không hỏi, bà ạ. Cháu không muốn biết.",.45,'s',()=>S1('tiem','K',{m:'sad'},{z:1.14}),''],
+["Y","Anh ấy thà mất hết tiền Tết, còn hơn làm người khác xấu hổ.",.4,'s',()=>S1('tiem','Y',{m:'sad'}),''],
+["R","Bà Tư quay sang ông Thịnh. Ông đứng đó, mặt trắng bệch.",.5,'t',()=>S1('tiem','L',{m:'fear',sweat:1},{z:1.18}),''],
+["G","Ông Thịnh. Ông còn nhớ ông Toàn chứ?",.5,'q',()=>S2('tiem','G',{m:'cold'},'L',{m:'fear'}),''],
+["L","Nhớ. Tôi nhớ chứ.",.6,'s',()=>S1('tiem','L',{m:'sad'},{z:1.2,s:2}),'L'],
+["R","Ông Thịnh run run ngồi xuống. Như có một chuyện cũ, đã ba mươi sáu năm, đang quay về.",.6,'t',()=>S1('tiem','L',{m:'sad'},{y:860}),'H@e'],
+["R","Theo bạn, giữa ông Thịnh và ông Toàn ngày xưa đã có chuyện gì? Một món nợ, hay một lời tố oan?",3.4,'e',()=>END('CHUYỆN NĂM XƯA LÀ GÌ?','MỘT MÓN NỢ','MỘT LỜI TỐ OAN','TẬP 9: CHUYỆN NĂM 1990',E1('L','sad'),E2('L','fear')),'']];

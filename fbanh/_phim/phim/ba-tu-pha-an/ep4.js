@@ -1,0 +1,23 @@
+let EPN=4;
+EP=[
+["R","Tối hai mươi tám Tết. Bà Tư mang ấm chè sang nhà ông Thịnh.",.4,'h',()=>{Z.S(bg('sand'),()=>{batuK(380,780,1.35,{...Z.o,m:'n'});thinh(760,800,1.35,{...Z.o,m:'cold'})},{z1:1.1});HK('BÀ TƯ','HỎI THẲNG')},''],
+["G","Ông Thịnh, mình quen nhau bốn mươi năm. Tôi hỏi thật, ông đừng giận.",.4,'w',()=>S1('sand','G',{m:'n'}),''],
+["L","Bà hỏi đi.",.35,'q',()=>S1('sand','L',{m:'cold',sweat:1},{z:1.16}),''],
+["G","Đêm hai mươi sáu, ông trèo thang lau đèn, phải không?",.45,'q',()=>S1('sand','G',{m:'cold'},{z:1.18}),''],
+["R","Ông Thịnh im lặng rất lâu. Rồi ông ngồi thụp xuống bậc thềm.",.45,'s',()=>S1('sand','L',{m:'sad'},{y:860}),''],
+["L","Tôi lau đèn để Tết thắp. Trượt tay, đèn đập vào cột. Một thanh khung đồng nứt toác.",.4,'s',()=>PR('sand',()=>{denkq(540,820,1.1,Z.t,1)},1.14),'Q'],
+["L","Cái đèn ấy treo bốn mươi năm, chưa ai làm hỏng. Tôi xấu hổ quá, nên mang giấu vào kho.",.4,'s',()=>S1('sand','L',{m:'sad'},{z:1.16}),''],
+["N","Thế sáng hôm ấy, ông hô mất đèn là sao ạ?",.35,'q',()=>S1('sand','N',{m:'shock'},{y:820}),''],
+["L","Ông không nói là mất. Ông chỉ hỏi, ai lấy đèn. Rồi cả khu tự đổ cho thằng Hưng.",.4,'s',()=>S1('sand','L',{m:'sad'}),''],
+["G","Và ông để nó bị đuổi đi, ngay trước Tết.",.5,'q',()=>S2('sand','G',{m:'cold'},'L',{m:'sad'}),''],
+["L","Tôi sai rồi. Mai tôi xin lỗi nó. Giờ tôi mở kho, mang đèn ra trả cả khu.",.4,'w',()=>S1('sand','L',{m:'sad'},{z:1.14}),''],
+["R","Ba người cầm đèn pin ra nhà kho. Ông Thịnh run run tra chìa vào ổ.",.4,'t',()=>PR('kho',()=>{chiakhoa(540,860,1.3,-.2+.1*Math.sin(Z.t*6))},1.12),'Q'],
+["R","Cánh cửa mở ra.",.6,'q',()=>PR('kho',()=>{},1.2),'P'],
+["R","Góc kho, chỗ ông giấu đèn, chỉ còn một tấm bạt trống trơn.",.5,'q',()=>PR('kho',()=>{D('M260 1180Q540 1060 820 1180L790 1250H290Z','#5a7a6a',5,'#2a3a2a');T('?',540,1060,140,'#ffd76a')},1.16),'Q'],
+["L","Không thể nào. Tôi giấu ở đây. Chính tay tôi khoá cửa.",.4,'t',()=>S1('kho','L',{m:'shock',sweat:1},{z:1.18,s:2}),'L'],
+["N","Bà ơi, cửa kho không bị phá. Người lấy đèn, có chìa khoá.",.4,'q',()=>S1('kho','N',{m:'cold'},{y:820}),''],
+["G","Cả khu chỉ có hai chìa. Một của ông. Một của thằng Hưng.",.45,'q',()=>S1('kho','G',{m:'cold'},{z:1.18}),''],
+["L","Vậy là thằng Hưng thật!",.35,'t',()=>S1('kho','L',{m:'angry'}),'L'],
+["G","Chìa của nó đặt trên bàn chè của tôi từ sáng. Mà tôi nhớ, chiều nay chùm chìa ấy đã lệch đi một chút.",.5,'q',()=>PR('san',()=>{nuocche();chiakhoa(560,1150,1.2,.35)},1.12),'Q'],
+["R","Có người đã lấy chìa của Hưng, mở kho, rồi đặt lại như cũ.",.6,'t',()=>S2('sand','G',{m:'cold'},'N',{m:'shock'}),'H@e'],
+["R","Theo bạn, ai đã mượn chùm chìa trên bàn nước chè? Bà Hạnh, hay một người lạ?",3.4,'e',()=>END('AI MƯỢN CHÌA KHOÁ?','BÀ HẠNH','NGƯỜI LẠ','TẬP 5: AI CÒN CHÌA KHO?',E1('B','fear'),E2('K','sad')),'']];

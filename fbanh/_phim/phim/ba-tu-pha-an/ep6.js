@@ -1,0 +1,21 @@
+let EPN=6;
+EP=[
+["R","Chiều hai mươi chín Tết. Bà Hạnh đi khắp sân, khoe đôi hoa tai mới.",.4,'h',()=>{Z.S(bg('san'),()=>{hanh(380,800,1.3,{...Z.o,m:'smile'});lan(760,800,1.3,{...Z.o,m:'smile'})},{z1:1.1});HK('ĐÔI HOA TAI','MỚI')},''],
+["B","Cô Lan xem này. Vàng thật đấy nhé. Con trai tôi nó chiều mẹ lắm.",.4,'w',()=>S1('san','B',{m:'smile'}),''],
+["Y","Đẹp quá bác ạ. Mà anh nhà bác Tết này có về không?",.35,'q',()=>S1('san','Y',{m:'smile'}),''],
+["B","Nó bận. Bận lắm. Thôi tôi lên nhà đây.",.4,'s',()=>S1('san','B',{m:'fear'},{z:1.14}),''],
+["R","Bà Tư không nói gì. Bà chỉ dặn Bin một câu.",.4,'w',()=>S1('san','G',{m:'n'}),''],
+["G","Bin này. Nghe được gì thì nghe. Nhưng không được nghe trộm trong nhà người ta.",.4,'w',()=>S2('san','G',{m:'soft'},'N',{m:'smile'}),''],
+["R","Tối đó, Bin đi đổ rác qua cầu thang tầng hai. Cửa sổ nhà bà Hạnh để mở.",.4,'t',()=>PR('hl',()=>{},1.1),''],
+["B","Con đừng lo. Mẹ trả hết cho người ta rồi. Tết xong mẹ chuộc lại.",.45,'s',()=>S1('hl','B',{m:'cry'},{z:1.16}),'Q'],
+["R","Bà Hạnh vừa nói vừa khóc. Bin đứng sững, rồi vội đi xuống, không dám nghe thêm.",.45,'s',()=>S1('hl','N',{m:'shock'},{y:820}),''],
+["N","Bà ơi. Bà Hạnh nói: Tết xong mẹ chuộc lại. Chuộc cái gì hả bà?",.4,'q',()=>S1('sand','N',{m:'n'},{y:820}),''],
+["G","Người ta chỉ chuộc lại thứ mình đã cầm hoặc đã bán.",.45,'q',()=>S1('sand','G',{m:'cold'},{z:1.16}),''],
+["N","Vậy bà Hạnh bán đèn rồi ạ?",.35,'q',()=>S1('sand','N',{m:'shock'}),''],
+["G","Chưa chắc. Có thể là đôi hoa tai, có thể là cái đèn, có thể là thứ khác. Bà chưa kết tội ai khi chưa thấy tận mắt.",.5,'w',()=>S1('sand','G',{m:'n'},{z:1.14}),''],
+["R","Đúng lúc ấy, ông Thịnh chạy vào sân, thở hổn hển.",.4,'t',()=>S1('sand','L',{m:'angry',sweat:1}),'L'],
+["L","Bà Tư ơi! Tôi vừa ra chợ. Thấy thằng Hưng vác một bọc to tướng từ tiệm đồ cũ đi ra!",.4,'t',()=>S1('sand','L',{m:'angry'},{z:1.16}),''],
+["R","Một cái bọc to, tròn, bằng đúng chiếc đèn kéo quân.",.5,'q',()=>PR('tiem',()=>{bocto(540,900,1.4)},1.14),'Q'],
+["L","Tôi gọi cả khu rồi. Mai phải hỏi cho ra nhẽ!",.4,'t',()=>S1('sand','L',{m:'angry'}),''],
+["G","Ông Thịnh. Lần trước ông im lặng, thằng bé đã bị đuổi oan một lần rồi.",.5,'q',()=>S2('sand','G',{m:'cold'},'L',{m:'angry'}),'H@e'],
+["R","Theo bạn, trong bọc của Hưng là gì? Chiếc đèn bị mất, hay chỉ là hàng giao Tết?",3.4,'e',()=>END('TRONG BỌC LÀ GÌ?','CHIẾC ĐÈN','HÀNG GIAO TẾT','TẬP 7: CÁI BỌC CỦA HƯNG',E1('K','sad'),E2('K','smile')),'']];

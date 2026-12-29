@@ -114,6 +114,32 @@
    "mau": "xanh luc dem, den cam",
    "gia": false,
    "ma": "Lu2 lam"
+  },
+  {
+   "ngay": "2026-12-31",
+   "gio": "7h30",
+   "ten": "chon-mot-trong-ba-la",
+   "kieu": "chon 1 trong 3 la",
+   "la": [
+    31,
+    33,
+    18
+   ],
+   "mau": "tim dem, giay mau vang do",
+   "gia": false,
+   "ma": "Lu2 lam"
+  },
+  {
+   "ngay": "2026-12-31",
+   "gio": "21h30",
+   "ten": "sau-muoi-o-vuong",
+   "kieu": "bang 60 o danh dau dan",
+   "la": [
+    12
+   ],
+   "mau": "tim than, anh vang",
+   "gia": true,
+   "ma": "Lu2 lam"
   }
  ],
  "anh_drive_da_lay": [],

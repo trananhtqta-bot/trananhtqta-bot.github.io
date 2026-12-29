@@ -1,0 +1,23 @@
+let EPN=5;
+EP=[
+["R","Sáng hai mươi chín Tết. Cả khu nghe tin đèn biến mất khỏi kho, lại xôn xao.",.4,'h',()=>{Z.S(bg('san'),()=>{thinh(330,800,1.3,{...Z.o,m:'sad'});hanh(760,800,1.3,{...Z.o,m:'smirk'})},{z1:1.1});HK('AI CÒN','CHÌA KHO?')},''],
+["B","Tôi nói rồi mà. Thằng Hưng có chìa. Đèn lại chẳng tự bay đi.",.4,'w',()=>S1('san','B',{m:'smirk'}),''],
+["G","Bà Hạnh, nói người ta lấy, thì phải có bằng chứng.",.4,'q',()=>S1('san','G',{m:'cold'},{z:1.14}),''],
+["R","Bà Tư dắt Bin ra phòng trọ của Hưng, cạnh chợ.",.4,'w',()=>PR('tiem',()=>{},1.08),''],
+["K","Bà ạ. Cháu không lấy đèn. Cháu thề.",.4,'s',()=>S1('tiem','K',{m:'sad'}),''],
+["G","Bà biết. Bà chỉ hỏi một câu. Đêm hai mươi bảy, chùm chìa kho có rời tay cháu lần nào không?",.45,'q',()=>S1('tiem','G',{m:'n'},{z:1.16}),''],
+["R","Hưng cúi đầu rất lâu.",.5,'s',()=>S1('tiem','K',{m:'sad'},{y:860,z:1.18}),''],
+["K","Có ạ. Tối hôm ấy có người hỏi mượn, bảo cần lấy hàng Tết để trong kho. Sáng ra họ trả lại.",.4,'s',()=>S1('tiem','K',{m:'sad'}),''],
+["N","Ai thế anh?",.3,'q',()=>S1('tiem','N',{m:'shock'},{y:820}),''],
+["K","Cháu hứa không nói. Người ta đang khó, cháu không muốn làm khổ thêm.",.4,'s',()=>S2('tiem','K',{m:'sad'},'G',{m:'soft'}),''],
+["G","Cháu bị đuổi khỏi khu, mà vẫn giữ lời cho người khác.",.45,'w',()=>S1('tiem','G',{m:'soft'},{z:1.14}),''],
+["K","Bố cháu dạy, đã hứa thì phải giữ. Bố cháu mất lâu rồi.",.5,'s',()=>S1('tiem','K',{m:'sad'},{z:1.16}),''],
+["R","Trên đường về, Bin cứ nhẩm đi nhẩm lại.",.4,'w',()=>PR('san',()=>{},1.06),''],
+["N","Bà ơi. Người mượn chìa phải là người Hưng quen. Và cần lấy hàng trong kho.",.4,'q',()=>S1('san','N',{m:'n'},{y:820}),''],
+["G","Trong kho chẳng có hàng của ai cả. Chỉ có cái đèn.",.45,'q',()=>S1('san','G',{m:'cold'},{z:1.16}),''],
+["R","Đúng lúc ấy, bà Hạnh đi ngang qua, vén tóc lên.",.4,'t',()=>S1('san','B',{m:'smile'}),''],
+["R","Trên tai bà, một đôi hoa tai mới tinh, lấp lánh.",.5,'t',()=>PR('san',()=>{hoatai(540,880,1.6)},1.14),'Q'],
+["N","Bà Hạnh ơi, hoa tai đẹp thế ạ. Bà mới mua à?",.35,'q',()=>S1('san','N',{m:'smile'},{y:820}),''],
+["B","À, con trai bà gửi về biếu Tết. Trẻ con hỏi lắm thế.",.4,'s',()=>S1('san','B',{m:'fear',sweat:1},{z:1.16}),'L'],
+["G","Con trai bà ấy, Tết năm nay không về được. Tôi nghe bà ấy kể từ tháng trước.",.5,'t',()=>S2('san','G',{m:'cold'},'N',{m:'shock'}),'H@e'],
+["R","Theo bạn, đôi hoa tai mới của bà Hạnh từ đâu ra? Con trai gửi, hay tiền từ chiếc đèn?",3.4,'e',()=>END('HOA TAI TỪ ĐÂU?','CON GỬI','TIỀN BÁN ĐÈN','TẬP 6: ĐÔI HOA TAI MỚI',E1('B','smile'),E2('B','fear')),'']];

@@ -1,0 +1,23 @@
+let EPN=7;
+EP=[
+["R","Sáng ba mươi Tết. Cả khu tập thể kéo nhau ra phòng trọ của Hưng.",.4,'h',()=>{Z.S(bg('tiem'),()=>{thinh(330,800,1.3,{...Z.o,m:'angry'});hung(760,800,1.3,{...Z.o,m:'sad'})},{z1:1.1});HK('CÁI BỌC','CỦA HƯNG')},''],
+["L","Hưng! Cái bọc hôm qua cậu vác từ tiệm đồ cũ đâu? Mở ra cho mọi người xem!",.4,'t',()=>S1('tiem','L',{m:'angry'},{z:1.14}),''],
+["K","Bác ơi, cháu xin bác. Đây là chuyện riêng của cháu.",.4,'s',()=>S1('tiem','K',{m:'sad'}),''],
+["Y","Bác Thịnh ơi, mình cứ nghe anh ấy nói đã. Tết nhất ai lại làm thế.",.35,'q',()=>S1('tiem','Y',{m:'sad'}),''],
+["B","Riêng cái gì. Có tật giật mình!",.35,'t',()=>S1('tiem','B',{m:'angry',sweat:1}),''],
+["R","Bà Hạnh nói to nhất, nhưng tay bà cứ nắm chặt vạt áo.",.45,'q',()=>S1('tiem','B',{m:'fear'},{z:1.18}),''],
+["R","Ông Thịnh giật lấy cái bọc, mở tung ra.",.4,'t',()=>PR('tiem',()=>{bocto(540,900,1.4)},1.12),'P'],
+["R","Bên trong, đúng là chiếc đèn kéo quân khung đồng.",.6,'q',()=>PR('tiem',()=>{denkq(540,820,1.15,Z.t,0)},1.14),'Q'],
+["L","Bắt được quả tang! Còn chối nữa không?",.35,'t',()=>S1('tiem','L',{m:'angry'},{z:1.18,s:2}),'L'],
+["R","Hưng không cãi. Anh chỉ đứng im, mắt nhìn chiếc đèn.",.5,'s',()=>S1('tiem','K',{m:'sad'},{y:860}),''],
+["N","Bà ơi, sao anh Hưng không nói gì?",.35,'q',()=>S1('tiem','N',{m:'sad'},{y:820}),''],
+["N","Anh Hưng tốt lắm. Hôm trước anh còn chở cháu đi học nhờ.",.35,'s',()=>S1('tiem','N',{m:'sad'},{y:820}),''],
+["G","Người có lỗi thì hay cãi. Người im lặng thế này, thường đang giữ cho ai đó.",.45,'w',()=>S1('tiem','G',{m:'n'},{z:1.14}),''],
+["G","Hưng. Cháu mua lại chiếc đèn này ở tiệm, phải không?",.4,'q',()=>S2('tiem','G',{m:'soft'},'K',{m:'sad'}),''],
+["K","Vâng. Hết sạch tiền Tết của cháu. Cháu định đợi mọi người bớt giận rồi mới mang về.",.45,'s',()=>S1('tiem','K',{m:'cry'}),''],
+["L","Nói dối! Ai lại bỏ tiền chuộc đồ không phải của mình?",.35,'t',()=>S1('tiem','L',{m:'angry'}),''],
+["R","Bà Tư không cãi lại. Bà cúi xuống, lau lớp bụi trên thanh khung đồng.",.45,'w',()=>PR('tiem',()=>{denkq(540,820,1.3,Z.t,0)},1.18),''],
+["R","Dưới lớp bụi, có hai chữ khắc rất nhỏ.",.5,'q',()=>PR('tiem',()=>{khac86(540,900,1.2)},1.16),'Q'],
+["G","T chấm, tám sáu.",.6,'q',()=>S1('tiem','G',{m:'shock'},{z:1.2}),'L'],
+["R","Bà Tư đứng thẳng dậy. Bà đã nhớ ra người làm chiếc đèn này.",.6,'t',()=>S2('tiem','G',{m:'shock'},'K',{m:'sad'}),'H@e'],
+["R","Theo bạn, Hưng bỏ tiền chuộc đèn vì sao? Vì muốn chạy tội, hay vì chiếc đèn là của người thân?",3.4,'e',()=>END('VÌ SAO HƯNG CHUỘC ĐÈN?','CHẠY TỘI','CỦA NGƯỜI THÂN','TẬP 8: T.86',E1('K','sad'),E2('K','cry')),'']];
