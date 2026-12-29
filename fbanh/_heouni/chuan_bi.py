@@ -4,7 +4,7 @@ Thư mục đã tải chứa <ma>.json và <ma>.mp4.p00, .p01... (đúng tên tr
 import sys, os, re, json, glob, hashlib, subprocess, datetime as dt
 GOC = os.path.dirname(os.path.abspath(__file__)); YT = os.path.join(GOC, "..", "_youtube")
 VN = dt.timezone(dt.timedelta(hours=7))
-# ngày trong mã là ngày Mỹ (miền Đông, mùa đông UTC-5)
+# ngày trong mã chỉ để xếp thứ tự trước sau; giờ đăng là giờ Mỹ (miền Đông, mùa đông UTC-5)
 GIO_MY = {"silly": 9, "choice": 15, "zodiac": 18, "life": 20, "odd": 22}
 KHO = "https://raw.githubusercontent.com/trananhtqta-bot/trananhtqta-bot.github.io/heouni-tam/"
 MA = re.compile(r"^heouni-(\d{8})-(silly|choice|zodiac|life|odd)(-v\d+)?$")
@@ -38,6 +38,7 @@ def main():
     co = {goc(v["ma"]) for v in q if v["ma"].startswith("heouni-")} | {goc(m) for m in xong if m.startswith("heouni-")}
     dung_gio = {v["gio"] for v in q if v["kenh"] == "possum_moi" and v.get("gio")}
     som = dt.datetime.now(VN) + dt.timedelta(minutes=40); them, loi = [], []
+    nay_my = dt.datetime.now(dt.timezone(dt.timedelta(hours=-5))).strftime("%Y%m%d")
     cu = {}
     for f in glob.glob(os.path.join(thu, "heouni-*.json")):
         ma = os.path.basename(f)[:-5]
@@ -48,8 +49,8 @@ def main():
         if goc(ma) in co: continue
         if len(them) >= toi_da: break
         try:
-            j = json.load(open(os.path.join(thu, ma + ".json"))); s = kiem(thu, ra, ma, j); ngay, loai = MA.match(ma).groups()[:2]; g = gio(ngay, loai)
-            while g < som or g.isoformat() in dung_gio: g += dt.timedelta(days=1)  # trễ giờ thì dời sang ngày kế còn trống
+            j = json.load(open(os.path.join(thu, ma + ".json"))); s = kiem(thu, ra, ma, j); ngay, loai = MA.match(ma).groups()[:2]; g = gio(nay_my, loai)  # xếp nối tiếp vào ô trống sớm nhất, không chờ ngày trong mã
+            while g < som or g.isoformat() in dung_gio: g += dt.timedelta(days=1)  # giờ này đã qua hoặc đã có video thì sang ngày kế
             dung_gio.add(g.isoformat())
             q.append({"ma": goc(ma), "kenh": "possum_moi", "file": KHO + ma + ".mp4", "tieu_de": j["tieu_de"], "mo_ta": j["mo_ta"], "the": j.get("the", [])[:15], "muc": str(j.get("muc", "24")), "tieng": "en-US", "gio": g.isoformat(), "che_do": "public", "bia_giay": j.get("bia_giay", 1)})
             them.append((goc(ma), g.isoformat(), s, j["tieu_de"]))
