@@ -559,7 +559,7 @@ V["bg16"]=("A",[
 ("con","Con bé đáp luôn: vì mẹ là người chụp mà bố.",None),
 ("may","Anh mở điện thoại của vợ. Trong đó, toàn là ảnh anh. Anh ngủ gật ôm con. Anh sửa xe. Anh cười.",None),
 ("lang","Hoá ra cả năm nay, vẫn có một người lặng lẽ nhìn mình như thế.",None),
-("hen","Anh dựng điện thoại lên bàn, hẹn mười giây, rồi kéo vợ đứng vào giữa.","Anh dựng điện thoại lên bàn, hẹn 10 giây, rồi kéo vợ đứng vào giữa."),
+("hen","Anh dựng điện thoại lên bàn, hẹn mười giây, rồi kéo vợ vào chụp cùng.","Anh dựng điện thoại lên bàn, hẹn 10 giây, rồi kéo vợ vào chụp cùng."),
 ("dep","Vợ vuốt vội mái tóc: em đang mặc đồ ở nhà mà. Anh bảo: đẹp rồi.",None),
 ("ket","Trong điện thoại của bạn, người hay chụp ảnh cho cả nhà, năm nay có được mấy tấm?",None),
 ])
