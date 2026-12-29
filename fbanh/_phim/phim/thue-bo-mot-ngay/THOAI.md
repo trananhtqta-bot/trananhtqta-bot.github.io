@@ -104,6 +104,192 @@ R: Ngân tưởng thế là hết. Nào ngờ, bà Phượng nắm chặt lấy 
 B: Cưới! Cưới ngay tuần sau cũng được!
 R: Vì sao bà đổi ý nhanh thế? Vì hối hận, hay vì sợ ông nói ra chuyện cũ?
 
+## Tập 5: Bố cháu đi tìm ai?
+R: Tối chủ nhật, nhà bà Phượng dọn cơm thịnh soạn, mời ông Khiêm như mời khách quý.
+B: Anh Khiêm, chuyện cũ qua rồi. Giờ mình là thông gia, người một nhà cả.
+P: Tôi đến vì con bé. Chuyện cũ, tôi không đến để nói.
+R: Bà Phượng thở phào. Ông Cường thì cứ cúi mặt, không dám nhìn ai.
+K: Bố ơi, sao hôm trước bố gọi bác Khiêm là thầy?
+L: Ngày xưa, bố học nghề bạc ở xưởng của thầy. Ngay trong ngôi nhà này.
+R: Đạt và Ngân nhìn nhau. Ông Cường kể tiếp, giọng nhỏ dần.
+L: Năm ấy, xưởng nhận làm đôi hạc bạc cho đình làng. Đêm trước hôm giao, đôi hạc biến mất.
+L: Thầy đứng ra nhận: tôi làm mất, tôi đền. Rồi thầy bán cả nhà, cả xưởng để đền làng.
+B: Thôi ông kể làm gì chuyện mấy chục năm rồi! Ăn đi cho nóng.
+R: Bà gắp vội một miếng thịt, đặt vào bát ông Khiêm. Tay bà hơi run.
+H: Bác bán nhà đền làng. Thế bác có lấy đôi hạc ấy không ạ?
+P: Tôi chưa bao giờ lấy của ai cái gì.
+R: Ông nói chắc nịch. Nhưng mắt ông, cứ nhìn mãi vào chiếc trâm chim sẻ trên tóc Ngân.
+R: Tiễn khách ra cổng, ông Khiêm đi cạnh Ngân. Cạnh đôi hạc thạch cao xấu xí.
+P: Chiếc trâm cài tóc ấy, ai làm cho cháu?
+H: Bố cháu làm cho mẹ cháu. Mẹ để lại cho cháu.
+P: Bố cháu, có phải tên là Sơn không?
+H: Sao bác biết tên bố cháu?
+P: Bố cháu dạo này, có khoẻ không?
+H: Bố cháu mất rồi bác ạ. Mất từ trước khi cháu ra đời.
+H: Mẹ bảo, bố đi tìm thầy của bố. Đi mãi, không về nữa.
+R: Ông Khiêm ngồi sụp xuống trước cổng. Hai tay ông run lên.
+P: Sơn ơi. Sao con lại đi tìm thầy?
+R: Sơn đi tìm thầy để làm gì? Để xin lỗi, hay để nói ra một sự thật?
+
+## Tập 6: Chiếc lông hạc
+R: Sáng thứ hai, chỗ sửa giày ở cổng chợ, trống trơn.
+G: Hai mươi năm nay, mưa bão ông ấy cũng ngồi. Hôm nay là lần đầu đấy.
+N: Con biết nhà ông ấy! Cuối ngõ chợ, cái phòng trọ có cây khế.
+R: Ngân bưng bát bún cá, đi tìm. Cửa phòng trọ khép hờ.
+H: Bác Khiêm ơi, cháu mang bún cho bác đây.
+R: Không ai trả lời. Trong phòng chỉ có cái giường gỗ, và một chiếc hòm đồ nghề.
+R: Hòm mở. Bên trong là bộ đồ nghề thợ bạc. Hai mươi tám năm không dùng, mà vẫn sáng bóng.
+H: Bác bảo bác chỉ biết sửa giày cơ mà.
+R: Dưới đáy hòm, bọc trong mảnh vải đỏ, là một chiếc lông chim bằng bạc.
+R: Ngân lật mặt sau. Có khắc một con chim sẻ nhỏ xíu.
+H: Chim sẻ. Giống hệt cái trâm của mẹ.
+P: Đặt xuống đi cháu.
+R: Ông Khiêm đứng ở cửa, tay xách túi rau. Không biết ông đứng đấy từ bao giờ.
+H: Bác ơi, cái lông này, là của đôi hạc bạc đình làng, phải không bác?
+P: Phải. Chính là nó.
+H: Chim sẻ là dấu của bố cháu. Sao nó lại nằm trong hòm của bác?
+P: Cháu ngồi xuống đã.
+R: Ông ngồi xuống mép giường. Rất lâu, ông không nói gì.
+P: Hai mươi tám năm nay, bác chưa cho ai xem nó.
+H: Bác giữ nó suốt từng ấy năm. Vậy là, bác lấy đôi hạc thật à?
+R: Ông Khiêm ngẩng lên. Ông chỉ nói thật. Mà sự thật này, nói ra là có người đau.
+R: Theo bạn, ông Khiêm sẽ trả lời thế nào? Nhận là mình lấy, hay nói ra chuyện của người khác?
+
+## Tập 7: Trả hợp đồng
+P: Không. Bác không lấy. Bác tìm thấy nó, trong hòm đồ nghề của bố cháu.
+R: Đêm đôi hạc mất, ông Khiêm thấy chiếc lông này trong hòm của Sơn, học trò út.
+P: Lúc ấy mẹ cháu đang mang bầu. Nhà túng lắm. Bác nghĩ, chắc nó cần tiền.
+P: Nên bác giấu đi, rồi đứng ra nhận là bác làm mất.
+H: Tức là, hai mươi tám năm nay, bác nghĩ bố cháu là kẻ trộm?
+P: Phải. Bác đã nghĩ như thế.
+R: Ngân đứng bật dậy. Bát bún đổ tung ra sàn.
+H: Bố cháu đi tìm bác, đến lúc mất vẫn chưa tìm được. Thế mà bác nghĩ bố cháu như thế.
+R: Cô rút tờ năm trăm nghìn, đặt lên giường.
+H: Hợp đồng chấm dứt. Cháu không thuê bác nữa.
+R: Cánh cửa đóng sầm. Ông Khiêm ngồi lặng, tay nắm chặt chiếc lông hạc.
+R: Cùng lúc ấy, ở nhà bà Phượng, có một vị khách không mời mà đến.
+T: Chào bà chủ tiệm bạc. Nợ đến hạn rồi, bà định trả bằng gì?
+R: Đây là Long, người cho bà Phượng vay tiền làm ăn. Cũng là anh trai của Kiều.
+B: Cậu Long, cho tôi khất ít hôm. Tôi sắp có thông gia rồi.
+T: Được. Tôi cho bà đến đúng ngày ăn hỏi. Hôm ấy không trả, thì cả họ cùng biết.
+R: Kiều đứng sau cánh cửa bếp, nghe không sót một câu.
+T: Mà bà đừng quên. Con hạc kia, vẫn đang nằm trong két nhà tôi.
+Y: Con hạc nào, trong két nhà anh?
+R: Kiều nhìn ra cổng. Đôi hạc thạch cao xấu xí vẫn đứng đó, đủ cả hai con.
+R: Đôi hạc ở cổng vẫn đủ. Vậy con hạc trong két nhà Long, là hạc thật, hay hạc giả?
+
+## Tập 8: Ông bố đến không ai mời
+R: Ngày ăn hỏi. Nhà trai đông đủ. Nhà gái, chỉ có mỗi cô dâu.
+R: Quán bún chật, bà Phượng bảo làm luôn ở nhà bà. Ngân đi bộ sang, một mình.
+G: Con bé tội thật. Không có lấy một người lớn đứng cạnh.
+B: Không có bố thì thôi. Ta làm nhanh cho xong.
+R: Đúng lúc ấy, ngoài cổng có tiếng dép lẹp xẹp.
+R: Ông Khiêm. Áo vest cũ, tay xách một gói giấy đỏ.
+H: Bác. Cháu trả tiền, chấm dứt hợp đồng rồi mà.
+P: Hợp đồng ghi thuê bố một ngày. Có ghi là ngày nào đâu.
+P: Hôm nay, bác dùng nốt ngày ấy.
+R: Ngân cắn môi, mắt đỏ hoe. Cô gật đầu.
+R: Lễ vừa bắt đầu, thì Long bước vào. Không ai mời hắn.
+T: Đến hạn rồi bà Phượng. Tiền đâu?
+R: Rồi hắn nhìn thấy ông Khiêm. Hắn bật cười.
+T: Ông này mà làm bố cô dâu à? Cả tỉnh ai chẳng biết, ông ta làm mất đôi hạc bạc của đình!
+T: Mất hay lấy, ai mà biết được. Nhà gái thế này, nhà trai cưới làm gì!
+R: Cả nhà xôn xao. Ông Khiêm đứng im. Ông không cãi một câu.
+R: Chỉ có ông Cường, bỗng đứng phắt dậy, đi thẳng ra cổng.
+L: Hai mươi tám năm rồi. Đủ rồi.
+R: Ông cầm lấy cái búa, đập thẳng vào con hạc thạch cao.
+R: Thạch cao vỡ vụn. Bên trong, sáng loá lên màu bạc.
+B: Ông. Ông bảo tôi là ông nấu chảy rồi cơ mà!
+R: Bạc của đình, sao lại nằm ở cổng nhà ông Cường? Ông Cường lấy, hay đang giấu cho ai?
+
+## Tập 9: Trò nhận tội thay
+R: Cả nhà lặng đi. Con hạc vỡ toác, nằm giữa cổng, sáng lên màu bạc.
+T: Bạc của đình đây rồi. Ông Cường, ông giải thích thế nào?
+R: Ông Cường buông cái búa. Ông nhìn vợ một cái, rồi quay ra trước mọi người.
+L: Là tôi. Hai mươi tám năm trước, chính tôi lấy đôi hạc.
+B: Ông. Ông nói cái gì thế?
+L: Tôi lấy, tôi giấu. Thầy tôi phải mang tiếng thay. Mọi người cứ trách tôi đây này.
+R: Bà Phượng mặt trắng bệch. Bà há miệng, mà không nói thêm được câu nào.
+R: Ông Khiêm bước tới. Ông cúi xuống, nhặt một mảnh thạch cao, ngắm rất lâu.
+P: Cường. Con đang nói dối, phải không?
+L: Thầy. Thầy đừng hỏi nữa.
+P: Thầy nghe giọng con là biết. Hai mươi tám năm trước, thầy cũng đứng giữa sân này, nhận một việc thay người khác.
+P: Và thầy đã nhận nhầm người.
+R: Ngân đứng sững. Người mà ông Khiêm nhận tội thay ngày ấy, chính là bố cô.
+H: Ngày xưa bác nhận thay bố cháu. Hôm nay ông Cường lại nhận thay cho ai?
+R: Không ai trả lời. Nhưng mọi ánh mắt, cứ lần lượt quay về phía bà Phượng.
+T: Nhà các người tự xử với nhau. Còn nợ của tôi, vẫn là nợ.
+R: Đạt nhặt cái búa lên. Con hạc thứ hai, cũng phải xem cho rõ.
+R: Choang. Chỉ toàn thạch cao, đặc từ đầu đến chân.
+K: Sao lại thế? Đôi hạc bạc, phải có hai con chứ?
+P: Đúng. Đình đặt hai con. Thầy làm đủ cả hai con.
+R: Chỉ có Kiều, lặng lẽ quay sang nhìn anh trai mình.
+R: Một con hạc bạc đã ở đây. Vậy con còn lại, giờ đang nằm trong tay ai?
+
+## Tập 10: Tờ giấy cầm đồ
+R: Đêm ấy, khách về hết. Ngân ngồi một mình ở bậc cổng, cạnh con hạc vỡ.
+R: Kiều bước ra, tay cầm điện thoại, giọng run run.
+Y: Chị Ngân. Em biết, nói ra thì anh em sẽ giận em lắm.
+Y: Đây là ảnh em chụp trong két nhà em. Một tờ giấy cầm đồ, từ hai mươi tám năm trước.
+R: Trên tờ giấy ghi rõ: cầm một con hạc bạc. Người đem cầm, ký tên là Phượng.
+H: Bà Phượng? Vậy con hạc thứ hai, là chính bà ấy đem đi cầm?
+Y: Người nhận cầm là bố em. Đây là cuốn sổ của bố, ghi rõ từng ngày.
+R: Ngân lật cuốn sổ. Ngày cầm hạc, đúng hai hôm sau cái đêm đôi hạc biến mất.
+R: Ông Khiêm ngồi ngoài hiên, nghe hết. Ông không nói gì.
+R: Đúng lúc ấy, bà Phượng bước ra. Bà nhìn chằm chằm vào chiếc trâm trên tóc Ngân.
+B: Cái trâm ấy. Con chim sẻ khắc dưới chân. Cô là con của Sơn?
+H: Vâng. Bố cháu tên là Sơn.
+R: Bà Phượng chao đảo, phải vịn tay vào cột cổng.
+B: Thằng Sơn có con gái rồi cơ à? Thế nó đâu?
+H: Bố cháu mất rồi. Mất từ trước khi cháu ra đời.
+R: Bà Phượng ngồi thụp xuống. Cả đêm nay, đây là lần đầu bà không cãi một lời.
+P: Cô có điều gì muốn nói với con bé, thì nói đi.
+B: Mọi người vào nhà đi. Tôi muốn nói chuyện riêng, với một mình con bé.
+R: Cánh cửa khép lại. Bên ngoài, ông Khiêm vẫn ngồi đó, cạnh con hạc vỡ.
+R: Bà Phượng sẽ nói gì với Ngân? Một lời xin lỗi thật lòng, hay lại là một cái bẫy?
+
+## Tập 11: Cả chợ đi đóng phim
+R: Ba hôm sau. Bà Phượng đã kể hết với Ngân: chính bà lấy đôi hạc, chính bà bỏ chiếc lông vào hòm của Sơn.
+R: Giờ chỉ còn một việc: đưa con hạc thứ hai, từ két nhà Long, trở về đình.
+G: Để đấy cho tôi. Ngày trẻ tôi đi hát chèo, đóng vai bà nhà giàu là sở trường đấy nhé.
+R: Kế hoạch thế này. Cô Hợi đóng vai một bà khách giàu, mê đồ cổ bằng bạc.
+R: Thằng Tôm đóng vai cháu của bà khách. Vai này thì khỏi phải tập.
+N: Cháu là cháu thật mà! Bà ơi, đóng phim thì bà trả cháu bao nhiêu?
+R: Còn ông Khiêm, lại được thuê. Lần này, thuê làm thợ xem bạc.
+P: Tôi nhận. Nhưng vẫn như cũ: tôi không nói câu nào sai sự thật.
+R: Long mắc bẫy rồi. Hắn hẹn gặp ở quán trà đá, tay ôm một chiếc hộp gỗ.
+T: Hạc bạc thời xưa, cả tỉnh này chỉ còn một con. Bà trả được bao nhiêu?
+G: Phải có thợ xem đã chứ. Ông thợ, ông xem giúp tôi.
+R: Ông Khiêm lật con hạc lên. Dưới chân nó, có khắc một hạt thóc nhỏ xíu.
+P: Bạc thật. Con hạc này, chính tay tôi làm ra.
+T: Ông nói cái gì? Ông là ai?
+P: Tôi là Khiêm. Người thợ chính của xưởng bạc, hai mươi tám năm trước.
+R: Long biết mình bị lừa. Hắn ôm cái hộp, chạy một mạch ra bờ sông.
+T: Đứng lại! Ai bước thêm một bước, tôi ném nó xuống sông!
+R: Cả chợ đứng sững. Con hạc bạc, chơi vơi trên tay Long, ngay trên dòng nước.
+R: Long có dám ném con hạc xuống sông không? Và ai sẽ là người giữ được nó?
+
+## Tập 12: Hợp đồng trọn đời
+R: Long không ném. Kiều đã đứng chắn ngay trước mặt anh, dang hai tay ra.
+Y: Anh ơi. Bố mình nhận cầm để làm ăn, chứ có phải để giữ của đình mãi đâu. Trả về đình đi anh.
+R: Long đứng rất lâu. Rồi hắn đặt chiếc hộp xuống đất, quay đi, không nói một lời.
+R: Một tháng sau. Đôi hạc bạc, sạch lớp thạch cao, được rước về đình làng.
+R: Dưới chân một con là hạt thóc của thầy. Dưới chân con kia, là con chim sẻ của trò.
+B: Tôi là người lấy đôi hạc. Tôi đã đổ tội cho Sơn, để thầy Khiêm mang tiếng suốt hai mươi tám năm.
+B: Tôi xin lỗi cả làng. Xin lỗi thầy Khiêm. Và xin lỗi Sơn.
+R: Chiều ấy, bà Phượng ra thắp hương trước mộ Sơn. Ngân đứng bên cạnh, lặng lẽ.
+R: Rồi đến ngày cưới. Ông Khiêm lại mặc bộ vest ấy. Lần này, không còn cái mác nào.
+R: Ông dắt tay Ngân, đi giữa hai hàng người của cả chợ.
+H: Bác ơi. Hợp đồng cũ hết hạn rồi. Cháu muốn thuê bác thêm một lần nữa.
+P: Thuê bao lâu?
+H: Trọn đời ạ. Giá là mỗi sáng một bát bún cá.
+P: Bác nhận. Và như cũ, bác không nói câu nào sai sự thật.
+P: Thế nên bác nói thật luôn: bún cá của cháu, bác thấy ngon nhất chợ.
+R: Cả nhà cười ầm lên. Ông Cường đứng ở góc sân, lén lau nước mắt.
+G: Mà khoan. Cái tờ rơi cho thuê bố hôm trước, ai dán ở quán bún thế? Tôi có dán đâu!
+R: Không ai trả lời. Chỉ có ông Cường, khẽ quay mặt đi, mỉm cười.
+R: Theo bạn, ai đã dán tờ rơi cho thuê bố? Hết phim. Cảm ơn bạn đã xem đến tập cuối.
+
 ## Còn treo sau tập 4 (tập sau phải nối)
 - Tập 5 mở ngay tối chủ nhật: vì sao bà Phượng đòi cưới gấp (sợ ông Khiêm nói ra chuyện đôi hạc bạc).
 - Ông Cường quỳ xin lỗi ở tập 3: khán giả mới biết "nợ một lời xin lỗi", chưa biết vì sao. Ông Khiêm chưa trả lời ông Cường câu nào trên hình.

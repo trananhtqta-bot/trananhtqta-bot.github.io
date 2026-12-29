@@ -1,0 +1,25 @@
+let EPN=6;
+const GC='goc',TD='trada',PT='phong';
+EP=[
+["R","Sáng thứ hai, chỗ sửa giày ở cổng chợ, trống trơn.",.5,'q',()=>{PR(GC,()=>{grade('#8a9ab8',.25)},1.12);HK('CỔNG CHỢ VẮNG','ÔNG KHIÊM BỎ HÀNG')},'H'],
+["G","Hai mươi năm nay, mưa bão ông ấy cũng ngồi. Hôm nay là lần đầu đấy.",.4,'d',()=>S1(TD,'G',{m:'n'},{f:bantra}),''],
+["N","Con biết nhà ông ấy! Cuối ngõ chợ, cái phòng trọ có cây khế.",.4,'h',()=>S1(TD,'N',{m:'smile'},{s:1.6}),''],
+["R","Ngân bưng bát bún cá, đi tìm. Cửa phòng trọ khép hờ.",.4,'q',()=>Z.S(bg(PT),()=>{ngan(540,800,1.5,{...Z.o,m:'n'});bun(540,1180,.75,Z.t)},{z1:1.1}),'D@.3 D@1'],
+["H","Bác Khiêm ơi, cháu mang bún cho bác đây.",.5,'w',()=>S1(PT,'H',{m:'soft'},{f:()=>bun(540,1180,.75,Z.t)}),'K'],
+["R","Không ai trả lời. Trong phòng chỉ có cái giường gỗ, và một chiếc hòm đồ nghề.",.4,'q',()=>PR(PT,()=>{homdo(760,1150,.8,0)},1.1),''],
+["R","Hòm mở. Bên trong là bộ đồ nghề thợ bạc. Hai mươi tám năm không dùng, mà vẫn sáng bóng.",.45,'d',()=>PR(PT,()=>{homdo(540,1050,1.4,Z.u>.6);NH('ĐỒ NGHỀ THỢ BẠC','#5a6a8a',1,420)},1.16),'P@.6'],
+["H","Bác bảo bác chỉ biết sửa giày cơ mà.",.4,'q',()=>S1(PT,'H',{m:'shock'},{z:1.16}),''],
+["R","Dưới đáy hòm, bọc trong mảnh vải đỏ, là một chiếc lông chim bằng bạc.",.4,'d',()=>PR(PT,()=>{vaido(540,1100,1.4);const q=ez((Z.u-.8)/1);longvu(540,1040-120*q,(.6+.5*q),.3-.3*q)},1.14),'B@1'],
+["R","Ngân lật mặt sau. Có khắc một con chim sẻ nhỏ xíu.",.4,'q',()=>{Z.S(bg(PT),()=>{grade('#2a2018',.5);longvu(540,900,1.9,.1,1);const q=bk((Z.u-Z.d*.5)/.3);if(q>0)G(540+28*1.9*1.0+17,900+150*1.9-10,q+.001,0,()=>O(0,0,90,70,null,10,'#ff4d62'))},{z1:1.12})},'Q'],
+["H","Chim sẻ. Giống hệt cái trâm của mẹ.",.5,'s',()=>Z.S(bg(PT),()=>{ngan(400,780,1.5,{...op('H',{m:'shock'},.4)});longvu(830,900,.9,.2,1)},{z1:1.1}),''],
+["P","Đặt xuống đi cháu.",.4,'q',()=>Z.S(bg(PT),()=>{khiem(540,760,1.7,{...op('P',{m:'cold'},0)});grade('#3a2a18',.25)},{z1:1.16}),'H'],
+["R","Ông Khiêm đứng ở cửa, tay xách túi rau. Không biết ông đứng đấy từ bao giờ.",.4,'q',()=>S2(PT,'P',{m:'cold'},'H',{m:'fear',sweat:1}),''],
+["H","Bác ơi, cái lông này, là của đôi hạc bạc đình làng, phải không bác?",.45,'t',()=>S1(PT,'H',{m:'fear'},{f:()=>longvu(820,1150,.55,-.2,1)}),''],
+["P","Phải. Chính là nó.",.6,'q',()=>S1(PT,'P',{m:'cold'},{z:1.24,s:2}),'H@e'],
+["H","Chim sẻ là dấu của bố cháu. Sao nó lại nằm trong hòm của bác?",.4,'t',()=>S1(PT,'H',{m:'angry'},{z:1.16}),''],
+["P","Cháu ngồi xuống đã.",.4,'q',()=>S1(PT,'P',{m:'sad'}),''],
+["R","Ông ngồi xuống mép giường. Rất lâu, ông không nói gì.",.5,'s',()=>Z.S(bg(PT),()=>{khiem(330,880,1.3,{...Z.o,m:'sad',ly:.6,km:1});ngan(790,800,1.2,{...Z.o,m:'n',lx:-.6})},{z1:1.1}),'Q'],
+["P","Hai mươi tám năm nay, bác chưa cho ai xem nó.",.45,'s',()=>S1(PT,'P',{m:'sad',km:1},{f:()=>longvu(820,1160,.55,-.2,1)}),''],
+["H","Bác giữ nó suốt từng ấy năm. Vậy là, bác lấy đôi hạc thật à?",.6,'t',()=>S1(PT,'H',{m:'cry'},{z:1.2,s:1.75}),'H@e'],
+["R","Ông Khiêm ngẩng lên. Ông chỉ nói thật. Mà sự thật này, nói ra là có người đau.",.5,'d',()=>S1(PT,'P',{m:'cold',km:1,kk:1},{z:1.22,s:2}),'Q'],
+["R","Theo bạn, ông Khiêm sẽ trả lời thế nào? Nhận là mình lấy, hay nói ra chuyện của người khác?",3.4,'e',()=>END('ÔNG KHIÊM SẼ NÓI GÌ?','NHẬN LÀ MÌNH','NÓI RA NGƯỜI KHÁC','TẬP 7: TRẢ HỢP ĐỒNG',E1('P','sad',{km:1}),E2('H','cry')),'']];
