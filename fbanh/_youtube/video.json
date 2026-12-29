@@ -105,7 +105,7 @@
   "tom": "Đất mặt đường mà giá rẻ hơn hẳn xung quanh? Khoan vội mừng.",
   "bia": "bia/oRGFwg_ZHS0.jpg",
   "luc": "2026-12-30T13:00:00Z",
-  "giay": 0
+  "giay": 44
  },
  {
   "id": "hlRDdtr7Ry0",
@@ -114,7 +114,7 @@
   "tom": "3 con giáp tiền đến muộn, nhưng đã đến là ở lại rất lâu. Xem hạng 1 có phải tuổi bạn không?",
   "bia": "bia/hlRDdtr7Ry0.jpg",
   "luc": "2026-12-30T13:00:00Z",
-  "giay": 0
+  "giay": 30
  },
  {
   "id": "EY4oeBsoaSs",
@@ -132,7 +132,7 @@
   "tom": "Sáng mai có dậy sớm không? 🎯",
   "bia": "bia/K78yd2GVREQ.jpg",
   "luc": "2026-12-30T12:45:00Z",
-  "giay": 0
+  "giay": 27
  },
  {
   "id": "cBRH2goOfZg",
@@ -141,7 +141,7 @@
   "tom": "Bạn quay về năm 1993, đúng một ngày, và thấy bố mẹ mình lúc còn chưa quen nhau. Bố cứ ngồi im, mẹ sắp ra về, và bạn bắt đầu mờ dần.",
   "bia": "bia/cBRH2goOfZg.jpg",
   "luc": "2026-12-30T08:00:00Z",
-  "giay": 0
+  "giay": 50
  },
  {
   "id": "SKjswGW0qpY",
@@ -150,7 +150,7 @@
   "tom": "Căn phòng này đang mời từng đứa ra ngoài. 🌀",
   "bia": "bia/SKjswGW0qpY.jpg",
   "luc": "2026-12-30T08:00:00Z",
-  "giay": 0
+  "giay": 36
  },
  {
   "id": "ypLOftxVRLg",
@@ -261,22 +261,22 @@
   "giay": 40
  },
  {
+  "id": "8cN7c4aPmlM",
+  "kenh": "phim",
+  "ten": "Thuê Bố Một Ngày - Tập 4: Bố thuê bị bắt quả tang giữa chợ",
+  "tom": "Đại gia ngành giày hoá ra ngồi khâu dép ở cổng chợ. Bà Phượng huỷ cưới, cho tới khi ông bỏ kính ra và hỏi đúng một câu.",
+  "bia": "bia/8cN7c4aPmlM.jpg",
+  "luc": "2026-12-29T14:00:29Z",
+  "giay": 89
+ },
+ {
   "id": "DgRlEhM67ys",
   "kenh": "be_go",
   "ten": "48 câu hỏi, câu nào khó trả lời nhất?",
   "tom": "Có câu đọc xong mình gật đầu liền. Và có một câu, đọc xong chỉ muốn úp lại.",
   "bia": "bia/DgRlEhM67ys.jpg",
-  "luc": "2026-12-29T14:30:00Z",
+  "luc": "2026-12-29T14:00:00Z",
   "giay": 38
- },
- {
-  "id": "5qK1Rih797c",
-  "kenh": "tong_hop",
-  "ten": "Ước gì tiền của bạn cũng nhân đôi như thế này",
-  "tom": "Ước gì tiền của bạn cũng như thế này. 😵",
-  "bia": "bia/5qK1Rih797c.jpg",
-  "luc": "2026-12-29T14:30:00Z",
-  "giay": 33
  },
  {
   "id": "3hNzYBjH14o",
@@ -288,13 +288,13 @@
   "giay": 52
  },
  {
-  "id": "8cN7c4aPmlM",
-  "kenh": "phim",
-  "ten": "Thuê Bố Một Ngày - Tập 4: Bố thuê bị bắt quả tang giữa chợ",
-  "tom": "Đại gia ngành giày hoá ra ngồi khâu dép ở cổng chợ. Bà Phượng huỷ cưới, cho tới khi ông bỏ kính ra và hỏi đúng một câu.",
-  "bia": "bia/8cN7c4aPmlM.jpg",
+  "id": "5qK1Rih797c",
+  "kenh": "tong_hop",
+  "ten": "Ước gì tiền của bạn cũng nhân đôi như thế này",
+  "tom": "Ước gì tiền của bạn cũng như thế này. 😵",
+  "bia": "bia/5qK1Rih797c.jpg",
   "luc": "2026-12-29T14:00:00Z",
-  "giay": 89
+  "giay": 33
  },
  {
   "id": "fA-nA_WS3-g",
