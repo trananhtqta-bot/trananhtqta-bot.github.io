@@ -41,3 +41,8 @@ Phong cách đã dùng: mau_anh_mi.jpg. Mỗi ảnh tả đủ để vẽ độc
 - Khung dựng khung30.py (ảnh Mi ở a30/, ảnh 1024x1536; vien() thẻ một dòng). Mẫu: bg13 (bản đồ điện thoại, dán màn hình bằng mặt nạ trắng), bg14 (lịch tháng thật dán lên tờ lịch trống, khoanh vòng). "giá mà anh" máy đọc hay lệch, dùng "ước gì"; "ừ, bận" cũng lệch. lai6.py: từ khoá không được có dấu phẩy, dấu |; không để | thừa ở cuối.
 - Video dài hơn 1 phút: thêm tình tiết và một nhịp lật nữa, không kéo dài bằng câu giảng; vẫn vào thẳng chuyện ở giây đầu, mỗi cảnh không quá 6 giây. Đọc giọng xong đo tổng thời lượng, chưa quá 62 giây thì viết thêm câu. Xuất ra thường nặng hơn 22MB: nén lại (ffmpeg -c:v libx264 -b:v 1700k -maxrate 2200k -bufsize 4400k -c:a copy) rồi nhìn lại hình trước khi đẩy.
 - Chuyện nào có nhắc hoặc hiện Thẻ Soi Tâm thì dùng ảnh chụp thật của anh: fbanh/_thesoitam/anh/t_01.jpg đến t_48.jpg (số lá), cách chọn ở mục Ảnh trong fbanh/_thesoitam/HUONG_DAN.md (anh dặn 28/12/2026).
+
+## 29/12/2026 [Lumy]
+- Khung khung31.py (ảnh Mi ở a31/, máy tự tìm màn hình trắng: May(ảnh,(x,y)).dan(giao diện PIL); song() thẻ sóng ghi âm có đồng hồ; nho() hồi tưởng ngả nâu). Mẫu dài hơn 1 phút: bg15 (cuộc gọi ghi âm, 75 giây), bg16 (thư viện ảnh, đếm ngược chụp, 74 giây).
+- Mỗi lượt chat anh chỉ gửi được 20 ảnh: hai video cộng lại nên tối đa 20 ảnh (mỗi video 10), để anh gửi một lần.
+- Nén bản cuối 1900k còn khoảng 19MB, hình vẫn rõ.
