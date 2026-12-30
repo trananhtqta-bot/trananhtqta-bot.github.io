@@ -1,5 +1,5 @@
 {
- "chay_luc": "2026-12-30T09:28:05+07:00",
+ "chay_luc": "2026-12-30T12:12:23+07:00",
  "loi": {},
  "page": {
   "1592493080604476": {
@@ -35,18 +35,18 @@
   "279454648582413": {
    "ten": "Mình Là Ci",
    "theo_doi": 3254,
-   "dang_hen": 4,
+   "dang_hen": 3,
    "khoa": "tốt"
   },
   "899162226820907": {
    "ten": "Nhà Đất Trần Anh",
-   "theo_doi": 146238,
+   "theo_doi": 146186,
    "dang_hen": 2,
    "khoa": "tốt"
   },
   "327225101370024": {
    "ten": "Ci",
-   "theo_doi": 5762,
+   "theo_doi": 5761,
    "dang_hen": 0,
    "khoa": "tốt"
   },
@@ -64,7 +64,7 @@
   },
   "478796995655051": {
    "ten": "Bè Gỗ Trên Sông",
-   "theo_doi": 1171,
+   "theo_doi": 1173,
    "dang_hen": 6,
    "khoa": "tốt"
   }
