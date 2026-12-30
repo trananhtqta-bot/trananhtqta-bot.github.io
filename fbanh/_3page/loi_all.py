@@ -623,7 +623,7 @@ V["bg17"]=("A",[
 V["bg18"]=("A",[
 ("mo","Gần mười hai giờ đêm, điện thoại báo: cửa nhà vừa mở khoá.","23:48 đêm, điện thoại báo: cửa nhà vừa mở khoá."),
 ("ai","Lại là thằng con trai mười sáu tuổi. Tuần này, đêm nào nó cũng về giờ ấy.","Lại là thằng con trai 16 tuổi. Tuần này, đêm nào nó cũng về giờ ấy."),
-("app","Anh mở nhật ký khoá cửa. Đi lúc mười rưỡi, về lúc gần nửa đêm. Bảy đêm liền.","Anh mở nhật ký khoá cửa. Đi lúc 22:30, về lúc gần nửa đêm. 7 đêm liền."),
+("app","Anh mở nhật ký khoá cửa. Đi lúc mười giờ rưỡi, về lúc gần nửa đêm. Suốt bảy đêm liền.","Anh mở nhật ký khoá cửa. Đi lúc 22:30, về lúc gần nửa đêm. Suốt 7 đêm liền."),
 ("mang","Anh quát: con đi chơi bời ở đâu? Nó cúi mặt, không nói câu nào.",None),
 ("nghi","Trong đầu anh, có sẵn câu trả lời rồi. Quán game. Bạn xấu. Con mình hư rồi.",None),
 ("theo","Đêm thứ tám, anh lặng lẽ đi theo con xuống sân.","Đêm thứ 8, anh lặng lẽ đi theo con xuống sân."),
