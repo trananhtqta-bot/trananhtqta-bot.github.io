@@ -1,24 +1,17 @@
 {
  "ghi_chu": "phim_dang_lam = null thi mo phim moi. Tap da hen dang moi tinh vao da_lam.",
  "phim_dang_lam": {
-  "ten": "Thuê Bố Một Ngày",
-  "ma": "thue-bo-mot-ngay",
-  "loai": "hài lật kèo, tình cảm gia đình",
+  "ten": "Bà Tư Phá Án",
+  "ma": "ba-tu-pha-an",
+  "loai": "trinh thám nhẹ, hài, tình làng nghĩa xóm ngày Tết",
   "so_tap": 12,
   "da_lam": [
    1,
    2,
    3,
-   4,
-   5,
-   6,
-   7,
-   8,
-   9,
-   10,
-   11,
-   12
-  ]
+   4
+  ],
+  "ghi_chu": "Lu2 da nop du tap 5-12 tren Drive, hen tiep theo gio trong .json"
  },
  "da_xong": [
   {
@@ -45,6 +38,13 @@
    "loai": "chuyện làng quê bí ẩn, gia đình",
    "so_tap": 12,
    "tom": "Cô lái đò tưởng đã chết 7 năm về ăn giỗ của chính mình; ai nằm trong mộ mang tên chị. Người trong mộ là Duyên, vợ chủ bãi cát; em gái lỡ lời; áo mưa vàng, hộp bánh cáy, con cá vàng là chìa khoá"
+  },
+  {
+   "ten": "Thuê Bố Một Ngày",
+   "ma": "thue-bo-mot-ngay",
+   "loai": "hài lật kèo, tình cảm gia đình",
+   "so_tap": 12,
+   "tom": "Ngân không có bố, nhà trai chê, ra chợ thuê ông Khiêm sửa giày đóng vai bố một ngày; đôi hạc bạc, trò nhận tội thay, hợp đồng trọn đời"
   }
  ],
  "ngay_da_lam": [
@@ -53,6 +53,7 @@
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31"
+  "2026-12-31",
+  "2027-01-01"
  ]
 }
