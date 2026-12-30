@@ -9,6 +9,24 @@
   "giay": 43
  },
  {
+  "id": "7DM18Cvsfyw",
+  "kenh": "phim",
+  "ten": "Bà Tư Phá Án - Tập 4: Vệt vôi dẫn tới kho",
+  "tom": "Bà Tư hỏi thẳng, ông Thịnh nhận đã giấu đèn vì lỡ làm nứt khung. Ông mở kho để trả lại, nhưng góc kho trống trơn.",
+  "bia": "bia/7DM18Cvsfyw.jpg",
+  "luc": "2027-01-01T14:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "tEv_oZbnIKk",
+  "kenh": "phim",
+  "ten": "Bà Tư Phá Án - Tập 3: Tiếng quay nửa đêm",
+  "tom": "Cô giáo Lan chỉ làm đèn giấy cho học trò. Nhưng bà Hạnh tố Hưng giữ chìa kho, và ông tổ trưởng đuổi Hưng khỏi khu ngay trước Tết.",
+  "bia": "bia/tEv_oZbnIKk.jpg",
+  "luc": "2027-01-01T13:00:00Z",
+  "giay": 0
+ },
+ {
   "id": "10N49sHSwwM",
   "kenh": "phim",
   "ten": "Bà Tư Phá Án - Tập 2: Giấy bóng kính đỏ",
@@ -45,6 +63,15 @@
   "giay": 51
  },
  {
+  "id": "iy3mb7--JJM",
+  "kenh": "tong_hop",
+  "ten": "Nếu cả thành phố biến mất, chỉ còn bạn và một ô cửa sáng đèn?",
+  "tom": "Cả thành phố trống không đã ba ngày. Đêm thứ ba, cửa sổ nhà đối diện sáng đèn, có người viết: tôi cũng tưởng chỉ còn mình tôi.",
+  "bia": "bia/iy3mb7--JJM.jpg",
+  "luc": "2026-12-31T14:00:00Z",
+  "giay": 0
+ },
+ {
   "id": "Dr_7KUdFh0U",
   "kenh": "phim",
   "ten": "Thuê Bố Một Ngày - Tập 12: Hợp đồng trọn đời",
@@ -63,6 +90,24 @@
   "giay": 75
  },
  {
+  "id": "Ew_QoOqgE3Q",
+  "kenh": "tu_vi",
+  "ten": "3 con giáp cuối năm nhớ nhà nhất, có tuổi bạn không?",
+  "tom": "3 con giáp cuối năm nhớ nhà nhất. Xem hạng 1 có phải tuổi bạn không?",
+  "bia": "bia/Ew_QoOqgE3Q.jpg",
+  "luc": "2026-12-31T13:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "O-KnFxah98Y",
+  "kenh": "tong_hop",
+  "ten": "Nếu bạn nhận được tờ báo của tuần sau, có tên mình ở trang 5?",
+  "tom": "Trước cửa có tờ báo in ngày tuần sau, trang 5 có tên bạn: nhặt được ví, trả lại, được mời đi làm. Nhưng còn một người khác cũng đang cầm đúng tờ báo này.",
+  "bia": "bia/O-KnFxah98Y.jpg",
+  "luc": "2026-12-31T13:00:00Z",
+  "giay": 0
+ },
+ {
   "id": "6Cjx04H_lmg",
   "kenh": "phim",
   "ten": "Thuê Bố Một Ngày - Tập 11: Cả chợ đi đóng phim",
@@ -70,6 +115,33 @@
   "bia": "bia/6Cjx04H_lmg.jpg",
   "luc": "2026-12-31T13:00:00Z",
   "giay": 87
+ },
+ {
+  "id": "lL7-34NXRTw",
+  "kenh": "tong_hop",
+  "ten": "Hôm nay ai rửa bát? Để trò vô tri quyết định hộ",
+  "tom": "Hôm nay ai là người rửa bát? 🎯",
+  "bia": "bia/lL7-34NXRTw.jpg",
+  "luc": "2026-12-31T12:45:00Z",
+  "giay": 27
+ },
+ {
+  "id": "omSV-FphkWo",
+  "kenh": "tong_hop",
+  "ten": "Nếu bạn gặp chính mình lúc già đang ngồi khóc trên ghế đá?",
+  "tom": "Trên ghế đá có một ông cụ đang khóc, gương mặt giống hệt bạn. Ông không tiếc chuyện tiền, chỉ tiếc một cuộc gọi cứ để mai.",
+  "bia": "bia/omSV-FphkWo.jpg",
+  "luc": "2026-12-31T08:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "eGhV7IpyVmg",
+  "kenh": "tong_hop",
+  "ten": "Quả dưa hấu vô tri cứ to dần, bao giờ thì vừa khít cái vòng?",
+  "tom": "Dưa hấu lớn nhanh hơn việc của bạn. 🎈",
+  "bia": "bia/eGhV7IpyVmg.jpg",
+  "luc": "2026-12-31T08:00:00Z",
+  "giay": 32
  },
  {
   "id": "Rzz8918bx7c",
@@ -81,6 +153,33 @@
   "giay": 82
  },
  {
+  "id": "P76ZSCspW6k",
+  "kenh": "tu_vi",
+  "ten": "Phong thủy theo số cuối năm sinh: phía nào trong nhà cần giữ sạch?",
+  "tom": "Nhìn số cuối năm sinh của bạn. Nó cho biết phía nào trong nhà cần giữ sạch. Phía ấy tránh để rác, nhà vệ sinh. Số cuối của bạn là mấy?",
+  "bia": "bia/P76ZSCspW6k.jpg",
+  "luc": "2026-12-31T02:00:00Z",
+  "giay": 20
+ },
+ {
+  "id": "t8NeJ5jNNWc",
+  "kenh": "tong_hop",
+  "ten": "Nếu cuộc đời có nút Lưu, làm hỏng chuyện gì cũng tải lại được?",
+  "tom": "Sáng nay trên cổ tay bạn có một nút Lưu: làm hỏng chuyện gì, tải lại là xong. Nhưng người khác vẫn nhớ những lần bạn tải lại.",
+  "bia": "bia/t8NeJ5jNNWc.jpg",
+  "luc": "2026-12-31T02:00:00Z",
+  "giay": 56
+ },
+ {
+  "id": "9k6py0eZROg",
+  "kenh": "tong_hop",
+  "ten": "Giải đua vô tri: những thứ hay thất lạc nhất nhà, đứa nào về nhất?",
+  "tom": "Những thứ hay thất lạc nhất trong nhà. Đoán xem đứa nào về nhất. 🏁",
+  "bia": "bia/9k6py0eZROg.jpg",
+  "luc": "2026-12-31T01:45:00Z",
+  "giay": 35
+ },
+ {
   "id": "eYWJDozfp70",
   "kenh": "be_go",
   "ten": "Cuộc gọi được ghi âm | Lời nói với người lạ",
@@ -88,6 +187,33 @@
   "bia": "bia/eYWJDozfp70.jpg",
   "luc": "2026-12-31T01:00:00Z",
   "giay": 76
+ },
+ {
+  "id": "bqP9mow_MSM",
+  "kenh": "tu_vi",
+  "ten": "Thuế phí mua bán nhà đất: bên bán hay bên mua phải trả?",
+  "tom": "Mua bán nhà đất, mấy khoản thuế phí này bên nào trả?",
+  "bia": "bia/bqP9mow_MSM.jpg",
+  "luc": "2026-12-31T01:00:00Z",
+  "giay": 47
+ },
+ {
+  "id": "rb49KElkO9w",
+  "kenh": "tu_vi",
+  "ten": "3 con giáp năm cũ vất vả nhất, sang năm 2027 được thở",
+  "tom": "3 con giáp năm cũ vất vả nhất, sang năm được thở. Xem hạng 1 có phải tuổi bạn không?",
+  "bia": "bia/rb49KElkO9w.jpg",
+  "luc": "2026-12-31T01:00:00Z",
+  "giay": 31
+ },
+ {
+  "id": "ud9mVlb0K8A",
+  "kenh": "tong_hop",
+  "ten": "Tượng nhà mồ Tây Nguyên: vì sao tạc tượng gỗ ngồi bên ngôi mộ?",
+  "tom": "Có những bức tượng gỗ được tạc ra chỉ để ngồi lại bên ngôi mộ, làm bạn với người đã khuất. Người Tây Nguyên gọi đó là những người ở lại. Theo bạn, người đã khuất có buồn khi mất đi những người bạn ấy không?",
+  "bia": "bia/ud9mVlb0K8A.jpg",
+  "luc": "2026-12-31T01:00:00Z",
+  "giay": 75
  },
  {
   "id": "mnGjQm8V6Vg",
@@ -117,6 +243,24 @@
   "giay": 40
  },
  {
+  "id": "i7fWN2icLEA",
+  "kenh": "tong_hop",
+  "ten": "Quả trứng vô tri đi tìm lối ra, liệu có thoát được không?",
+  "tom": "Quả trứng đang đi tìm lối ra. 🚪",
+  "bia": "bia/i7fWN2icLEA.jpg",
+  "luc": "2026-12-30T14:30:00Z",
+  "giay": 33
+ },
+ {
+  "id": "O00iiMNPVXY",
+  "kenh": "tong_hop",
+  "ten": "Tỉnh dậy trong căn phòng giống hệt phòng mình, tìm ra điểm khác mới được về",
+  "tom": "Bạn tỉnh dậy trong căn phòng giống hệt phòng mình. Tìm ra một điểm khác thì được về, nhưng điểm khác lại không nằm ở căn phòng.",
+  "bia": "bia/O00iiMNPVXY.jpg",
+  "luc": "2026-12-30T14:00:00Z",
+  "giay": 47
+ },
+ {
   "id": "nQStm5P00Og",
   "kenh": "phim",
   "ten": "Thuê Bố Một Ngày - Tập 8: Ông bố đến không ai mời",
@@ -124,6 +268,15 @@
   "bia": "bia/nQStm5P00Og.jpg",
   "luc": "2026-12-30T14:00:00Z",
   "giay": 78
+ },
+ {
+  "id": "EY4oeBsoaSs",
+  "kenh": "phim",
+  "ten": "Thuê Bố Một Ngày - Tập 7: Trả hợp đồng",
+  "tom": "Ông Khiêm nói thật hết, và Ngân trả lại tiền thuê bố. Cùng lúc ấy, Long đến đòi nợ nhà bà Phượng.",
+  "bia": "bia/EY4oeBsoaSs.jpg",
+  "luc": "2026-12-30T13:00:29Z",
+  "giay": 86
  },
  {
   "id": "vWLdjZ7via4",
@@ -153,21 +306,12 @@
   "giay": 30
  },
  {
-  "id": "EY4oeBsoaSs",
-  "kenh": "phim",
-  "ten": "Thuê Bố Một Ngày - Tập 7: Trả hợp đồng",
-  "tom": "Ông Khiêm nói thật hết, và Ngân trả lại tiền thuê bố. Cùng lúc ấy, Long đến đòi nợ nhà bà Phượng.",
-  "bia": "bia/EY4oeBsoaSs.jpg",
-  "luc": "2026-12-30T13:00:00Z",
-  "giay": 86
- },
- {
   "id": "K78yd2GVREQ",
   "kenh": "tong_hop",
   "ten": "Sáng mai có dậy sớm không? Để trò vô tri quyết định hộ",
   "tom": "Sáng mai có dậy sớm không? 🎯",
   "bia": "bia/K78yd2GVREQ.jpg",
-  "luc": "2026-12-30T12:45:00Z",
+  "luc": "2026-12-30T12:00:00Z",
   "giay": 27
  },
  {
