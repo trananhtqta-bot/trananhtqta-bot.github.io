@@ -15,7 +15,7 @@
   "tom": "Bà Tư hỏi thẳng, ông Thịnh nhận đã giấu đèn vì lỡ làm nứt khung. Ông mở kho để trả lại, nhưng góc kho trống trơn.",
   "bia": "bia/7DM18Cvsfyw.jpg",
   "luc": "2027-01-01T14:00:00Z",
-  "giay": 0
+  "giay": 81
  },
  {
   "id": "tEv_oZbnIKk",
@@ -24,7 +24,7 @@
   "tom": "Cô giáo Lan chỉ làm đèn giấy cho học trò. Nhưng bà Hạnh tố Hưng giữ chìa kho, và ông tổ trưởng đuổi Hưng khỏi khu ngay trước Tết.",
   "bia": "bia/tEv_oZbnIKk.jpg",
   "luc": "2027-01-01T13:00:00Z",
-  "giay": 0
+  "giay": 90
  },
  {
   "id": "10N49sHSwwM",
@@ -69,7 +69,7 @@
   "tom": "Cả thành phố trống không đã ba ngày. Đêm thứ ba, cửa sổ nhà đối diện sáng đèn, có người viết: tôi cũng tưởng chỉ còn mình tôi.",
   "bia": "bia/iy3mb7--JJM.jpg",
   "luc": "2026-12-31T14:00:00Z",
-  "giay": 0
+  "giay": 46
  },
  {
   "id": "Dr_7KUdFh0U",
@@ -96,7 +96,7 @@
   "tom": "3 con giáp cuối năm nhớ nhà nhất. Xem hạng 1 có phải tuổi bạn không?",
   "bia": "bia/Ew_QoOqgE3Q.jpg",
   "luc": "2026-12-31T13:00:00Z",
-  "giay": 0
+  "giay": 29
  },
  {
   "id": "O-KnFxah98Y",
@@ -105,7 +105,7 @@
   "tom": "Trước cửa có tờ báo in ngày tuần sau, trang 5 có tên bạn: nhặt được ví, trả lại, được mời đi làm. Nhưng còn một người khác cũng đang cầm đúng tờ báo này.",
   "bia": "bia/O-KnFxah98Y.jpg",
   "luc": "2026-12-31T13:00:00Z",
-  "giay": 0
+  "giay": 50
  },
  {
   "id": "6Cjx04H_lmg",
@@ -132,7 +132,7 @@
   "tom": "Trên ghế đá có một ông cụ đang khóc, gương mặt giống hệt bạn. Ông không tiếc chuyện tiền, chỉ tiếc một cuộc gọi cứ để mai.",
   "bia": "bia/omSV-FphkWo.jpg",
   "luc": "2026-12-31T08:00:00Z",
-  "giay": 0
+  "giay": 52
  },
  {
   "id": "eGhV7IpyVmg",
@@ -234,22 +234,22 @@
   "giay": 44
  },
  {
+  "id": "nQStm5P00Og",
+  "kenh": "phim",
+  "ten": "Thuê Bố Một Ngày - Tập 8: Ông bố đến không ai mời",
+  "tom": "Ngày ăn hỏi, nhà gái chỉ có một mình cô dâu. Rồi ông bố thuê xuất hiện, và ông Cường cầm búa ra cổng.",
+  "bia": "bia/nQStm5P00Og.jpg",
+  "luc": "2026-12-30T14:00:38Z",
+  "giay": 78
+ },
+ {
   "id": "XwqNXNA6LW8",
   "kenh": "be_go",
   "ten": "Mở hộp Thẻ Soi Tâm: món thứ tư không nằm trong hộp",
   "tom": "Mở hộp Thẻ Soi Tâm từng món một. Món thứ tư không nằm trong hộp, mà là mấy phút yên lặng trước khi ngủ.",
   "bia": "bia/XwqNXNA6LW8.jpg",
-  "luc": "2026-12-30T14:30:00Z",
+  "luc": "2026-12-30T14:00:00Z",
   "giay": 40
- },
- {
-  "id": "i7fWN2icLEA",
-  "kenh": "tong_hop",
-  "ten": "Quả trứng vô tri đi tìm lối ra, liệu có thoát được không?",
-  "tom": "Quả trứng đang đi tìm lối ra. 🚪",
-  "bia": "bia/i7fWN2icLEA.jpg",
-  "luc": "2026-12-30T14:30:00Z",
-  "giay": 33
  },
  {
   "id": "O00iiMNPVXY",
@@ -261,13 +261,13 @@
   "giay": 47
  },
  {
-  "id": "nQStm5P00Og",
-  "kenh": "phim",
-  "ten": "Thuê Bố Một Ngày - Tập 8: Ông bố đến không ai mời",
-  "tom": "Ngày ăn hỏi, nhà gái chỉ có một mình cô dâu. Rồi ông bố thuê xuất hiện, và ông Cường cầm búa ra cổng.",
-  "bia": "bia/nQStm5P00Og.jpg",
+  "id": "i7fWN2icLEA",
+  "kenh": "tong_hop",
+  "ten": "Quả trứng vô tri đi tìm lối ra, liệu có thoát được không?",
+  "tom": "Quả trứng đang đi tìm lối ra. 🚪",
+  "bia": "bia/i7fWN2icLEA.jpg",
   "luc": "2026-12-30T14:00:00Z",
-  "giay": 78
+  "giay": 33
  },
  {
   "id": "EY4oeBsoaSs",
