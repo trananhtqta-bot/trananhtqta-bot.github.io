@@ -602,3 +602,70 @@ BỐI CẢNH: căn hộ nhỏ ở Việt Nam, tối cuối năm mùa đông, gh�
 ẢNH 9: Ngoài hiên, chồng ngồi xổm sửa chiếc xe đạp nhỏ của con, tay dính dầu, ngẩng lên cười tươi. Chỉ có chồng.
 ẢNH 10: Buổi tối, vợ đứng ở bếp, một tay cầm khăn lau bát, quay nghiêng, dịu dàng nhìn về phía trước. Chồng đứng ở cửa bếp, tay cầm điện thoại, nhìn vợ, mắt ướt, thương. Thấy rõ cả hai gương mặt. Không có con gái.
 ẢNH 11: Buổi tối bên cành đào, cả nhà đứng sát nhau nhìn thẳng ra ngoài như đang chụp ảnh: vợ ở GIỮA, một tay vuốt tóc, cười ngượng mà hạnh phúc; chồng quàng vai vợ, cười; con gái đứng phía trước ôm mèo, cười tít mắt. Thấy rõ mọi gương mặt."""
+
+# ===== 01/01/2027 =====
+V["bg17"]=("A",[
+("mo","Chị viết mười điều phải làm trong năm mới. Có người lén viết thêm điều thứ mười một.","Chị viết 10 điều phải làm trong năm mới. Có người lén viết thêm điều thứ 11."),
+("viet","Sáng đầu năm, chị ghi: tiết kiệm năm mươi triệu, giảm năm cân, học xong tiếng Anh.","Sáng đầu năm, chị ghi: tiết kiệm 50 triệu, giảm 5 cân, học xong tiếng Anh."),
+("pha","Chị đi pha cốc cà phê. Quay lại, thấy cuối trang có một dòng chữ nguệch ngoạc.",None),
+("dong","Mẹ ngồi xếp hình với con một lần.",None),
+("cuoi","Chị bật cười. Thằng bé này, ngày nào mẹ chẳng ở nhà với con.",None),
+("lat","Rồi chị lật lại trang sổ năm ngoái, xem mình làm được mấy điều.",None),
+("ngoai","Mười điều, mới gạch được hai. Phía dưới, cũng có một dòng chữ nguệch ngoạc.","10 điều, mới gạch được 2. Phía dưới, cũng có một dòng chữ nguệch ngoạc."),
+("nguoc","Vẫn là câu ấy. Có chữ còn viết ngược. Vậy mà cả năm, chị chưa từng nhìn thấy.",None),
+("kia","Chị lật thêm một năm nữa. Hồi đó con chưa biết chữ, chỉ vẽ hai mẹ con, bên một ngôi nhà nhỏ.",None),
+("lang","Ba năm, con chỉ xin đúng một điều. Còn chị, cứ bận viết những điều to hơn.","3 năm, con chỉ xin đúng một điều. Còn chị, cứ bận viết những điều to hơn."),
+("ngoi","Chị gấp sổ lại, ngồi xuống sàn: mẹ xếp hình với con, ngay bây giờ nhé.",None),
+("hoi","Thằng bé tròn mắt: hôm nay mẹ không bận ạ?",None),
+("xong","Ngôi nhà nhỏ xếp xong, mất đúng hai mươi phút. Đó là điều đầu tiên chị gạch được trong năm mới.","Ngôi nhà nhỏ xếp xong, mất đúng 20 phút. Đó là điều đầu tiên chị gạch được trong năm mới."),
+("ket","Trong nhà bạn, có ai đang chờ một điều nhỏ, mà bạn chưa kịp nhìn thấy?",None),
+])
+V["bg18"]=("A",[
+("mo","Gần mười hai giờ đêm, điện thoại báo: cửa nhà vừa mở khoá.","23:48 đêm, điện thoại báo: cửa nhà vừa mở khoá."),
+("ai","Lại là thằng con trai mười sáu tuổi. Tuần này, đêm nào nó cũng về giờ ấy.","Lại là thằng con trai 16 tuổi. Tuần này, đêm nào nó cũng về giờ ấy."),
+("app","Anh mở nhật ký khoá cửa. Đi lúc mười rưỡi, về lúc gần nửa đêm. Bảy đêm liền.","Anh mở nhật ký khoá cửa. Đi lúc 22:30, về lúc gần nửa đêm. 7 đêm liền."),
+("mang","Anh quát: con đi chơi bời ở đâu? Nó cúi mặt, không nói câu nào.",None),
+("nghi","Trong đầu anh, có sẵn câu trả lời rồi. Quán game. Bạn xấu. Con mình hư rồi.",None),
+("theo","Đêm thứ tám, anh lặng lẽ đi theo con xuống sân.","Đêm thứ 8, anh lặng lẽ đi theo con xuống sân."),
+("phong","Nó không đi đâu xa. Nó dừng ở phòng bảo vệ, mở hộp cơm nóng, rồi ngồi xuống cạnh bác bảo vệ già.",None),
+("bac","Chờ con về rồi, anh mới vào hỏi. Bác kể: vợ bác mới mất, thằng bé thấy bác ăn cơm một mình.",None),
+("cung","Thế là đêm nào nó cũng xuống, ngồi ăn cùng bác. Nó dặn bác, đừng nói với ai.",None),
+("cau","Bác cười, rồi kể thêm: nó bảo, ăn cơm một mình buồn lắm. Cháu biết, vì bố cháu hay về muộn.",None),
+("lang","Anh đứng lặng. Cái khoá cửa ấy, đêm nào cũng ghi cả giờ anh về. Mà anh chưa bao giờ mở ra xem.",None),
+("toi","Tối hôm sau, bảy giờ, cửa nhà mở khoá. Con ơi, hôm nay bố về ăn cơm.","Tối hôm sau, 19:00, cửa nhà mở khoá. Con ơi, hôm nay bố về ăn cơm."),
+("ket","Trước khi trách người nhà, bạn thử nhớ lại xem, tối qua mình về lúc mấy giờ?",None),
+])
+LENH["bg17"]=_CHUNGN.format(n=10,t="Điều thứ mười một")+"""Trang sổ để giấy trắng ngà TRỐNG, không chữ, không số (trừ hình vẽ ở ảnh 8).
+
+NHÂN VẬT (giữ y hệt ở mọi ảnh):
+MẸ: khoảng 34 tuổi, mặt trái xoan, tóc đen ngang vai kẹp nửa đầu, áo len cổ tròn màu hồng đất, quần dài màu kem.
+CON TRAI: khoảng 7 tuổi, mặt tròn, tóc đen cắt ngắn mái ngang, áo nỉ màu xanh lá có mũ, quần dài xám.
+ĐỒ VẬT: quyển sổ bìa vải nâu; bộ khối gỗ xếp hình nhiều màu.
+BỐI CẢNH: căn nhà nhỏ Việt Nam buổi sáng mùa đông, bàn gỗ cạnh cửa sổ, chậu cúc vàng, bếp nhỏ phía sau, nắng sớm ấm.
+
+ẢNH 1: Mẹ ngồi ở bàn cạnh cửa sổ, cúi viết vào quyển sổ, mặt hào hứng quyết tâm, nắng sớm chiếu nghiêng. Cận nửa người, thấy rõ mặt. Chỉ có mẹ.
+ẢNH 2: Nhìn thẳng từ trên xuống mặt bàn gỗ: quyển sổ mở, MỘT trang giấy thật to nằm giữa cảnh, thẳng đứng, trắng ngà TRỐNG. Bên cạnh có cây bút và bông cúc vàng. Không có người, không có bàn tay.
+ẢNH 3: Phía trước, con trai kiễng chân bên bàn, nắm cây bút chì to, mím môi viết lén vào quyển sổ. Tít phía sau, hơi mờ, mẹ quay lưng pha cà phê ở bếp. Thấy rõ mặt con.
+ẢNH 4: Mẹ đứng bên bàn, một tay cầm cốc cà phê, cúi nhìn quyển sổ, bật cười thoải mái. Cận nửa người. Chỉ có mẹ, KHÔNG có con.
+ẢNH 5: Con trai ngồi một mình trên sàn gỗ xếp mấy khối gỗ màu, ngoái đầu nhìn về phía sau, ánh mắt chờ đợi. Chỉ có con trai, KHÔNG có mẹ.
+ẢNH 6: Mẹ ngồi ở bàn, một tay đang lật trang sổ, sững người, nụ cười tắt dần, mắt nhìn xuống. Cận mặt và tay. Chỉ có mẹ.
+ẢNH 7: Nhìn thẳng từ trên xuống: MỘT trang sổ cũ thật to nằm giữa cảnh, thẳng đứng, giấy hơi ố vàng, góc quăn, TRỐNG hoàn toàn, một ngón tay phụ nữ giữ mép dưới. Không thấy mặt ai.
+ẢNH 8: Nhìn thẳng từ trên xuống: MỘT trang sổ cũ ố vàng, trên đó có hình vẽ bút sáp nguệch ngoạc của trẻ nhỏ: một người lớn tóc dài và một em bé nắm tay nhau, bên cạnh là ngôi nhà nhỏ mái đỏ. Không chữ. Không có người thật.
+ẢNH 9: Mẹ quỳ xuống sàn gỗ, mắt ướt, mỉm cười nhìn con. Con trai ngẩng lên, tròn mắt ngạc nhiên vui sướng, tay cầm khối gỗ. Thấy rõ cả hai gương mặt.
+ẢNH 10: Hai mẹ con ngồi sát nhau trên sàn, cùng cười rạng rỡ bên ngôi nhà nhỏ xếp bằng khối gỗ nhiều màu có mái đỏ vừa xong. Nắng ấm tràn vào phòng. Thấy rõ cả hai gương mặt."""
+LENH["bg18"]=_CHUNGN.format(n=10,t="Nhật ký khoá cửa")+"""NHÂN VẬT (giữ y hệt ở mọi ảnh):
+BỐ: khoảng 45 tuổi, mặt vuông, tóc đen ngắn lấm tấm bạc, đeo kính gọng đen, áo khoác gió màu xám đậm, bên trong áo sơ mi trắng, quần âu đen.
+CON TRAI: 16 tuổi, dáng gầy cao, mặt dài, tóc đen hơi rủ trán, áo hoodie màu xanh dương đậm, quần thể thao đen.
+BÁC BẢO VỆ: khoảng 65 tuổi, gầy, tóc bạc, da nhăn hiền hậu, áo khoác bảo vệ màu xanh rêu trơn, không phù hiệu.
+BỐI CẢNH: khu chung cư bình dân Việt Nam, đêm mùa đông. Phòng bảo vệ nhỏ có đèn vàng, bàn gỗ, phích nước. Nhà có cửa gỗ gắn khoá điện tử màu đen (màn hình khoá TRỐNG).
+
+ẢNH 1: Đêm khuya, phòng khách tối. Bố ngồi trên sofa, cau mày nhìn điện thoại, ánh màn hình hắt lên mặt và mắt kính. Cận nửa người. Chỉ có bố.
+ẢNH 2: Con trai khẽ khàng đẩy cửa nhà bước vào, tay còn đặt trên khoá điện tử, đầu cúi, vẻ rón rén, đèn hành lang hắt từ sau lưng. Chỉ có con trai.
+ẢNH 3: Cận cảnh một bàn tay đàn ông tay áo xám đậm cầm điện thoại dựng đứng, thật to, nhìn thẳng chính diện, màn hình sáng trắng TRỐNG, nằm giữa cảnh. Nền phòng khách tối mờ. Không thấy mặt ai.
+ẢNH 4: Phòng khách. Bố đứng chỉ tay, giận dữ quát. Con trai đứng đối diện, cúi mặt, hai tay giấu sau lưng cầm chiếc hộp cơm rỗng. Thấy rõ cả hai. Không có bác bảo vệ.
+ẢNH 5: Sân chung cư ban đêm, sương lạnh, đèn đường vàng. Bố nép sau gốc cây ở phía trước, dõi theo. Con trai đi xa phía trước, quay lưng, tay xách túi vải đựng hộp cơm. Không có bác bảo vệ.
+ẢNH 6: Nhìn qua ô cửa kính phòng bảo vệ sáng đèn vàng: con trai và bác bảo vệ ngồi cạnh nhau bên bàn gỗ, hộp cơm mở bốc khói, hai người cùng ăn, cùng cười. Không có bố.
+ẢNH 7: Trong phòng bảo vệ, bác bảo vệ ngồi ôm chén trà nóng, cười hiền, mắt đượm buồn, đang kể chuyện. Trên bàn có hộp cơm. Cận nửa người. Chỉ có bác bảo vệ.
+ẢNH 8: Căn bếp nhỏ buổi tối. Con trai ngồi ăn cơm một mình bên bàn, đối diện là chiếc ghế trống và một bát cơm úp lồng bàn, mắt nhìn ra cửa. Chỉ có con trai.
+ẢNH 9: Trước cửa nhà ban đêm, bố đứng lặng nhìn chiếc khoá điện tử trên cửa, một tay chạm vào khoá, mắt đỏ hoe sau cặp kính, ân hận. Cận nửa người. Chỉ có bố.
+ẢNH 10: Căn bếp nhỏ buổi tối, đèn vàng ấm. Bố và con trai ngồi ăn cơm cùng nhau, bố gắp thức ăn cho con, con ngẩng lên cười ngạc nhiên. Thấy rõ cả hai gương mặt. Không có bác bảo vệ."""
