@@ -1,6 +1,8 @@
 {
- "chay_luc": "2026-12-30T12:12:23+07:00",
- "loi": {},
+ "chay_luc": "2026-12-30T12:19:28+07:00",
+ "loi": {
+  "ulinh-20270101-20h": "Facebook báo lỗi 2/1363047: Đã xảy ra lỗi khi tải video lên. Vui lòng thử lại."
+ },
  "page": {
   "1592493080604476": {
    "ten": "Thaibinh.shop",
@@ -40,7 +42,7 @@
   },
   "899162226820907": {
    "ten": "Nhà Đất Trần Anh",
-   "theo_doi": 146186,
+   "theo_doi": 146184,
    "dang_hen": 2,
    "khoa": "tốt"
   },
