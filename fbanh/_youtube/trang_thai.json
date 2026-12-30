@@ -1,5 +1,5 @@
 {
- "chay_luc": "2026-12-30T12:25:28+07:00",
+ "chay_luc": "2026-12-30T13:44:09+07:00",
  "kenh": {
   "be_go": {
    "id": "UCIO8oqQBSMHJq-s5nIW4eLg",
@@ -73,9 +73,7 @@
    ]
   }
  },
- "loi": {
-  "phim-ba-tu-pha-an-01_danh_sach": "409 alreadyExists: Requested entity already exists"
- },
+ "loi": {},
  "cho": {
   "tong_hop": "hết lượt đăng hôm nay, lần chạy sau đăng tiếp: ulv-20261225-11, ulv-20261227-08, vtv-20261227-0845, ttt-20261227-09, ulv-20261227-11, ulv-20261227-14, ttt-20261227-15, vtv-20261227-15, vtv-20261227-1945, ttt-20261227-20, ulv-20261227-20, ttt-20261228-20, ulv-20261228-20, ttt-20261229-20, ulv-20261229-20, ttt-20261230-20, ulv-20261230-20, ttt-20261230-21, vtv-20261230-2130",
   "phim": "hết lượt đăng hôm nay, lần chạy sau đăng tiếp: phim-ba-tu-pha-an-03, phim-ba-tu-pha-an-04"
