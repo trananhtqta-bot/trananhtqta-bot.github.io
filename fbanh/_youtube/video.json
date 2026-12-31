@@ -6,7 +6,7 @@
   "tom": "Vợ hát karaoke được 41 điểm, anh cười to nhất. Khuya xem lại clip, anh mới nghe ra đó là bài hát ngày cưới.",
   "bia": "bia/rg6difm_xxw.jpg",
   "luc": "2027-01-02T13:00:00Z",
-  "giay": 0
+  "giay": 82
  },
  {
   "id": "xu4QBfTGDU4",
@@ -15,7 +15,7 @@
   "tom": "Tiền điện tăng, anh dậy 4 giờ sáng để rình. Hoá ra bố đang đun nước ấm cho anh rửa mặt, còn máy sưởi của bố vẫn nguyên dây buộc.",
   "bia": "bia/xu4QBfTGDU4.jpg",
   "luc": "2027-01-02T01:00:00Z",
-  "giay": 0
+  "giay": 78
  },
  {
   "id": "psWN4kSTLbk",
@@ -36,6 +36,15 @@
   "giay": 81
  },
  {
+  "id": "3vKzvC2BnWI",
+  "kenh": "be_go",
+  "ten": "7 đêm liền con về lúc gần nửa đêm | Chuyện bố và con",
+  "tom": "Khoá cửa báo con trai đêm nào cũng gần 12 giờ mới về. Anh quát con hư, tới đêm thứ 8 đi theo mới biết con ngồi ăn cơm cùng ai.",
+  "bia": "bia/3vKzvC2BnWI.jpg",
+  "luc": "2027-01-01T13:00:00Z",
+  "giay": 0
+ },
+ {
   "id": "tEv_oZbnIKk",
   "kenh": "phim",
   "ten": "Bà Tư Phá Án - Tập 3: Tiếng quay nửa đêm",
@@ -52,6 +61,15 @@
   "bia": "bia/10N49sHSwwM.jpg",
   "luc": "2027-01-01T07:00:00Z",
   "giay": 86
+ },
+ {
+  "id": "XXlrsVpUldo",
+  "kenh": "be_go",
+  "ten": "Điều thứ 11 trong sổ năm mới | Chuyện mẹ và con",
+  "tom": "Chị viết 10 điều phải làm trong năm mới. Con lén viết thêm điều thứ 11, và chị nhận ra năm ngoái con cũng xin đúng câu ấy.",
+  "bia": "bia/XXlrsVpUldo.jpg",
+  "luc": "2027-01-01T01:00:00Z",
+  "giay": 0
  },
  {
   "id": "zJ1J0ekjvWM",
