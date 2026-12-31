@@ -46,3 +46,7 @@ Phong cách đã dùng: mau_anh_mi.jpg. Mỗi ảnh tả đủ để vẽ độc
 - Khung khung31.py (ảnh Mi ở a31/, máy tự tìm màn hình trắng: May(ảnh,(x,y)).dan(giao diện PIL); song() thẻ sóng ghi âm có đồng hồ; nho() hồi tưởng ngả nâu). Mẫu dài hơn 1 phút: bg15 (cuộc gọi ghi âm, 75 giây), bg16 (thư viện ảnh, đếm ngược chụp, 74 giây).
 - Mỗi lượt chat anh chỉ gửi được 20 ảnh: hai video cộng lại nên tối đa 20 ảnh (mỗi video 10), để anh gửi một lần.
 - Nén bản cuối 1900k còn khoảng 19MB, hình vẫn rõ.
+
+## 31/12/2026 [Lumy]
+- Mẫu mới: bg19 (biểu đồ điện theo giờ trong điện thoại), bg20 (màn hình chấm điểm karaoke, điện thoại nằm ngang phát clip). Mi có lúc vẽ ảnh NGANG kiểu ảnh chụp: dùng hàm dem() trong bg20.py nối thêm giấy phía dưới, vẫn đẹp. Lệnh vẽ nên ghi rõ "ảnh nào cũng DỌC, không giống ảnh chụp".
+- Lỗi "External data path escapes": script thay symlink bằng hardlink, chạy lại sau mỗi lần tải máy mới.
