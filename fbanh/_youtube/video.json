@@ -270,22 +270,22 @@
   "giay": 47
  },
  {
+  "id": "Dr_7KUdFh0U",
+  "kenh": "phim",
+  "ten": "Thuê Bố Một Ngày - Tập 12: Hợp đồng trọn đời",
+  "tom": "Đôi hạc bạc về đình, bà Phượng xin lỗi cả làng. Ngân thuê bố thêm một lần, lần này là trọn đời.",
+  "bia": "bia/Dr_7KUdFh0U.jpg",
+  "luc": "2026-12-31T14:00:06Z",
+  "giay": 89
+ },
+ {
   "id": "yUv7hmSPeys",
   "kenh": "be_go",
   "ten": "60 ô vuông trong nắp hộp, mỗi tối một ô | Thẻ Soi Tâm",
   "tom": "Sáu mươi ô vuông nhỏ nằm ngay trong nắp hộp. Mỗi tối lật một lá, tự trả lời trong lòng, rồi đánh dấu một ô.",
   "bia": "bia/yUv7hmSPeys.jpg",
-  "luc": "2026-12-31T14:30:00Z",
+  "luc": "2026-12-31T14:00:00Z",
   "giay": 51
- },
- {
-  "id": "J5dsuKYI7tU",
-  "kenh": "tong_hop",
-  "ten": "Đố bạn: có bao nhiêu đồng xu trong cái lọ này?",
-  "tom": "Đoán xem có bao nhiêu đồng xu. Đúng cũng không được lấy. 🫙",
-  "bia": "bia/J5dsuKYI7tU.jpg",
-  "luc": "2026-12-31T14:30:00Z",
-  "giay": 32
  },
  {
   "id": "iy3mb7--JJM",
@@ -297,13 +297,13 @@
   "giay": 46
  },
  {
-  "id": "Dr_7KUdFh0U",
-  "kenh": "phim",
-  "ten": "Thuê Bố Một Ngày - Tập 12: Hợp đồng trọn đời",
-  "tom": "Đôi hạc bạc về đình, bà Phượng xin lỗi cả làng. Ngân thuê bố thêm một lần, lần này là trọn đời.",
-  "bia": "bia/Dr_7KUdFh0U.jpg",
+  "id": "J5dsuKYI7tU",
+  "kenh": "tong_hop",
+  "ten": "Đố bạn: có bao nhiêu đồng xu trong cái lọ này?",
+  "tom": "Đoán xem có bao nhiêu đồng xu. Đúng cũng không được lấy. 🫙",
+  "bia": "bia/J5dsuKYI7tU.jpg",
   "luc": "2026-12-31T14:00:00Z",
-  "giay": 89
+  "giay": 32
  },
  {
   "id": "6Cjx04H_lmg",
