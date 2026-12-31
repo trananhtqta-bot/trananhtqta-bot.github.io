@@ -164,6 +164,30 @@
    "mau": "do ruou, hoa mai vang, xanh dem",
    "gia": false,
    "ma": "Lu2 lam"
+  },
+  {
+   "ngay": "2027-01-02",
+   "gio": "7h30",
+   "ten": "tin-nhan-hai-chu",
+   "kieu": "man hinh tin nhan chuc Tet",
+   "la": [
+    22
+   ],
+   "mau": "do ruou, xanh dem",
+   "gia": false,
+   "ma": "Lu2 lam"
+  },
+  {
+   "ngay": "2027-01-02",
+   "gio": "21h30",
+   "ten": "nam-giay-tu-tra-loi",
+   "kieu": "dong ho dem nguoc 5 giay",
+   "la": [
+    38
+   ],
+   "mau": "xanh dem, vang",
+   "gia": false,
+   "ma": "Lu2 lam"
   }
  ],
  "anh_drive_da_lay": [],
