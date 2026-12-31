@@ -669,3 +669,75 @@ BỐI CẢNH: khu chung cư bình dân Việt Nam, đêm mùa đông. Phòng b�
 ẢNH 8: Căn bếp nhỏ buổi tối. Con trai ngồi ăn cơm một mình bên bàn, đối diện là chiếc ghế trống và một bát cơm úp lồng bàn, mắt nhìn ra cửa. Chỉ có con trai.
 ẢNH 9: Trước cửa nhà ban đêm, bố đứng lặng nhìn chiếc khoá điện tử trên cửa, một tay chạm vào khoá, mắt đỏ hoe sau cặp kính, ân hận. Cận nửa người. Chỉ có bố.
 ẢNH 10: Căn bếp nhỏ buổi tối, đèn vàng ấm. Bố và con trai ngồi ăn cơm cùng nhau, bố gắp thức ăn cho con, con ngẩng lên cười ngạc nhiên. Thấy rõ cả hai gương mặt. Không có bác bảo vệ."""
+
+# ===== 02/01/2027 =====
+V["bg19"]=("A",[
+("mo","Tiền điện tháng này, một triệu tám. Anh quyết tìm cho ra, ai là thủ phạm.","Tiền điện tháng này, 1.800.000 đồng. Anh quyết tìm cho ra, ai là thủ phạm."),
+("tat","Anh đi từng phòng, tắt từng cái đèn. Gặp ai anh cũng nhắc: tiền chứ có phải lá đâu.",None),
+("app","Rồi anh mở biểu đồ điện trên điện thoại. Ngày nào cũng vậy, cứ bốn giờ sáng là vọt lên.","Rồi anh mở biểu đồ điện trên điện thoại. Ngày nào cũng vậy, cứ 4 giờ sáng là vọt lên."),
+("rinh","Giờ ấy cả nhà đang ngủ, thì ai dùng? Anh đặt chuông, dậy rình.",None),
+("bep","Bốn giờ sáng, bếp sáng đèn. Bố anh đang đứng đun nước.","4 giờ sáng, bếp sáng đèn. Bố anh đang đứng đun nước."),
+("gat","Anh gắt: bố dậy sớm làm gì, vừa lạnh, vừa tốn điện.",None),
+("dap","Bố nói nhỏ: năm giờ con đi làm rồi. Nước lạnh thế, rửa mặt buốt lắm.","Bố nói nhỏ: 5 giờ con đi làm rồi. Nước lạnh thế, rửa mặt buốt lắm."),
+("nho","Anh đứng sững. Cả mùa đông này, sáng nào cũng có sẵn chậu nước ấm. Mà anh chưa từng hỏi, ai pha.",None),
+("giuong","Anh đưa bố về phòng, tay chạm vào giường. Lạnh ngắt.",None),
+("suoi","Cái máy sưởi anh mua cho bố, vẫn nằm trong góc, còn nguyên dây buộc.",None),
+("noi","Bố cười: hôm trước nghe con kêu tốn điện, bố đắp thêm cái chăn là được.",None),
+("lang","Anh cứ tưởng cả nhà cùng tiết kiệm. Hoá ra, chỉ có một người chịu lạnh.",None),
+("bat","Anh tháo dây, bật máy sưởi lên. Lần đầu tiên, anh mong tiền điện tháng sau cao thêm một chút.",None),
+("ket","Trong nhà bạn, có ai đang lặng lẽ chịu thiệt, chỉ vì một câu mình lỡ nói?",None),
+])
+V["bg20"]=("A",[
+("mo","Bốn mươi mốt điểm. Máy vừa chấm xong, cả phòng karaoke cười ầm lên.","41 điểm. Máy vừa chấm xong, cả phòng karaoke cười ầm lên."),
+("ai","Người vừa hát, là vợ anh. Còn người cười to nhất, là anh.",None),
+("dua","Anh còn đùa: em hát thế này, hàng xóm chuyển nhà mất.",None),
+("dat","Chị cũng cười theo. Rồi chị đặt micro xuống, cả buổi không hát thêm bài nào.",None),
+("ve","Trên đường về, anh hỏi: em mệt à? Chị bảo: không, em có sao đâu.",None),
+("clip","Khuya, bạn bè gửi clip vào nhóm. Anh mở ra, xem lại cho vui.",None),
+("bai","Giờ anh mới nghe rõ. Đó là bài hát trong ngày cưới của hai người.",None),
+("nhin","Trong clip, chị vừa hát, vừa nhìn sang anh. Còn anh, chỉ nhìn vào bảng điểm.",None),
+("con","Con gái thò đầu ra: mẹ tập bài đó cả tuần rồi bố ạ. Lúc rửa bát, mẹ cũng hát.",None),
+("lang","Anh ngồi lặng. Cơm vợ nấu, anh chê mặn chê nhạt. Con được chín điểm, anh hỏi sao không được mười.","Anh ngồi lặng. Cơm vợ nấu, anh chê mặn chê nhạt. Con được 9 điểm, anh hỏi sao không được 10."),
+("may","Hoá ra ở nhà này, anh mới là cái máy chấm điểm.",None),
+("sang","Sáng hôm sau, chị đang rửa bát, thì nghe có tiếng ai hát. Sai nhịp, lạc cả giọng.",None),
+("cung","Là anh, đứng ở cửa bếp, hát lại bài hát ngày cưới. Chị bật cười, rồi hát theo.",None),
+("hay","Lần này, chẳng có máy nào chấm điểm. Mà cả nhà, ai cũng thấy hay.",None),
+("ket","Hôm nay, bạn đang lắng nghe người nhà mình, hay đang chấm điểm họ?",None),
+])
+# gửi gộp 1 khối 20 ảnh: ảnh 1-10 = bg19, ảnh 11-20 = bg20
+LENH["bg19_20"]=_CHUNGN.format(n=20,t="Bốn giờ sáng\" (ảnh 1 đến 10) và video \"Bốn mươi mốt điểm\" (ảnh 11 đến 20)").replace('ảnh 11 đến 20)".','ảnh 11 đến 20).').replace("Màn hình điện thoại, máy tính","Màn hình điện thoại, máy tính, tivi")+"""Hai video có nhân vật KHÁC NHAU, không lẫn sang nhau.
+
+===== VIDEO 1: BỐN GIỜ SÁNG (ảnh 1 đến 10) =====
+NHÂN VẬT (giữ y hệt ở ảnh 1 đến 10):
+CON TRAI: khoảng 38 tuổi, mặt vuông, tóc đen ngắn, râu lún phún, áo len cổ tròn màu xanh rêu, quần nỉ xám.
+BỐ GIÀ: khoảng 70 tuổi, gầy, tóc bạc trắng cắt ngắn, da nhăn hiền hậu, áo bông trần màu nâu sẫm, khăn len xám quàng cổ, quần vải đen.
+BỐI CẢNH: nhà cấp bốn cũ ở Việt Nam mùa đông, tường vôi vàng nhạt, bếp nhỏ, bàn gỗ, ấm đun nước siêu tốc bằng inox, chậu nhôm.
+
+ẢNH 1: Buổi tối. Con trai ngồi ở bàn gỗ, một tay cầm tờ giấy trắng TRỐNG, một tay ôm trán, cau mày bực bội. Cận nửa người, thấy rõ mặt. Chỉ có con trai.
+ẢNH 2: Con trai đứng ở cửa một căn phòng, tay đang với tắt công tắc đèn trên tường, mặt khó chịu, nửa cảnh sáng nửa cảnh tối. Chỉ có con trai.
+ẢNH 3: Cận cảnh một bàn tay đàn ông tay áo len xanh rêu cầm điện thoại dựng đứng, thật to, nhìn thẳng chính diện, màn hình sáng trắng TRỐNG, nằm giữa cảnh. Nền phòng tối mờ. Không thấy mặt ai.
+ẢNH 4: Đêm tối. Con trai rón rén đi trong hành lang tối, một tay vịn tường, nhìn về phía cánh cửa bếp hé mở có ánh đèn vàng hắt ra. Chỉ có con trai.
+ẢNH 5: Trong bếp lúc trời chưa sáng, đèn vàng. Bố già đứng cạnh ấm đun nước đang bốc hơi nghi ngút, hai tay hơ gần ấm cho đỡ lạnh, lưng hơi còng, ngoài cửa sổ trời đen. Thấy rõ mặt nghiêng. Chỉ có bố già.
+ẢNH 6: Trong bếp. Con trai đứng ở cửa, cau mày gắt, một tay chỉ về phía ấm nước. Bố già quay lại, tay bưng chậu nhôm nước ấm bốc hơi, vẻ ngại ngùng. Thấy rõ cả hai gương mặt.
+ẢNH 7: Cận cảnh nhìn chéo từ trên xuống: chậu nhôm nước ấm bốc hơi đặt trên ghế gỗ, bên cạnh có chiếc khăn mặt trắng gấp gọn, ánh đèn vàng. Không có người.
+ẢNH 8: Phòng ngủ nhỏ, đơn sơ, ánh sáng xanh lạnh. Con trai cúi xuống, bàn tay đặt trên chiếc giường gỗ trải chiếu mỏng, sững người, mắt nhìn về góc phòng, nơi có chiếc máy sưởi nhỏ còn mới, dây điện vẫn buộc gọn. Chỉ có con trai.
+ẢNH 9: Bố già ngồi ở mép giường, vai khoác chiếc chăn bông cũ, cười hiền, một tay xua xua như bảo không sao. Cận nửa người. Chỉ có bố già.
+ẢNH 10: Phòng ngủ ấm lên. Chiếc máy sưởi nhỏ đang sáng đỏ cam ở phía trước. Con trai quỳ bên giường đắp chăn cho bố già, mắt ướt, bố già nhìn con mỉm cười. Ánh cam ấm chiếu lên cả hai gương mặt.
+
+===== VIDEO 2: BỐN MƯƠI MỐT ĐIỂM (ảnh 11 đến 20) =====
+NHÂN VẬT (giữ y hệt ở ảnh 11 đến 20):
+CHỒNG: khoảng 37 tuổi, mặt tròn đầy đặn, tóc đen chải ngược, áo sơ mi kẻ ca rô đỏ sẫm, quần bò xanh.
+VỢ: khoảng 34 tuổi, mặt trái xoan, tóc đen dài uốn nhẹ xoã ngang lưng, áo len màu tím nhạt, quần dài đen.
+CON GÁI: khoảng 9 tuổi, mặt tròn, tóc đen buộc đuôi ngựa cao, bộ đồ ngủ dài tay màu vàng.
+BỐI CẢNH: ảnh 11 đến 13 là phòng karaoke gia đình ở Việt Nam, đèn màu tím hồng xanh, ghế nệm dài, đĩa hoa quả; các ảnh sau là đường phố đêm và căn nhà nhỏ ấm cúng.
+
+ẢNH 11: Phòng karaoke. Trên tường là một màn hình tivi rất to, nằm ngang, nhìn thẳng chính diện, sáng trắng TRỐNG, nằm ở giữa cảnh. Phía dưới thấy lưng và mái đầu vài người bạn đang ngồi xem, giơ tay cười. Không thấy rõ mặt ai.
+ẢNH 12: Phòng karaoke. Chồng ngồi trên ghế nệm, ngửa cổ cười phá lên, một tay chỉ ra phía trước, hai người bạn nam ngồi cạnh cũng cười. Cận nửa người. KHÔNG có vợ, KHÔNG có con gái.
+ẢNH 13: Phòng karaoke. Vợ đứng cúi đặt micro xuống bàn, miệng cười gượng mà mắt buồn, ánh đèn tím chiếu một bên mặt. Cận nửa người. Chỉ có vợ.
+ẢNH 14: Phố đêm mùa đông, đèn đường vàng. Chồng lái xe máy, vợ ngồi sau, hai người đội mũ bảo hiểm và mặc áo khoác. Vợ quay mặt nhìn đi chỗ khác, buồn. Thấy rõ cả hai gương mặt, biển số để trắng. KHÔNG có con gái.
+ẢNH 15: Đêm khuya ở phòng khách tối. Cận cảnh hai bàn tay đàn ông tay áo ca rô đỏ sẫm cầm điện thoại NẰM NGANG, thật to, nhìn thẳng chính diện, màn hình sáng trắng TRỐNG, nằm giữa cảnh. Không thấy mặt ai.
+ẢNH 16: Phòng karaoke, ánh đèn hồng tím. Vợ đang hát, hai tay cầm micro, mắt nhìn sang bên phải thật dịu dàng, mỉm cười. Ở mép phải, chồng ngồi quay mặt đi hướng khác, mải nhìn lên cao, không để ý vợ. Thấy rõ gương mặt vợ. KHÔNG có con gái.
+ẢNH 17: Đêm khuya. Con gái mặc đồ ngủ vàng thò đầu ra từ cửa phòng ngủ, một tay vịn cửa, mặt hồn nhiên, đang nói. Chỉ có con gái.
+ẢNH 18: Đêm khuya, phòng khách tối. Chồng ngồi trên ghế, điện thoại đặt trên đùi, ánh màn hình hắt lên mặt, mắt đỏ hoe, ân hận. Cận nửa người. Chỉ có chồng.
+ẢNH 19: Buổi sáng nắng ấm trong bếp. Phía trước, vợ đang rửa bát ở bồn, tay còn bọt xà phòng, quay đầu lại bật cười. Phía sau, chồng đứng ở cửa bếp, cầm chiếc muôi gỗ làm micro, hát say sưa. Thấy rõ cả hai gương mặt. KHÔNG có con gái.
+ẢNH 20: Buổi sáng trong bếp. Chồng và vợ đứng sát nhau, cùng hát vào chiếc muôi gỗ, cười rạng rỡ. Con gái đứng phía trước vỗ tay, cười tít mắt. Nắng vàng tràn vào. Thấy rõ cả ba gương mặt."""
