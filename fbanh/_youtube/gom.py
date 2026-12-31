@@ -28,7 +28,7 @@ def main():
     for x in json.load(open(G + "/fbanh/_votri/lich.json")): bai["VTV", x["ngay"].replace("-", "") + x["gio"]] = x["bai"]
     for x in json.load(open(G + "/fbanh/_phongthuy/lich_tiktok.json")): bai["PTV", x["dueAt"][:10].replace("-", "") + "0900"] = x["text"]
     q = json.load(open(D + "/hang_doi.json")); co = {x["ma"] for x in q}; moi = []; thieu = []; sha = None; thay = set()
-    for d in subprocess.run(["git", "-C", G, "log", "--diff-filter=AM", "--name-only", "--format=@%H", "--", "fbanh/20*/*.mp4"], capture_output=True, text=True, check=True).stdout.splitlines():
+    for d in subprocess.run(["git", "-C", G, "log", "--no-renames", "--diff-filter=AM", "--name-only", "--format=@%H", "--", "fbanh/20*/*.mp4"], capture_output=True, text=True, check=True).stdout.splitlines():
         if d.startswith("@"): sha = d[1:]; continue
         m = re.fullmatch(r"fbanh/\d{4}-\d\d/([A-Z]{3})-(\d{8})-([^-.]+)(?:-[^/]*)?\.mp4", d)
         if not m or m[1] not in KENH: continue
