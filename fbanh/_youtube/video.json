@@ -1,5 +1,23 @@
 [
  {
+  "id": "rg6difm_xxw",
+  "kenh": "be_go",
+  "ten": "Vợ hát được 41 điểm | Chuyện vợ chồng",
+  "tom": "Vợ hát karaoke được 41 điểm, anh cười to nhất. Khuya xem lại clip, anh mới nghe ra đó là bài hát ngày cưới.",
+  "bia": "bia/rg6difm_xxw.jpg",
+  "luc": "2027-01-02T13:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "xu4QBfTGDU4",
+  "kenh": "be_go",
+  "ten": "Bốn giờ sáng, ai dùng điện? | Chuyện bố và con",
+  "tom": "Tiền điện tăng, anh dậy 4 giờ sáng để rình. Hoá ra bố đang đun nước ấm cho anh rửa mặt, còn máy sưởi của bố vẫn nguyên dây buộc.",
+  "bia": "bia/xu4QBfTGDU4.jpg",
+  "luc": "2027-01-02T01:00:00Z",
+  "giay": 0
+ },
+ {
   "id": "psWN4kSTLbk",
   "kenh": "be_go",
   "ten": "Mùng một chúc Tết, một lời xin lỗi chưa đúng ý | Thẻ Soi Tâm",
@@ -171,15 +189,6 @@
   "giay": 56
  },
  {
-  "id": "9k6py0eZROg",
-  "kenh": "tong_hop",
-  "ten": "Giải đua vô tri: những thứ hay thất lạc nhất nhà, đứa nào về nhất?",
-  "tom": "Những thứ hay thất lạc nhất trong nhà. Đoán xem đứa nào về nhất. 🏁",
-  "bia": "bia/9k6py0eZROg.jpg",
-  "luc": "2026-12-31T01:45:00Z",
-  "giay": 35
- },
- {
   "id": "eYWJDozfp70",
   "kenh": "be_go",
   "ten": "Cuộc gọi được ghi âm | Lời nói với người lạ",
@@ -216,6 +225,15 @@
   "giay": 75
  },
  {
+  "id": "9k6py0eZROg",
+  "kenh": "tong_hop",
+  "ten": "Giải đua vô tri: những thứ hay thất lạc nhất nhà, đứa nào về nhất?",
+  "tom": "Những thứ hay thất lạc nhất trong nhà. Đoán xem đứa nào về nhất. 🏁",
+  "bia": "bia/9k6py0eZROg.jpg",
+  "luc": "2026-12-31T01:00:00Z",
+  "giay": 35
+ },
+ {
   "id": "mnGjQm8V6Vg",
   "kenh": "phim",
   "ten": "Thuê Bố Một Ngày - Tập 9: Trò nhận tội thay",
@@ -230,7 +248,7 @@
   "ten": "Ngày cuối năm, chọn một trong ba lá | Thẻ Soi Tâm",
   "tom": "Ngày cuối cùng của năm, chọn một lá thôi, chọn rồi thì đừng đổi. Lá nào làm bạn chững lại?",
   "bia": "bia/-JyvPmgeWPU.jpg",
-  "luc": "2026-12-31T00:30:00Z",
+  "luc": "2026-12-31T00:00:00Z",
   "giay": 44
  },
  {
