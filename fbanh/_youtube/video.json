@@ -1,5 +1,14 @@
 [
  {
+  "id": "lwp2FV59CVA",
+  "kenh": "be_go",
+  "ten": "Năm giây, tự trả lời một câu | Thẻ Soi Tâm",
+  "tom": "Năm giây thôi, tự trả lời một câu: hôm nay bạn có bỏ dở một việc chỉ vì nó khó hoặc không còn hứng thú không?",
+  "bia": "bia/lwp2FV59CVA.jpg",
+  "luc": "2027-01-02T14:30:00Z",
+  "giay": 0
+ },
+ {
   "id": "rg6difm_xxw",
   "kenh": "be_go",
   "ten": "Vợ hát được 41 điểm | Chuyện vợ chồng",
@@ -16,6 +25,15 @@
   "bia": "bia/xu4QBfTGDU4.jpg",
   "luc": "2027-01-02T01:00:00Z",
   "giay": 78
+ },
+ {
+  "id": "o7z0dlBG1P8",
+  "kenh": "be_go",
+  "ten": "Tin chúc Tết dồn dập, một tin nhắn hai chữ | Thẻ Soi Tâm",
+  "tom": "Một câu trả lời chỉ có hai chữ \"ừ, được\". Bạn có tự suy diễn ý xấu, dù chưa chắc người gửi có ý đó không?",
+  "bia": "bia/o7z0dlBG1P8.jpg",
+  "luc": "2027-01-02T00:30:00Z",
+  "giay": 0
  },
  {
   "id": "psWN4kSTLbk",
@@ -42,7 +60,7 @@
   "tom": "Khoá cửa báo con trai đêm nào cũng gần 12 giờ mới về. Anh quát con hư, tới đêm thứ 8 đi theo mới biết con ngồi ăn cơm cùng ai.",
   "bia": "bia/3vKzvC2BnWI.jpg",
   "luc": "2027-01-01T13:00:00Z",
-  "giay": 0
+  "giay": 78
  },
  {
   "id": "tEv_oZbnIKk",
@@ -69,7 +87,7 @@
   "tom": "Chị viết 10 điều phải làm trong năm mới. Con lén viết thêm điều thứ 11, và chị nhận ra năm ngoái con cũng xin đúng câu ấy.",
   "bia": "bia/XXlrsVpUldo.jpg",
   "luc": "2027-01-01T01:00:00Z",
-  "giay": 0
+  "giay": 74
  },
  {
   "id": "zJ1J0ekjvWM",
