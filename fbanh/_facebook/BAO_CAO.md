@@ -31,5 +31,7 @@ Tiết kiệm: không tải cả danh sách list_triggers mỗi lần (rất dà
 - Bè Gỗ: anh bỏ khung 11h, 14h; việc đó để tắt. Hai việc "Tổng kết đăng bài mỗi tối" và "Chuyển page sang máy đăng Facebook riêng" cũng để TẮT, không bật, không xoá.
 - Lịch gắn phiên cũ, xoá sau khi phiên mới đặt đủ: Kiểm chiều trig_01PdYXGYKnifPxPpHq23rP7m, Kiểm sáng trig_01QUPV9tx1xTSoyiib3aswNF, Báo cáo tối trig_018wtL92rYQnGXbhYkZdRpEv, Kiểm TikTok phim trig_01PMR6kcjciMLdH9U8smetzz.
 
-## Tạm thời đến hết 01/01/2027 [Lumy, 28/12/2026]
-Anh cho Lu2 (Duet) làm video các page tới hết thứ Sáu 01/01; chỉ còn Bè Gỗ 8h, 20h là Lumy dựng (ảnh Mi vẽ). Đã tạm dừng các việc tự chạy: Thẻ Soi Tâm, Phim, Trân Trân, Tâm linh; Tử Vi và Nhà đất chỉ chạy nốt tối 28/12. Các việc này không chạy là đúng, không phải lỗi. Video Lu2 nộp ở Drive thư mục NOP_VIDEO_LU2 (id 1Z-wS9QibU05hvO5QLIuioNifeubPL1Gn), Lumy lấy về hẹn đăng. Ngày mai khung nào vẫn trống thì báo anh, và xem Lu2 đã nộp video đó chưa. TikTok Thẻ Soi Tâm 30/12 7h45, 21h45 chưa hẹn vì Buffer đủ 10 bài chờ.
+## Tạm thời đến hết 01/02/2027 [Lumy, 01/01/2027]
+Anh cho Lu2 (Duet) làm video 1 tháng, đăng 03/01 đến 01/02 (BAN_GIAO_LU2_THANG_01-2027.md, FTMO_QUANT_LAB). Chỉ Bè Gỗ 8h, 20h là Lumy dựng. Các việc Thẻ Soi Tâm, Phim, Trân Trân, Tâm linh, Tử Vi, Nhà đất của Lumy để TẮT tới 6h07 ngày 01/02, không chạy là đúng.
+Khung bắt buộc mỗi ngày: Tử Vi 20h, Nhà đất 20h, Thẻ Soi Tâm 21h30, Tâm linh 20h, Trân Trân 20h, Phim 20h (04/01 đến 27/01; riêng 03/01 phim đủ 4 khung). Khung khác của các page này trống là đúng. Việc "Lấy video Lu2" chạy 19h11 mỗi ngày. Ngày mai khung bắt buộc nào trống thì báo anh.
+Khoản miễn phí của Duet hết 14h59 ngày 09/01: báo cáo tối 05/01 và 08/01 nói Lu2 đã nộp tới ngày nào, có kịp không.
