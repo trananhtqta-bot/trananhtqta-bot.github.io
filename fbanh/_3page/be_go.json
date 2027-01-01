@@ -6,7 +6,8 @@
   "2026-12-30": "8h bg13 May chi duong khong biet mang, 20h bg14 Bon ngay khoanh do tren lich cua bo: gui 28/12, cho anh gui anh (loi doc va lenh ve trong loi_all.py: V, LENH) -> DA NHAN ANH, DA HEN 28/12",
   "2026-12-31": "8h bg15 Cuoc goi duoc ghi am, 20h bg16 Ba tam anh cua vo: gui 29/12, cho anh gui anh (loi doc va lenh ve trong loi_all.py: V, LENH) -> DA NHAN ANH, DA HEN 29/12",
   "2027-01-01": "8h bg17 Dieu thu muoi mot (so tay muc tieu), 20h bg18 Nhat ky khoa cua: gui 30/12, cho anh gui anh (loi doc va lenh ve trong loi_all.py: V, LENH). Gui gop 1 khoi 20 anh: anh 1-10 = bg17, anh 11-20 = bg18 anh 1-10. Giong mau A da doc xong trong phien 30/12. -> DA NHAN ANH (phien 31/12), DA HEN 31/12",
-  "2027-01-02": "8h bg19 Bon gio sang (bieu do dien, bo dun nuoc am), 20h bg20 Bon muoi mot diem (man hinh cham diem karaoke): gui 31/12, cho anh gui anh (loi doc va lenh ve trong loi_all.py: V, LENH bg19_20). Gui gop 1 khoi 20 anh: anh 1-10 = bg19, anh 11-20 = bg20. Giong mau A da doc xong trong phien 31/12 (73s, 77s; bg19 cau 6 dung fix_bg19_6.mp3). -> DA NHAN ANH, DA HEN 31/12"
+  "2027-01-02": "8h bg19 Bon gio sang (bieu do dien, bo dun nuoc am), 20h bg20 Bon muoi mot diem (man hinh cham diem karaoke): gui 31/12, cho anh gui anh (loi doc va lenh ve trong loi_all.py: V, LENH bg19_20). Gui gop 1 khoi 20 anh: anh 1-10 = bg19, anh 11-20 = bg20. Giong mau A da doc xong trong phien 31/12 (73s, 77s; bg19 cau 6 dung fix_bg19_6.mp3). -> DA NHAN ANH, DA HEN 31/12",
+  "2027-01-03": "8h bg21 Nhom chat gia dinh (man hinh nhom chat, bo cho chu Da xem), 20h bg22 Ket thieu hai tram nghin (camera quan pho co dong ho): gui 01/01, cho anh gui anh (loi doc va lenh ve trong loi_all.py: V, LENH bg21_22). Gui gop 1 khoi 20 anh: anh 1-10 = bg21, anh 11-20 = bg22."
  },
  "da_hen": [
   "2026-12-25 8h, 20h",

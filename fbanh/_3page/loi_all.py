@@ -741,3 +741,74 @@ BỐI CẢNH: ảnh 11 đến 13 là phòng karaoke gia đình ở Việt Nam, �
 ẢNH 18: Đêm khuya, phòng khách tối. Chồng ngồi trên ghế, điện thoại đặt trên đùi, ánh màn hình hắt lên mặt, mắt đỏ hoe, ân hận. Cận nửa người. Chỉ có chồng.
 ẢNH 19: Buổi sáng nắng ấm trong bếp. Phía trước, vợ đang rửa bát ở bồn, tay còn bọt xà phòng, quay đầu lại bật cười. Phía sau, chồng đứng ở cửa bếp, cầm chiếc muôi gỗ làm micro, hát say sưa. Thấy rõ cả hai gương mặt. KHÔNG có con gái.
 ẢNH 20: Buổi sáng trong bếp. Chồng và vợ đứng sát nhau, cùng hát vào chiếc muôi gỗ, cười rạng rỡ. Con gái đứng phía trước vỗ tay, cười tít mắt. Nắng vàng tràn vào. Thấy rõ cả ba gương mặt."""
+
+V["bg21"]=("A",[
+("mo","Sáu giờ sáng, điện thoại rung. Bố lại gửi ảnh hoa vào nhóm gia đình.","6 giờ sáng, điện thoại rung. Bố lại gửi ảnh hoa vào nhóm gia đình."),
+("ngay","Sáng nào cũng vậy. Một tấm ảnh hoa, một câu: chúc các con ngày mới vui vẻ.",None),
+("xem","Bốn anh em, ai cũng xem. Mà chẳng ai trả lời.","4 anh em, ai cũng xem. Mà chẳng ai trả lời."),
+("gat","Có hôm thức khuya, mới chợp mắt đã bị đánh thức. Anh nhắn: bố gửi ít thôi, để con ngủ.",None),
+("im","Hôm sau, nhóm im lặng. Hôm sau nữa, cũng im lặng. Anh thấy dễ chịu hẳn.",None),
+("ba","Đến ngày thứ ba, anh bắt đầu lo. Anh gọi về, chuông đổ mãi, bố không nghe máy.","Đến ngày thứ 3, anh bắt đầu lo. Anh gọi về, chuông đổ mãi, bố không nghe máy."),
+("ve","Anh bỏ cả việc, phóng xe bốn mươi cây số về quê.","Anh bỏ cả việc, phóng xe 40 cây số về quê."),
+("san","Bố đang tưới cây ngoài sân. Thấy con, bố cười: sao hôm nay lại về?",None),
+("hoi","Anh hỏi: mấy hôm nay, sao bố không gửi ảnh nữa? Bố bảo: sợ làm phiền các con.",None),
+("da","Rồi bố nói nhỏ: bố gửi, đâu phải để các con khen. Bố chờ hiện chữ đã xem thôi.","Rồi bố nói nhỏ: bố gửi, đâu phải để các con khen. Bố chờ hiện chữ \"Đã xem\" thôi."),
+("biet","Đứa nào đã xem, là bố biết đứa ấy đã dậy, vẫn khoẻ. Thế là bố yên tâm.",None),
+("lang","Anh đứng lặng. Ảnh hoa ấy, anh cứ tưởng bố lấy trên mạng. Hoá ra sáng nào, bố cũng ra vườn chụp.",None),
+("gui","Sáng hôm sau, sáu giờ, anh gửi ảnh trước: con dậy rồi, bố ơi.","Sáng hôm sau, 6 giờ, anh gửi ảnh trước: con dậy rồi, bố ơi."),
+("ron","Rồi chị cả, rồi cô út, từng người một trả lời. Nhóm gia đình, lần đầu rộn ràng như thế.",None),
+("ket","Có tin nhắn nào của người nhà, bạn đã xem, mà chưa trả lời?",None),
+])
+V["bg22"]=("A",[
+("mo","Tối nay, két tiền thiếu đúng hai trăm nghìn. Chị nhìn ngay sang con bé mới vào làm.","Tối nay, két tiền thiếu đúng 200.000 đồng. Chị nhìn ngay sang con bé mới vào làm."),
+("hoi","Chị hỏi thẳng, trước mặt cả quán: em có cầm không?",None),
+("lac","Con bé đỏ bừng mặt, lắc đầu: em không lấy đâu chị.",None),
+("lanh","Chị lạnh giọng: không phải nói nhiều. Để chị xem lại camera.",None),
+("tua","Khuya, quán đóng cửa. Chị ngồi tua lại từng giờ một.",None),
+("vi","Bảy giờ tối. Khách bỏ quên cái ví. Con bé cầm ví, chạy theo ra tận ngoài đường để trả.","19:00. Khách bỏ quên cái ví. Con bé cầm ví, chạy theo ra tận ngoài đường để trả."),
+("tay","Tám giờ mười lăm. Có một bàn tay mở két, rút ra tờ hai trăm.","20:15. Có một bàn tay mở két, rút ra tờ 200.000 đồng."),
+("dung","Chị dừng hình lại, phóng to lên. Đó là tay của chị.",None),
+("rau","Lúc ấy quán đông, người giao rau đến. Chị trả tiền, rồi quên luôn.",None),
+("cuoi","Chị định tắt máy, thì thấy thêm một đoạn nữa. Trước khi về, con bé quay lại, đứng trước két.",None),
+("bu","Nó lấy hai trăm nghìn trong túi mình, bỏ vào két, rồi lặng lẽ ra về.","Nó lấy 200.000 đồng trong túi mình, bỏ vào két, rồi lặng lẽ ra về."),
+("cong","Nó không lấy. Nó chỉ sợ mất việc. Số tiền ấy, là cả một ngày công của nó.",None),
+("xin","Sáng hôm sau, quán đông khách. Chị đứng giữa quán, nói to: hôm qua chị nghi oan cho em. Chị xin lỗi.",None),
+("nguoi","Nghi oan trước mặt bao nhiêu người, thì xin lỗi, cũng trước mặt bấy nhiêu người.",None),
+("ket","Có ai, bạn đã kết luận xong rồi, mà chưa kịp xem lại chính mình?",None),
+])
+# gửi gộp 1 khối 20 ảnh: ảnh 1-10 = bg21, ảnh 11-20 = bg22
+LENH["bg21_22"]=_CHUNGN.format(n=20,t="Nhóm chat gia đình\" (ảnh 1 đến 10) và video \"Két thiếu hai trăm nghìn\" (ảnh 11 đến 20)").replace('ảnh 11 đến 20)".','ảnh 11 đến 20).')+"""Ảnh nào cũng DỌC, là tranh màu nước, KHÔNG giống ảnh chụp. Hai video có nhân vật KHÁC NHAU, không lẫn sang nhau.
+
+===== VIDEO 1: NHÓM CHAT GIA ĐÌNH (ảnh 1 đến 10) =====
+NHÂN VẬT (giữ y hệt ở ảnh 1 đến 10):
+CON TRAI: khoảng 40 tuổi, mặt dài, đeo kính gọng đen mảnh, tóc đen rẽ ngôi lệch, áo sơ mi trắng, áo len ghi lê xám đậm, quần tây đen. Ở ảnh 2 mặc áo phông dài tay màu xám.
+BỐ GIÀ: khoảng 70 tuổi, dáng nhỏ, da nâu rám nắng, tóc hoa râm hơi thưa, ria mép bạc, áo sơ mi xanh lam nhạt, áo khoác len mỏng màu be, quần nâu.
+BỐI CẢNH: căn hộ thành phố của con trai; nhà mái ngói ở quê của bố có sân gạch đỏ và vườn hoa hồng nhỏ.
+
+ẢNH 1: Sáng sớm trong phòng ngủ, ánh sáng mờ ấm. Cận cảnh một bàn tay đàn ông cầm điện thoại dựng đứng, thật to, nhìn thẳng chính diện, màn hình sáng trắng TRỐNG, nằm giữa cảnh. Không thấy mặt ai.
+ẢNH 2: Trời còn tối. Con trai nằm trên giường, tóc rối, không đeo kính, nheo mắt bực bội nhìn điện thoại trong tay, ánh màn hình hắt lên mặt. Cận nửa người. Chỉ có con trai.
+ẢNH 3: Sáng sớm trong nhà quê. Bố già ngồi ở bàn gỗ, đeo kính lão, cúi sát điện thoại, gõ chậm bằng một ngón tay, mỉm cười. Cạnh tay có chén trà bốc hơi. Chỉ có bố già.
+ẢNH 4: Văn phòng ban ngày, cửa kính lớn. Con trai ngả lưng ghế, cầm cốc cà phê, vẻ thảnh thơi dễ chịu, điện thoại nằm úp trên bàn. Chỉ có con trai.
+ẢNH 5: Văn phòng. Con trai đứng bật dậy bên bàn, áp điện thoại vào tai, mặt lo lắng, tay kia nắm chặt. Cận nửa người. Chỉ có con trai.
+ẢNH 6: Con trai lái xe máy trên con đường làng ven cánh đồng lúa, đội mũ bảo hiểm trắng, áo khoác gió xanh đen, mặt căng thẳng vội vã, trời nhiều mây. Biển số để trắng. Chỉ có con trai.
+ẢNH 7: Sân gạch trước nhà mái ngói, nắng dịu. Bố già cầm bình tưới cây, quay lại cười hiền. Con trai đứng ở cổng, thở dốc, tay còn cầm mũ bảo hiểm. Thấy rõ cả hai gương mặt.
+ẢNH 8: Hai bố con ngồi cạnh nhau trên bậc thềm. Bố già cầm điện thoại, một ngón tay chỉ vào màn hình sáng trắng TRỐNG, cười ngượng. Con trai cúi đầu lắng nghe, mắt đỏ hoe. Cận nửa người, thấy rõ cả hai gương mặt.
+ẢNH 9: Sáng sớm tinh mơ trong vườn, sương nhẹ. Bố già khom lưng, hai tay giơ điện thoại chụp một bông hồng đỏ còn đọng sương, chăm chú và vui. Thấy rõ bông hoa ở phía trước và mặt bố. Chỉ có bố già.
+ẢNH 10: Sáng nắng vàng ở ban công căn hộ. Con trai quỳ một gối, giơ điện thoại chụp một chậu hoa nhỏ màu vàng, mỉm cười. Chỉ có con trai.
+
+===== VIDEO 2: KÉT THIẾU HAI TRĂM NGHÌN (ảnh 11 đến 20) =====
+NHÂN VẬT (giữ y hệt ở ảnh 11 đến 20):
+CHỊ CHỦ QUÁN: khoảng 42 tuổi, mặt tròn, tóc đen búi cao, áo len cao cổ màu đỏ mận, tạp dề vải màu đen.
+CÔ BÉ PHỤ QUÁN: khoảng 20 tuổi, gầy, mặt nhỏ, tóc đen tết một bím dài vắt vai, áo phông dài tay màu xanh ngọc, tạp dề vải màu kem, quần bò xanh.
+BỐI CẢNH: quán phở nhỏ ở Việt Nam, bàn ghế gỗ, nồi nước dùng bốc khói, quầy thu tiền bằng gỗ có ngăn kéo đựng tiền. Tờ tiền chỉ vẽ là tờ giấy màu đỏ hồng TRƠN, không chữ, không số, không hình người.
+
+ẢNH 11: Tối trong quán. Chị chủ quán đứng sau quầy, ngăn kéo tiền mở, tay cầm xấp tiền giấy trơn, ngẩng lên liếc sang một bên, ánh mắt nghi ngờ. Cận nửa người. Chỉ có chị chủ quán.
+ẢNH 12: Trong quán đang có khách. Chị chủ quán đứng khoanh tay, mặt nghiêm lạnh, nhìn cô bé phụ quán. Cô bé đứng đối diện, hai tay nắm tạp dề, sững sờ. Vài khách ngồi phía sau quay lại nhìn. Thấy rõ mặt hai người.
+ẢNH 13: Cận mặt cô bé phụ quán, má đỏ bừng, mắt rưng rưng, khẽ lắc đầu. Nền quán mờ ấm. Chỉ có cô bé.
+ẢNH 14: Khuya, quán tối, ghế đã úp lên bàn. Chị chủ quán ngồi một mình trước một màn hình máy tính to, nhìn từ phía sau vai chị, màn hình hướng thẳng chính diện, sáng trắng TRỐNG, nằm giữa cảnh. Chỉ có chị chủ quán.
+ẢNH 15: Góc nhìn từ trên cao chéo xuống như camera gắn trên trần. Cô bé phụ quán cầm chiếc ví da nâu giơ lên, chạy ra cửa quán đuổi theo một người đàn ông mặc áo khoác đen đang đi ngoài vỉa hè. KHÔNG có chị chủ quán.
+ẢNH 16: Góc nhìn từ trên cao chéo xuống như camera gắn trên trần, cận quầy thu tiền. Một bàn tay phụ nữ, tay áo len đỏ mận, đang rút một tờ tiền giấy đỏ hồng trơn khỏi ngăn kéo. Chỉ thấy bàn tay và cánh tay, KHÔNG thấy mặt ai.
+ẢNH 17: Khuya. Chị chủ quán ngồi trước ánh sáng trắng của màn hình hắt lên mặt, một tay che miệng, mắt mở to bàng hoàng, ân hận. Cận mặt, không thấy màn hình. Chỉ có chị chủ quán.
+ẢNH 18: Góc nhìn từ trên cao chéo xuống như camera gắn trên trần, quán vắng, đèn đã tắt bớt. Cô bé phụ quán đứng một mình trước quầy, khoác áo khoác mỏng màu xám, đang đặt một tờ tiền giấy đỏ hồng trơn vào ngăn kéo, đầu cúi. Chỉ có cô bé.
+ẢNH 19: Buổi sáng nắng ấm, quán đông khách. Chị chủ quán đứng giữa quán, cúi đầu xin lỗi, hai tay nắm lấy hai tay cô bé phụ quán. Cô bé bật khóc. Khách ngồi quanh ngẩng lên nhìn, ánh mắt xúc động. Thấy rõ mặt hai người.
+ẢNH 20: Buổi sáng trong quán. Chị chủ quán và cô bé phụ quán đứng cạnh nhau sau quầy, cùng bưng bát phở bốc khói, nhìn nhau cười tươi. Nắng vàng tràn vào. Thấy rõ cả hai gương mặt."""
