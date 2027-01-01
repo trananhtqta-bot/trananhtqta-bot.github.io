@@ -78,7 +78,7 @@
   "tom": "Mua mảnh đất vườn giá rẻ, định về xây nhà? Khoan đã, mở sổ ra xem có phải đất nông nghiệp không.",
   "bia": "bia/iaLRg-LermQ.jpg",
   "luc": "2027-01-02T13:00:00Z",
-  "giay": 0
+  "giay": 43
  },
  {
   "id": "DbSb-IKhfVk",
@@ -87,7 +87,7 @@
   "tom": "3 con giáp nói ít làm nhiều, năm mới được ghi nhận. Xem hạng 1 có phải tuổi bạn không?",
   "bia": "bia/DbSb-IKhfVk.jpg",
   "luc": "2027-01-02T13:00:00Z",
-  "giay": 0
+  "giay": 30
  },
  {
   "id": "PBWFVu-MU5w",
@@ -105,7 +105,7 @@
   "tom": "Tám đứa rủ nhau đi chơi. Cuối cùng còn một đứa. 🌀",
   "bia": "bia/4N-MRdTxy0Y.jpg",
   "luc": "2027-01-02T12:45:00Z",
-  "giay": 0
+  "giay": 33
  },
  {
   "id": "4GB3roxQc1U",
@@ -123,7 +123,7 @@
   "tom": "Một con gà con. Chờ một chút nhé. 😵",
   "bia": "bia/olNXsV5sGLg.jpg",
   "luc": "2027-01-02T08:00:00Z",
-  "giay": 0
+  "giay": 33
  },
  {
   "id": "hMlv0CAgywg",
@@ -132,7 +132,7 @@
   "tom": "Đầu năm, người ta về đền Bà Chúa Kho ở Bắc Ninh để vay lộc, vay vốn bằng lời khấn, cuối năm quay lại trả. Người ta tin Bà quý nhất chữ tín, còn các nhà sư nhắc: lòng thành mới quan trọng. Năm mới, bạn muốn vay điều gì nhất?",
   "bia": "bia/hMlv0CAgywg.jpg",
   "luc": "2027-01-02T07:00:00Z",
-  "giay": 0
+  "giay": 61
  },
  {
   "id": "3AGT13MjpLQ",
@@ -234,22 +234,22 @@
   "giay": 44
  },
  {
+  "id": "7DM18Cvsfyw",
+  "kenh": "phim",
+  "ten": "Bà Tư Phá Án - Tập 4: Vệt vôi dẫn tới kho",
+  "tom": "Bà Tư hỏi thẳng, ông Thịnh nhận đã giấu đèn vì lỡ làm nứt khung. Ông mở kho để trả lại, nhưng góc kho trống trơn.",
+  "bia": "bia/7DM18Cvsfyw.jpg",
+  "luc": "2027-01-01T14:00:27Z",
+  "giay": 81
+ },
+ {
   "id": "psWN4kSTLbk",
   "kenh": "be_go",
   "ten": "Mùng một chúc Tết, một lời xin lỗi chưa đúng ý | Thẻ Soi Tâm",
   "tom": "Mùng một sang ông bà chúc Tết, chồng quên mang quà, vợ dỗi cả đường. Anh xin lỗi rồi, mà vẫn chưa được bỏ qua.",
   "bia": "bia/psWN4kSTLbk.jpg",
-  "luc": "2027-01-01T14:30:00Z",
+  "luc": "2027-01-01T14:00:00Z",
   "giay": 43
- },
- {
-  "id": "5nEIgwdEjTQ",
-  "kenh": "tong_hop",
-  "ten": "Có nên mua món đồ trong giỏ hàng? Để trò vô tri quyết định hộ",
-  "tom": "Có nên mua món đồ trong giỏ hàng không? 🎯",
-  "bia": "bia/5nEIgwdEjTQ.jpg",
-  "luc": "2027-01-01T14:30:00Z",
-  "giay": 26
  },
  {
   "id": "NyUjO1YMti8",
@@ -261,13 +261,13 @@
   "giay": 47
  },
  {
-  "id": "7DM18Cvsfyw",
-  "kenh": "phim",
-  "ten": "Bà Tư Phá Án - Tập 4: Vệt vôi dẫn tới kho",
-  "tom": "Bà Tư hỏi thẳng, ông Thịnh nhận đã giấu đèn vì lỡ làm nứt khung. Ông mở kho để trả lại, nhưng góc kho trống trơn.",
-  "bia": "bia/7DM18Cvsfyw.jpg",
+  "id": "5nEIgwdEjTQ",
+  "kenh": "tong_hop",
+  "ten": "Có nên mua món đồ trong giỏ hàng? Để trò vô tri quyết định hộ",
+  "tom": "Có nên mua món đồ trong giỏ hàng không? 🎯",
+  "bia": "bia/5nEIgwdEjTQ.jpg",
   "luc": "2027-01-01T14:00:00Z",
-  "giay": 81
+  "giay": 26
  },
  {
   "id": "tEv_oZbnIKk",
