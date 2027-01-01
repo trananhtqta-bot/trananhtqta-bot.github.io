@@ -1,5 +1,5 @@
 # id: (giọng, [(cảnh, lời đọc, phụ đề hoặc None)])
-CTA_ND=("ket","Bạn cần mua hay bán nhà hoặc đất tại Thái Bình, thì liên hệ số: không chín bảy bốn, không bảy bốn, không sáu chín.","Bạn cần mua hay bán nhà hoặc đất tại Thái Bình thì liên hệ 0974 074 069")
+CTA_ND=("ket","Bạn cần mua hay bán nhà hoặc đất tại Thái Bình, thì liên hệ số: không ba bốn tám, chín bảy tám, tám sáu hai.","Bạn cần mua hay bán nhà hoặc đất tại Thái Bình thì liên hệ 0348 978 862")
 BG_END=("ket","Bè Gỗ Trên Sông, soi tâm và sửa mình.",None)
 V={
 "bg1":("A",[
@@ -510,8 +510,8 @@ V["tv13"]=("C",[
 ("h1","Hạng nhất, tuổi Dần. Vẫn cười nói như thường. Nhưng tối đó rửa bát, tiếng kêu to hẳn lên.","Hạng 1, tuổi Dần. Vẫn cười nói như thường. Nhưng tối đó rửa bát, tiếng kêu to hẳn lên."),
 ("dan","Ghen một chút là còn thương. Nói ra nhẹ nhàng, thì người ta mới hiểu.",None),
 ("ket","Nhà bạn, ai là người hay ghen mà không chịu nhận?",None)])
-SDT="Bạn cần mua hay bán nhà hoặc đất tại Thái Bình, thì liên hệ số: không chín bảy bốn, không bảy bốn, không sáu chín."
-SDS="Bạn cần mua hay bán nhà hoặc đất tại Thái Bình thì liên hệ 0974 074 069"
+SDT="Bạn cần mua hay bán nhà hoặc đất tại Thái Bình, thì liên hệ số: không ba bốn tám, chín bảy tám, tám sáu hai."
+SDS="Bạn cần mua hay bán nhà hoặc đất tại Thái Bình thì liên hệ 0348 978 862"
 V["nd11"]=("A",[
 ("mo","Đi mua nhà, ưng lắm rồi. Hỏi xem sổ đỏ, chủ nhà đưa ra một tờ phô tô.",None),
 ("ket_sat","Hỏi sổ gốc đâu, chủ nhà mới nói: sổ đang nằm ở ngân hàng, anh ạ.","Hỏi sổ gốc đâu, chủ nhà mới nói: sổ đang nằm ở ngân hàng anh ạ."),
