@@ -6,7 +6,7 @@
   "tom": "Thắng cãi cái điều khiển ti vi mà về vẫn thấy buồn. Lá số 1 hỏi: hôm nay bạn có cố cãi cho bằng được dù biết mình cũng có phần sai không?",
   "bia": "bia/9rAxQyh1XPk.jpg",
   "luc": "2027-01-03T14:30:00Z",
-  "giay": 0
+  "giay": 70
  },
  {
   "id": "MhNX-aen9zo",
@@ -15,7 +15,7 @@
   "tom": "Bà Tư tìm ra thủ phạm cuối cùng khiến đèn đứng im, và chiếc đèn của ông Toàn quay lại giữa sân sau bốn mươi năm. Ông Thịnh xin lỗi Hưng trước cả khu.",
   "bia": "bia/MhNX-aen9zo.jpg",
   "luc": "2027-01-03T14:00:00Z",
-  "giay": 0
+  "giay": 102
  },
  {
   "id": "A2WCuX0UUSk",
@@ -24,7 +24,7 @@
   "tom": "Mùng một Tết, người lớn nhận lỗi, cả khu cùng sửa đèn: ông Thịnh hàn khung theo cách Hưng học từ bố, cô Lan dán giấy, Bin vẽ hình. Nhưng đến lúc thắp, đèn sáng mà không quay.",
   "bia": "bia/A2WCuX0UUSk.jpg",
   "luc": "2027-01-03T13:00:00Z",
-  "giay": 0
+  "giay": 90
  },
  {
   "id": "jQFTOYD05pA",
@@ -33,7 +33,7 @@
   "tom": "Tờ biên nhận ở tiệm đồ cũ có chữ ký của bà Hạnh. Bà nhận hết, kể chuyện món nợ của con trai, và Hưng đã đứng ngoài cửa nghe được tất cả.",
   "bia": "bia/jQFTOYD05pA.jpg",
   "luc": "2027-01-03T07:00:00Z",
-  "giay": 0
+  "giay": 97
  },
  {
   "id": "3H9K9E_UPww",
@@ -42,7 +42,7 @@
   "tom": "Ông Thịnh thú nhận năm 1990 chính ông tố ông Toàn lấy tiền quỹ. Bà Tư lặng người, vì chính bà từng tìm thấy phong bì tiền ấy kẹp trong một cuốn sách thư viện.",
   "bia": "bia/3H9K9E_UPww.jpg",
   "luc": "2027-01-03T01:00:00Z",
-  "giay": 0
+  "giay": 93
  },
  {
   "id": "lwp2FV59CVA",
@@ -72,6 +72,24 @@
   "giay": 82
  },
  {
+  "id": "iaLRg-LermQ",
+  "kenh": "tu_vi",
+  "ten": "Mua đất vườn giá rẻ để xây nhà: xem kỹ sổ trước khi cọc",
+  "tom": "Mua mảnh đất vườn giá rẻ, định về xây nhà? Khoan đã, mở sổ ra xem có phải đất nông nghiệp không.",
+  "bia": "bia/iaLRg-LermQ.jpg",
+  "luc": "2027-01-02T13:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "DbSb-IKhfVk",
+  "kenh": "tu_vi",
+  "ten": "3 con giáp nói ít làm nhiều, năm mới 2027 được ghi nhận",
+  "tom": "3 con giáp nói ít làm nhiều, năm mới được ghi nhận. Xem hạng 1 có phải tuổi bạn không?",
+  "bia": "bia/DbSb-IKhfVk.jpg",
+  "luc": "2027-01-02T13:00:00Z",
+  "giay": 0
+ },
+ {
   "id": "PBWFVu-MU5w",
   "kenh": "phim",
   "ten": "Bà Tư Phá Án - Tập 7: Cái bọc của Hưng",
@@ -79,6 +97,42 @@
   "bia": "bia/PBWFVu-MU5w.jpg",
   "luc": "2027-01-02T13:00:00Z",
   "giay": 77
+ },
+ {
+  "id": "4N-MRdTxy0Y",
+  "kenh": "tong_hop",
+  "ten": "Vòng loại vô tri: tám đứa đi chơi, đứa nào ở lại cuối cùng?",
+  "tom": "Tám đứa rủ nhau đi chơi. Cuối cùng còn một đứa. 🌀",
+  "bia": "bia/4N-MRdTxy0Y.jpg",
+  "luc": "2027-01-02T12:45:00Z",
+  "giay": 0
+ },
+ {
+  "id": "4GB3roxQc1U",
+  "kenh": "tong_hop",
+  "ten": "Nếu ảnh gia đình 20 năm trước bỗng có thêm một cô bé lạ?",
+  "tom": "Dọn nhà đón Tết, bạn lôi ra tấm ảnh gia đình chụp 20 năm trước. Trong ảnh có thêm một cô bé đang nắm tay bạn, cả nhà không ai nhận ra. Chỉ có mẹ lặng người rất lâu.",
+  "bia": "bia/4GB3roxQc1U.jpg",
+  "luc": "2027-01-02T08:00:00Z",
+  "giay": 48
+ },
+ {
+  "id": "olNXsV5sGLg",
+  "kenh": "tong_hop",
+  "ten": "Một con gà con cứ nhân đôi mãi, bao giờ thì đầy vòng tròn?",
+  "tom": "Một con gà con. Chờ một chút nhé. 😵",
+  "bia": "bia/olNXsV5sGLg.jpg",
+  "luc": "2027-01-02T08:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "hMlv0CAgywg",
+  "kenh": "tong_hop",
+  "ten": "Đền Bà Chúa Kho đầu năm: vay lộc rồi cuối năm phải trả thế nào?",
+  "tom": "Đầu năm, người ta về đền Bà Chúa Kho ở Bắc Ninh để vay lộc, vay vốn bằng lời khấn, cuối năm quay lại trả. Người ta tin Bà quý nhất chữ tín, còn các nhà sư nhắc: lòng thành mới quan trọng. Năm mới, bạn muốn vay điều gì nhất?",
+  "bia": "bia/hMlv0CAgywg.jpg",
+  "luc": "2027-01-02T07:00:00Z",
+  "giay": 0
  },
  {
   "id": "3AGT13MjpLQ",
@@ -90,6 +144,42 @@
   "giay": 80
  },
  {
+  "id": "WlaYHGexEDc",
+  "kenh": "tong_hop",
+  "ten": "Gọi vía của người Thái Nghệ An: vì sao giấu nắm cơm trong áo?",
+  "tom": "Người Thái ở Nghệ An tin hồn vía đi lạc sẽ đói, nên gói một nắm cơm nhỏ trong lá chuối, giấu giữa lớp áo, mang tới thầy cúng gọi vía. Lễ ấy làm cả cho con cháu đi xa về ăn Tết. Năm nay, bạn có về nhà ăn Tết không?",
+  "bia": "bia/WlaYHGexEDc.jpg",
+  "luc": "2027-01-02T04:00:00Z",
+  "giay": 64
+ },
+ {
+  "id": "9yrMG-xNAGo",
+  "kenh": "tu_vi",
+  "ten": "Phong thủy giếng cổ: nhà có giếng bỏ không, đừng vội lấp",
+  "tom": "Nhà có giếng cổ bỏ không, định lấp đi cho gọn? Khoan đã. Quê bạn còn giếng cổ nào không?",
+  "bia": "bia/9yrMG-xNAGo.jpg",
+  "luc": "2027-01-02T02:00:00Z",
+  "giay": 19
+ },
+ {
+  "id": "hC8cbmw7hLY",
+  "kenh": "tong_hop",
+  "ten": "Nếu trên đầu mỗi người có một thanh máu, bạn sẽ thấy gì?",
+  "tom": "Sáng nay mở mắt ra, bạn thấy trên đầu mỗi người có một thanh máu. Bố còn một nửa, đồng nghiệp đỏ rực, ai cũng bảo mình ổn. Cả ngày bạn đi nạp máu cho từng người, tối về soi gương mới thấy thanh máu của chính mình.",
+  "bia": "bia/hC8cbmw7hLY.jpg",
+  "luc": "2027-01-02T02:00:00Z",
+  "giay": 47
+ },
+ {
+  "id": "liv3p2Aa84g",
+  "kenh": "tong_hop",
+  "ten": "Giải đua vô tri: con ốc bảo hôm nay nó sẽ thắng, bạn tin không?",
+  "tom": "Con ốc nói hôm nay nó sẽ thắng. Bạn tin không? 🏁",
+  "bia": "bia/liv3p2Aa84g.jpg",
+  "luc": "2027-01-02T01:45:00Z",
+  "giay": 35
+ },
+ {
   "id": "xu4QBfTGDU4",
   "kenh": "be_go",
   "ten": "Bốn giờ sáng, ai dùng điện? | Chuyện bố và con",
@@ -97,6 +187,33 @@
   "bia": "bia/xu4QBfTGDU4.jpg",
   "luc": "2027-01-02T01:00:00Z",
   "giay": 78
+ },
+ {
+  "id": "RYP8WHc3bEE",
+  "kenh": "tu_vi",
+  "ten": "Sổ đỏ đang thế chấp ngân hàng, giá rẻ có nên mua không?",
+  "tom": "Sổ đỏ đang thế chấp ngân hàng mà giá rẻ, có mua được không? Mua được, nhưng phải có sự đồng ý của bên nhận thế chấp, thường là ngân hàng (Bộ luật Dân sự 2015, Điều 320, 321).",
+  "bia": "bia/RYP8WHc3bEE.jpg",
+  "luc": "2027-01-02T01:00:00Z",
+  "giay": 43
+ },
+ {
+  "id": "X74RTKkhKLI",
+  "kenh": "tu_vi",
+  "ten": "3 con giáp đầu năm 2027 làm ăn thuận nhất, có tuổi bạn không?",
+  "tom": "3 con giáp đầu năm làm ăn thuận nhất. Xem hạng 1 có phải tuổi bạn không?",
+  "bia": "bia/X74RTKkhKLI.jpg",
+  "luc": "2027-01-02T01:00:00Z",
+  "giay": 30
+ },
+ {
+  "id": "m_64ZPR2Fig",
+  "kenh": "tong_hop",
+  "ten": "Bến nước của người Ê Đê: vì sao cây quanh bến không ai dám chặt?",
+  "tom": "Ở buôn làng Ê Đê, bến nước linh thiêng không kém nhà dài. Người tìm ra nguồn nước được tôn làm chủ bến, cây quanh bến dù nhỏ cũng không ai chặt. Quê bạn có giếng làng hay bến nước nào được giữ gìn như thế không?",
+  "bia": "bia/m_64ZPR2Fig.jpg",
+  "luc": "2027-01-02T01:00:00Z",
+  "giay": 65
  },
  {
   "id": "4ROtpL5dyqs",
@@ -126,6 +243,24 @@
   "giay": 43
  },
  {
+  "id": "5nEIgwdEjTQ",
+  "kenh": "tong_hop",
+  "ten": "Có nên mua món đồ trong giỏ hàng? Để trò vô tri quyết định hộ",
+  "tom": "Có nên mua món đồ trong giỏ hàng không? 🎯",
+  "bia": "bia/5nEIgwdEjTQ.jpg",
+  "luc": "2027-01-01T14:30:00Z",
+  "giay": 26
+ },
+ {
+  "id": "NyUjO1YMti8",
+  "kenh": "tong_hop",
+  "ten": "Nếu hàng xóm bảo nhà bạn đã bỏ hoang 20 năm?",
+  "tom": "Sáng nay bác hàng xóm bảo nhà bạn bỏ hoang 20 năm rồi. Bạn mở cửa, mâm cơm vẫn nóng, mẹ vẫn gọi. Bác bước vào, và cũng thấy y như vậy.",
+  "bia": "bia/NyUjO1YMti8.jpg",
+  "luc": "2027-01-01T14:00:00Z",
+  "giay": 47
+ },
+ {
   "id": "7DM18Cvsfyw",
   "kenh": "phim",
   "ten": "Bà Tư Phá Án - Tập 4: Vệt vôi dẫn tới kho",
@@ -133,6 +268,15 @@
   "bia": "bia/7DM18Cvsfyw.jpg",
   "luc": "2027-01-01T14:00:00Z",
   "giay": 81
+ },
+ {
+  "id": "tEv_oZbnIKk",
+  "kenh": "phim",
+  "ten": "Bà Tư Phá Án - Tập 3: Tiếng quay nửa đêm",
+  "tom": "Cô giáo Lan chỉ làm đèn giấy cho học trò. Nhưng bà Hạnh tố Hưng giữ chìa kho, và ông tổ trưởng đuổi Hưng khỏi khu ngay trước Tết.",
+  "bia": "bia/tEv_oZbnIKk.jpg",
+  "luc": "2027-01-01T13:00:04Z",
+  "giay": 90
  },
  {
   "id": "3vKzvC2BnWI",
@@ -171,21 +315,12 @@
   "giay": 51
  },
  {
-  "id": "tEv_oZbnIKk",
-  "kenh": "phim",
-  "ten": "Bà Tư Phá Án - Tập 3: Tiếng quay nửa đêm",
-  "tom": "Cô giáo Lan chỉ làm đèn giấy cho học trò. Nhưng bà Hạnh tố Hưng giữ chìa kho, và ông tổ trưởng đuổi Hưng khỏi khu ngay trước Tết.",
-  "bia": "bia/tEv_oZbnIKk.jpg",
-  "luc": "2027-01-01T13:00:00Z",
-  "giay": 90
- },
- {
   "id": "0UX5KdgyBvE",
   "kenh": "tong_hop",
   "ten": "Đứa nào rơi đầu tiên phải rửa bát: trò vô tri loại dần",
   "tom": "Đứa nào rơi đầu tiên thì phải rửa bát. 🌀",
   "bia": "bia/0UX5KdgyBvE.jpg",
-  "luc": "2027-01-01T12:45:00Z",
+  "luc": "2027-01-01T12:00:00Z",
   "giay": 35
  },
  {
