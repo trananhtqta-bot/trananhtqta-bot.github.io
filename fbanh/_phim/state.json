@@ -1,22 +1,6 @@
 {
  "ghi_chu": "phim_dang_lam = null thi mo phim moi. Tap da hen dang moi tinh vao da_lam.",
- "phim_dang_lam": {
-  "ten": "Bà Tư Phá Án",
-  "ma": "ba-tu-pha-an",
-  "loai": "trinh thám nhẹ, hài, tình làng nghĩa xóm ngày Tết",
-  "so_tap": 12,
-  "da_lam": [
-   1,
-   2,
-   3,
-   4,
-   5,
-   6,
-   7,
-   8
-  ],
-  "ghi_chu": "Lu2 da nop du tap 5-12 tren Drive, hen tiep theo gio trong .json"
- },
+ "phim_dang_lam": null,
  "da_xong": [
   {
    "ten": "Một Phần Trăm Pin",
@@ -49,6 +33,13 @@
    "loai": "hài lật kèo, tình cảm gia đình",
    "so_tap": 12,
    "tom": "Ngân không có bố, nhà trai chê, ra chợ thuê ông Khiêm sửa giày đóng vai bố một ngày; đôi hạc bạc, trò nhận tội thay, hợp đồng trọn đời"
+  },
+  {
+   "ten": "Bà Tư Phá Án",
+   "ma": "ba-tu-pha-an",
+   "loai": "trinh thám nhẹ, hài, tình làng nghĩa xóm ngày Tết",
+   "so_tap": 12,
+   "tom": "27 Tết mất chiếc đèn kéo quân khung đồng ở khu tập thể A4; bà Tư bán nước chè tìm ra bà Hạnh bán đèn, ông Thịnh tố oan ông Toàn năm 1990; Hưng shipper là con ông Toàn. Để ngỏ vụ năm 1979"
   }
  ],
  "ngay_da_lam": [
@@ -59,6 +50,7 @@
   "2026-12-30",
   "2026-12-31",
   "2027-01-01",
-  "2027-01-02"
+  "2027-01-02",
+  "2027-01-03"
  ]
 }

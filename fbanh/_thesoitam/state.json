@@ -188,6 +188,18 @@
    "mau": "xanh dem, vang",
    "gia": false,
    "ma": "Lu2 lam"
+  },
+  {
+   "ngay": "2027-01-03",
+   "gio": "21h30",
+   "ten": "thang-cai-van-buon",
+   "kieu": "chuyen nha, bong bong thoai vo chong",
+   "la": [
+    1
+   ],
+   "mau": "xanh dem",
+   "gia": false,
+   "ma": "Lu2 lam"
   }
  ],
  "anh_drive_da_lay": [],
