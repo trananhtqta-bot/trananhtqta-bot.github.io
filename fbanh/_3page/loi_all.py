@@ -768,7 +768,7 @@ V["bg22"]=("A",[
 ("vi","Bảy giờ tối. Khách bỏ quên cái ví. Con bé cầm ví, chạy theo ra tận ngoài đường để trả.","19:00. Khách bỏ quên cái ví. Con bé cầm ví, chạy theo ra tận ngoài đường để trả."),
 ("tay","Tám giờ mười lăm. Có một bàn tay mở két, rút ra tờ hai trăm.","20:15. Có một bàn tay mở két, rút ra tờ 200.000 đồng."),
 ("dung","Chị dừng hình lại, phóng to lên. Đó là tay của chị.",None),
-("rau","Lúc ấy quán đông, người giao rau đến. Chị trả tiền, rồi quên luôn.",None),
+("rau","Lúc ấy quán đông, người giao hàng đến. Chị trả tiền, rồi quên luôn.",None),
 ("cuoi","Chị định tắt máy, thì thấy thêm một đoạn nữa. Trước khi về, con bé quay lại, đứng trước két.",None),
 ("bu","Nó lấy hai trăm nghìn trong túi mình, bỏ vào két, rồi lặng lẽ ra về.","Nó lấy 200.000 đồng trong túi mình, bỏ vào két, rồi lặng lẽ ra về."),
 ("cong","Nó không lấy. Nó chỉ sợ mất việc. Số tiền ấy, là cả một ngày công của nó.",None),
