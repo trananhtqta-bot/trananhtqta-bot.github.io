@@ -60,7 +60,7 @@ def main():
                 try: r = urllib.request.urlopen(urllib.request.Request(u, method="HEAD", headers={"User-Agent": "Mozilla/5.0"}), timeout=40); break
                 except Exception as e: loi = e; time.sleep(15)
             else: sys.exit(f"sau 10 phút vẫn chưa tải được {u}: {loi}")
-            n = int(r.headers.get("Content-Length") or 0); assert n < 22e6, ("file quá 22MB", f, n)
+            n = int(r.headers.get("Content-Length") or 0); assert n < (99e6 if f.startswith("https://raw.githubusercontent.com/") and "/fbanh/" not in f else 22e6), ("file quá 22MB (phim dài ở nhánh phim-dai: 99MB)", f, n)
     def them():
         q = json.load(open(F)); cu = {x["ma"] for x in q}; q += [v for v in m if v["ma"] not in cu]; json.dump(q, open(F, "w"), ensure_ascii=False, indent=1)
     day(them, F, "Facebook: hen " + ", ".join(v["ma"] for v in m)[:80])
