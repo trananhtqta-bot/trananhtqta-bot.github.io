@@ -812,3 +812,78 @@ BỐI CẢNH: quán phở nhỏ ở Việt Nam, bàn ghế gỗ, nồi nước d
 ẢNH 18: Góc nhìn từ trên cao chéo xuống như camera gắn trên trần, quán vắng, đèn đã tắt bớt. Cô bé phụ quán đứng một mình trước quầy, khoác áo khoác mỏng màu xám, đang đặt một tờ tiền giấy đỏ hồng trơn vào ngăn kéo, đầu cúi. Chỉ có cô bé.
 ẢNH 19: Buổi sáng nắng ấm, quán đông khách. Chị chủ quán đứng giữa quán, cúi đầu xin lỗi, hai tay nắm lấy hai tay cô bé phụ quán. Cô bé bật khóc. Khách ngồi quanh ngẩng lên nhìn, ánh mắt xúc động. Thấy rõ mặt hai người.
 ẢNH 20: Buổi sáng trong quán. Chị chủ quán và cô bé phụ quán đứng cạnh nhau sau quầy, cùng bưng bát phở bốc khói, nhìn nhau cười tươi. Nắng vàng tràn vào. Thấy rõ cả hai gương mặt."""
+
+# ===== 02/01/2027, cho ngày 04/01/2027 =====
+V["bg23"]=("A",[
+("mo","Năm giờ sáng chủ nhật, điện thoại của vợ lại reo. Anh với tay, tắt luôn.","5 giờ sáng chủ nhật, điện thoại của vợ lại reo. Anh với tay, tắt luôn."),
+("chin","Anh mở ra xem. Chín cái báo thức. Anh tắt hết, cho cả nhà ngủ một hôm.","Anh mở ra xem. 9 cái báo thức. Anh tắt hết, cho cả nhà ngủ một hôm."),
+("day","Tám giờ, cả nhà mới dậy. Chị hốt hoảng: thôi chết, nồi cháo của mẹ.","8 giờ, cả nhà mới dậy. Chị hốt hoảng: thôi chết, nồi cháo của mẹ."),
+("loan","Bà chưa có gì ăn. Con muộn buổi học vẽ. Còn anh, tìm mãi không ra đôi tất.",None),
+("em","Anh gãi đầu: lạ nhỉ, sao mọi hôm nhà mình êm thế?",None),
+("bat","Chị không trách. Chị ngồi bật lại, từng cái một. Lúc ấy, anh mới đọc kỹ.",None),
+("doc","Sáu giờ, thuốc của mẹ. Bảy giờ, khăn quàng cho con. Mười giờ đêm, sạc điện thoại cho anh.","6 giờ, thuốc của mẹ. 7 giờ, khăn quàng cho con. 10 giờ đêm, sạc điện thoại cho anh."),
+("khung","Đến cái lúc sáu giờ kém mười lăm chiều, anh khựng lại. Nó ghi: cười một cái, rồi hãy vào nhà.","Đến cái lúc 17:45, anh khựng lại. Nó ghi: cười một cái, rồi hãy vào nhà."),
+("hoi","Anh hỏi: thế này là sao hả em? Chị bảo: có hôm mệt quá, em sợ mang bộ mặt cau có vào nhà.",None),
+("xe","Nên chiều nào, chị cũng ngồi yên trên xe một lát, thở mấy hơi, rồi mới mở cửa.",None),
+("lang","Anh lặng người. Anh cứ tưởng, vợ mình đi làm về chẳng bao giờ mệt.",None),
+("minh","Còn anh, bực ai ở chỗ làm, là mang nguyên về đến mâm cơm.",None),
+("cong","Chiều thứ hai, chuông lại reo. Chị ngẩng lên, đã thấy anh đứng đợi sẵn ở cổng.",None),
+("cuoi","Anh đỡ cái túi trên tay vợ. Lần này, chị cười, mà chẳng cần chuông nhắc.",None),
+("ket","Chiều nay về tới cửa, bạn có dừng lại một chút, trước khi bước vào không?",None),
+])
+V["bg24"]=("A",[
+("mo","Hôm qua anh vừa bán vàng. Sáng nay mở điện thoại, giá lại lên.",None),
+("tinh","Anh ngồi tính đi tính lại. Chỉ cần chờ thêm một ngày, là được thêm hai triệu.","Anh ngồi tính đi tính lại. Chỉ cần chờ thêm một ngày, là được thêm 2 triệu."),
+("may","Tiền ấy, anh mua cho mẹ cái máy trợ thính. Mẹ nặng tai, đã sáu năm rồi.","Tiền ấy, anh mua cho mẹ cái máy trợ thính. Mẹ nặng tai, đã 6 năm rồi."),
+("keu","Trưa ngồi ăn cơm, anh kêu tiếc. Chiều gọi cho bạn, anh lại kêu: tiếc đứt cả ruột.",None),
+("to","Anh cứ nói to như mọi khi. Vì xưa nay, mẹ có nghe thấy gì đâu.",None),
+("hop","Tối, anh vào phòng mẹ. Cái máy đã tháo ra, cất gọn trong hộp.",None),
+("tra","Mẹ bảo: con mang trả người ta đi. Mẹ nghe kém quen rồi, không sao đâu.",None),
+("nho","Anh hỏi: sao lại trả hả mẹ? Mẹ nói nhỏ: cả ngày nay, mẹ nghe con tiếc.",None),
+("lang","Anh chết lặng. Sáu năm, mẹ mới nghe rõ trở lại. Mà nghe được, toàn tiếng con kêu lỗ.","Anh chết lặng. 6 năm, mẹ mới nghe rõ trở lại. Mà nghe được, toàn tiếng con kêu lỗ."),
+("khuyen","Anh chợt nhớ, ngày bé mình ốm nặng, mẹ bán cả đôi khuyên vàng. Chưa bao giờ, mẹ kêu tiếc một câu.",None),
+("deo","Anh cầm cái máy lên, đeo lại vào tai cho mẹ. Tay anh run run.",None),
+("khe","Rồi anh ghé sát, nói thật khẽ: mẹ ơi, con không lỗ đâu.",None),
+("mua","Mẹ cười, rồi nghiêng đầu lắng nghe. Lâu lắm rồi, mẹ mới lại nghe thấy tiếng mưa.",None),
+("tat","Đêm ấy, giá vàng lên hay xuống, anh không mở ra xem nữa.",None),
+("ket","Có câu than thở nào của bạn, mà người nhà nghe thấy, lại tưởng mình là gánh nặng?",None),
+])
+# gửi gộp 1 khối 20 ảnh: ảnh 1-10 = bg23, ảnh 11-20 = bg24
+LENH["bg23_24"]=_CHUNGN.format(n=20,t="Chín cái báo thức\" (ảnh 1 đến 10) và video \"Câu đầu tiên mẹ nghe rõ\" (ảnh 11 đến 20)").replace('ảnh 11 đến 20)".','ảnh 11 đến 20).')+"""Ảnh nào cũng DỌC, là tranh màu nước, KHÔNG giống ảnh chụp. Hai video có nhân vật KHÁC NHAU, không lẫn sang nhau.
+
+===== VIDEO 1: CHÍN CÁI BÁO THỨC (ảnh 1 đến 10) =====
+NHÂN VẬT (giữ y hệt ở ảnh 1 đến 10):
+CHỒNG: khoảng 38 tuổi, mặt vuông, tóc đen húi cua, da ngăm. Ở nhà mặc áo nỉ dài tay màu xanh lá đậm, quần nỉ đen.
+VỢ: khoảng 35 tuổi, mặt trái xoan, tóc đen dài buộc thấp một bên vai. Ở nhà mặc bộ đồ nỉ dài tay màu hồng đất. Khi đi làm mặc áo khoác dạ màu be, khăn quàng nâu.
+BÀ NỘI: khoảng 72 tuổi, tóc bạc búi nhỏ, áo len cài khuy màu tím than, quần đen.
+CON TRAI: khoảng 7 tuổi, mặt tròn, tóc đen cắt ngắn, áo len kẻ ngang vàng và trắng, quần nâu.
+BỐI CẢNH: nhà ống hai tầng ở Việt Nam mùa đông, phòng ngủ nhỏ, bếp có bàn gỗ, cổng sắt màu xanh có giàn hoa giấy.
+
+ẢNH 1: Phòng ngủ lúc trời còn tối. Chồng nằm trên giường, mắt nhắm mắt mở nhăn nhó, với tay về phía chiếc điện thoại đang sáng trên tủ đầu giường. Vợ nằm phía trong, ngủ say, quay mặt vào tường. Thấy rõ mặt chồng.
+ẢNH 2: Cận cảnh một bàn tay đàn ông tay áo nỉ xanh lá đậm cầm điện thoại dựng đứng, thật to, nhìn thẳng chính diện, màn hình sáng trắng TRỐNG, nằm giữa cảnh. Nền phòng ngủ tối mờ. Không thấy mặt ai.
+ẢNH 3: Phòng ngủ đã nắng sáng. Vợ ngồi bật dậy trên giường, tóc xoã rối, một tay ôm đầu, mắt mở to hốt hoảng. Cận nửa người. Chỉ có vợ.
+ẢNH 4: Trong bếp buổi sáng, cảnh bừa bộn vui nhộn. Bà nội ngồi ở bàn trước cái bát không, cười hiền. Con trai ôm cặp vẽ, chạy vội, chân mới xỏ một chiếc giày. Chồng đứng giữa, chân đất, tay giơ một chiếc tất lẻ, mặt ngơ ngác. KHÔNG có vợ.
+ẢNH 5: Cận nửa người chồng, một tay gãi đầu, cười ngượng, ngơ ngác. Nền bếp nắng ấm mờ. Chỉ có chồng.
+ẢNH 6: Vợ ngồi ở bàn gỗ trong bếp, cúi nhìn điện thoại, một ngón tay chạm màn hình, nét mặt dịu dàng bình thản. Chồng đứng sau ghế, cúi xuống nhìn qua vai vợ, vẻ chăm chú. Thấy rõ cả hai gương mặt.
+ẢNH 7: Chiều tối mùa đông, trước cổng sắt xanh có giàn hoa giấy. Vợ mặc áo khoác dạ be, khăn nâu, ngồi yên trên chiếc xe máy đã tắt máy, nhắm mắt, hai tay đặt trên đùi, hít thở nhẹ, gương mặt mệt mà bình yên. Ánh đèn vàng trong nhà hắt ra. Biển số để trắng. Chỉ có vợ.
+ẢNH 8: Cận mặt chồng trong bếp, sững người, mắt ướt, nhìn xuống, ân hận. Chỉ có chồng.
+ẢNH 9: Bữa cơm tối ngày khác, không khí nặng nề. Chồng mặc áo sơ mi trắng nhăn, cau mày cáu kỉnh, tay đặt mạnh đôi đũa xuống bàn. Con trai ngồi cạnh co vai, cúi mặt nhìn bát cơm. Thấy rõ cả hai gương mặt. KHÔNG có vợ, KHÔNG có bà.
+ẢNH 10: Chiều tối trước cổng sắt xanh có giàn hoa giấy. Chồng đứng ở cổng mở, hai tay đỡ chiếc túi vải từ tay vợ, mỉm cười. Vợ mặc áo khoác dạ be, khăn nâu, vừa xuống xe máy, bật cười rạng rỡ. Ánh đèn vàng ấm. Thấy rõ cả hai gương mặt. Biển số để trắng.
+
+===== VIDEO 2: CÂU ĐẦU TIÊN MẸ NGHE RÕ (ảnh 11 đến 20) =====
+NHÂN VẬT (giữ y hệt ở ảnh 11 đến 20):
+CON TRAI LỚN: khoảng 45 tuổi, mặt dài, gò má cao, tóc đen lấm tấm bạc rẽ ngôi giữa, ria mép mỏng, áo khoác gió màu xám tro mặc ngoài áo len cổ lọ màu nâu, quần vải đen.
+MẸ GIÀ: khoảng 76 tuổi, nhỏ bé, tóc bạc trắng vấn khăn nhung đen, da nhăn hiền hậu, áo bông chần màu đỏ nâu, quần lụa đen. Tai để trống, không đeo hoa tai.
+MÁY TRỢ THÍNH: nhỏ xíu, màu be, loại cài sau vành tai, có ống trong nhỏ vào tai.
+BỐI CẢNH: nhà gỗ ba gian cũ ở làng quê Bắc Bộ, cửa gỗ, hiên có chum nước, hàng cau, trời mùa đông âm u mưa nhỏ.
+
+ẢNH 11: Cận cảnh một bàn tay đàn ông tay áo khoác xám tro cầm điện thoại dựng đứng, thật to, nhìn thẳng chính diện, màn hình sáng trắng TRỐNG, nằm giữa cảnh. Nền gian nhà gỗ mờ. Không thấy mặt ai.
+ẢNH 12: Con trai lớn ngồi ở bàn nước, một tay cầm bút, một tay vò tóc, nhăn mặt tiếc rẻ nhìn xuống tờ giấy trắng TRỐNG. Cận nửa người. Chỉ có con trai lớn.
+ẢNH 13: Cận cảnh nghiêng gương mặt mẹ già, sau vành tai có máy trợ thính nhỏ màu be, mẹ hơi nghiêng đầu, mắt sáng lên ngạc nhiên vui mừng. Chỉ có mẹ già.
+ẢNH 14: Ngoài hiên. Phía trước, con trai lớn đứng áp điện thoại vào tai, mặt nhăn nhó than thở, tay kia vung lên. Phía sau, trong khung cửa gỗ, mẹ già ngồi trên ghế, tai đeo máy trợ thính, cúi mặt buồn lặng lẽ nghe. Thấy rõ cả hai gương mặt.
+ẢNH 15: Cận cảnh nhìn chéo từ trên xuống: chiếc hộp nhỏ màu trắng mở nắp, bên trong đặt gọn máy trợ thính màu be, để trên mặt bàn gỗ cũ, ánh đèn vàng. Không có người.
+ẢNH 16: Buổi tối trong phòng nhỏ, đèn vàng. Mẹ già ngồi ở mép giường gỗ, tai để trống, hai tay đưa chiếc hộp nhỏ màu trắng ra phía trước, cười hiền mà mắt buồn. Con trai lớn đứng trước mặt, sững sờ. Thấy rõ cả hai gương mặt.
+ẢNH 17: Cận mặt con trai lớn, mắt đỏ hoe, cắn môi, cúi đầu ân hận, ánh đèn vàng chiếu một bên. Chỉ có con trai lớn.
+ẢNH 18: Cảnh ngày xưa, màu nâu ngả vàng như ảnh cũ, ánh đèn dầu. Một người mẹ trẻ khoảng 30 tuổi, tóc đen vấn khăn, áo nâu, ngồi bên giường một bé trai khoảng 6 tuổi đang ốm đắp chăn, một tay đặt lên trán con, tay kia đang tháo chiếc khuyên tai vàng nhỏ. Chỉ có hai người này.
+ẢNH 19: Buổi tối, đèn vàng. Con trai lớn quỳ bên giường, hai tay nhẹ nhàng cài máy trợ thính vào tai mẹ già, mặt ghé sát, mắt ướt mỉm cười. Mẹ già ngồi yên, mắt rưng rưng, mỉm cười. Cận nửa người, thấy rõ cả hai gương mặt.
+ẢNH 20: Đêm mưa nhỏ, ngoài hiên nhà gỗ, đèn vàng ấm. Mẹ già ngồi trên ghế tre, tai đeo máy trợ thính, khép mắt, nghiêng đầu mỉm cười lắng nghe những giọt mưa rơi từ mái ngói. Con trai lớn ngồi cạnh, khoác chăn lên vai mẹ, nhìn mẹ cười. Không có điện thoại. Thấy rõ cả hai gương mặt."""
