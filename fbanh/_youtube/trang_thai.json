@@ -1,5 +1,5 @@
 {
- "chay_luc": "2027-01-02T19:18:09+07:00",
+ "chay_luc": "2027-01-02T20:26:11+07:00",
  "kenh": {
   "be_go": {
    "id": "UCIO8oqQBSMHJq-s5nIW4eLg",
@@ -9,7 +9,7 @@
    "tu_khoa": "",
    "anh_bia": true,
    "logo": "https://yt3.ggpht.com/eBMNwQCb7U_GYa0vhyuXb89SS7mOxek9o9wf_ElRIrhkotvn1wxh1G45fL8vastTpBSp9R-Psw=s240-c-k-c0x00ffffff-no-rj",
-   "so_video": "36",
+   "so_video": "37",
    "xac_minh": "eligible",
    "quyen": [
     "youtube.readonly",
@@ -24,7 +24,7 @@
    "tu_khoa": "\"tử vi\" \"12 con giáp\" \"phong thủy nhà ở\" \"kinh dịch\" \"xem tử vi 2027\" \"con giáp may mắn\" \"tuổi hợp nhau\" \"mua nhà đất\" \"tử vi trần gia\" \"vận hạn\"",
    "anh_bia": true,
    "logo": "https://yt3.ggpht.com/iufpeqRKiEG8pdZY7mpnqa2qO6t741L2YHPzmH31vWukN8hS-Q6IoovSW5Rg96YKeDtovKSwXw=s240-c-k-c0x00ffffff-no-rj",
-   "so_video": "50",
+   "so_video": "52",
    "xac_minh": "allowed",
    "quyen": [
     "youtube"
@@ -38,7 +38,7 @@
    "tu_khoa": "\"video vô tri\" \"giải đua vô tri\" \"giết thời gian\" \"chuyện giả tưởng\" \"nếu bạn là\" \"chuyện lạ\" \"chuyện tâm linh\" \"tục lạ các dân tộc\" \"video giải trí\"",
    "anh_bia": true,
    "logo": "https://yt3.ggpht.com/QIKKhfFKkX8KJ3yj4YHTChjN-1k1eGCrx0VhGjd_epjAvhnY7An04fFsvDcqBWa4QCtWv5z9ug=s240-c-k-c0x00ffffff-no-rj",
-   "so_video": "79",
+   "so_video": "80",
    "xac_minh": "eligible",
    "quyen": [
     "youtube"
@@ -52,7 +52,7 @@
    "tu_khoa": "\"thái bình video\" \"thái bình\" \"phim ngắn\" \"phim hoạt hình\" \"phim nhiều tập\" \"phim phá án\" \"phim kinh dị\" \"truyện rùng rợn\" \"trùng sinh\" \"ngôn tình\" \"cuộc gọi lúc 2 giờ 13\" thaibinh.shop",
    "anh_bia": true,
    "logo": "https://yt3.ggpht.com/UePkcv60BZuU6Wh-gB35iuM5RrRp9HOey7Z4zpKXpFWHFJPue0wp5euJX3pUe8X3BZOPOX3Y=s240-c-k-c0x00ffffff-no-rj",
-   "so_video": "51",
+   "so_video": "52",
    "xac_minh": "allowed",
    "quyen": [
     "youtube"
@@ -75,7 +75,6 @@
  },
  "loi": {},
  "cho": {
-  "tong_hop": "hết lượt đăng hôm nay, lần chạy sau đăng tiếp: ttt-20261230-20, ulv-20261230-20, ulv-20261231-20, ulv-20270101-20, ttt-20270102-20, ulv-20270102-20, ttt-20270102-21, vtv-20270102-2130",
-  "phim": "hết lượt đăng hôm nay, lần chạy sau đăng tiếp: phim3-ket-cua-ba-noi-2, phim3-ket-cua-ba-noi-3"
+  "tong_hop": "hết lượt đăng hôm nay, lần chạy sau đăng tiếp: ulv-20261231-20, ulv-20270101-20, ttt-20270102-20, ulv-20270102-20, ttt-20270103-20, ulv-20270103-20, ttt-20270103-21, vtv-20270103-2130"
  }
 }

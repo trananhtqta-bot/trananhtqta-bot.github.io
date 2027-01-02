@@ -6,7 +6,7 @@
   "tom": "Chưa lúc nào nói ra câu tôi hơn người, nhưng trong bụng đã có lúc nghĩ vậy. Lá số 4 hỏi: hôm nay bạn có coi thường ai đó vì nghĩ mình hơn họ không?",
   "bia": "bia/SL3rhS1RrVg.jpg",
   "luc": "2027-01-04T14:30:00Z",
-  "giay": 0
+  "giay": 67
  },
  {
   "id": "GMpI3msMhH4",
@@ -16,6 +16,24 @@
   "bia": "bia/GMpI3msMhH4.jpg",
   "luc": "2027-01-04T13:00:00Z",
   "giay": 85
+ },
+ {
+  "id": "NGIdy-IwNDA",
+  "kenh": "phim",
+  "ten": "Chiếc Két Của Bà Nội - Tập 3: Lời bà dặn bên bậc bếp",
+  "tom": "Ngoài bến sông không có gì cả. Thảo chợt nhớ chỗ bà vẫn ngồi nhặt rau mỗi chiều, và viên gạch bị lỏng.",
+  "bia": "bia/NGIdy-IwNDA.jpg",
+  "luc": "2027-01-04T12:30:00Z",
+  "giay": 0
+ },
+ {
+  "id": "Tat_NGQc2Vg",
+  "kenh": "phim",
+  "ten": "Chiếc Két Của Bà Nội - Tập 2: Cuốn sổ đã tha",
+  "tom": "Trong két không có vàng. Chỉ có cuốn sổ ghi hết mọi lần con cháu vay tiền bà, và dòng cuối cùng về tờ giấy bán nhà.",
+  "bia": "bia/Tat_NGQc2Vg.jpg",
+  "luc": "2027-01-04T07:00:00Z",
+  "giay": 0
  },
  {
   "id": "d5FkwNiJYlE",
@@ -42,7 +60,7 @@
   "tom": "Có một cảm giác mình ít khi thừa nhận: chúc mừng người khác mà trong lòng hơi gợn. Lá số 3 hỏi: hôm nay bạn có khó chịu chỉ vì người khác giỏi hơn mình không?",
   "bia": "bia/yzT4pc3udNs.jpg",
   "luc": "2027-01-04T00:30:00Z",
-  "giay": 0
+  "giay": 61
  },
  {
   "id": "9rAxQyh1XPk",
@@ -63,6 +81,33 @@
   "giay": 80
  },
  {
+  "id": "Ghk7r78cTck",
+  "kenh": "tu_vi",
+  "ten": "Đặt cọc mua đất 100 triệu, chủ đất đổi ý không bán thì sao?",
+  "tom": "Đặt cọc 100 triệu mua đất, một tuần sau chủ đất báo không bán nữa. Tiền cọc tính thế nào?",
+  "bia": "bia/Ghk7r78cTck.jpg",
+  "luc": "2027-01-03T13:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "rG6on0067ZU",
+  "kenh": "tu_vi",
+  "ten": "3 con giáp được người nhà nhớ tới nhiều nhất dịp năm mới 2027",
+  "tom": "3 con giáp năm mới hay được người nhà nhớ tới, có khi chỉ là một món quà nhỏ mà ấm cả lòng. Xem hạng 1 có phải tuổi bạn không?",
+  "bia": "bia/rG6on0067ZU.jpg",
+  "luc": "2027-01-03T13:00:00Z",
+  "giay": 0
+ },
+ {
+  "id": "ohfCBuXgsiE",
+  "kenh": "tong_hop",
+  "ten": "Đồng xu tìm đường rời khỏi ví bạn, mất bao nhiêu giây?",
+  "tom": "Đồng xu này đang tìm đường rời khỏi ví bạn. 🚪",
+  "bia": "bia/ohfCBuXgsiE.jpg",
+  "luc": "2027-01-03T12:45:00Z",
+  "giay": 31
+ },
+ {
   "id": "sAJg0pjbPVI",
   "kenh": "phim",
   "ten": "Bà Tư Phá Án (bản đầy đủ) - Tập 3: Chuyện năm 1990",
@@ -70,6 +115,33 @@
   "bia": "bia/sAJg0pjbPVI.jpg",
   "luc": "2027-01-03T12:30:00Z",
   "giay": 350
+ },
+ {
+  "id": "QPjB4bRwko8",
+  "kenh": "tong_hop",
+  "ten": "Nếu bạn biết bay, nhưng chỉ khi không ai nhìn thì sao?",
+  "tom": "Con mèo kẹt trên cột điện, dưới đất đông người xem.",
+  "bia": "bia/QPjB4bRwko8.jpg",
+  "luc": "2027-01-03T08:00:00Z",
+  "giay": 48
+ },
+ {
+  "id": "2qIB2E8wpoA",
+  "kenh": "tong_hop",
+  "ten": "Video vô tri: cái bánh bao nở mãi, bao giờ thì chật khung?",
+  "tom": "Cái bánh bao này nở hơi quá đà. 🎈",
+  "bia": "bia/2qIB2E8wpoA.jpg",
+  "luc": "2027-01-03T08:00:00Z",
+  "giay": 30
+ },
+ {
+  "id": "a_peYjSsMTI",
+  "kenh": "tong_hop",
+  "ten": "Nỏ thần An Dương Vương: vạn mũi tên đồng đào được gần Cổ Loa",
+  "tom": "Truyền thuyết kể rùa vàng trao móng làm lẫy nỏ thần cho An Dương Vương. Năm 1959, gần Cổ Loa, người ta đào được khoảng một vạn mũi tên đồng.",
+  "bia": "bia/a_peYjSsMTI.jpg",
+  "luc": "2027-01-03T07:00:00Z",
+  "giay": 61
  },
  {
   "id": "FuXvDNH4dHQ",
@@ -81,6 +153,42 @@
   "giay": 284
  },
  {
+  "id": "wJFf0saBp4s",
+  "kenh": "tong_hop",
+  "ten": "Pôồn Pôông của người Mường: cây bông tre và 42 trò diễn",
+  "tom": "Cây bông tre treo hoa gỗ, 42 trò diễn, Ậu Máy dẫn hội. Di sản văn hoá phi vật thể quốc gia năm 2017.",
+  "bia": "bia/wJFf0saBp4s.jpg",
+  "luc": "2027-01-03T04:00:00Z",
+  "giay": 56
+ },
+ {
+  "id": "cc-VGDEalBo",
+  "kenh": "tu_vi",
+  "ten": "Quỷ môn trong phong thủy: bốn tuổi ngủ ở đó lại thành tướng tốt",
+  "tom": "Quỷ môn ai cũng ngại. Riêng bốn tuổi này ngủ ở đó lại thành tướng tốt. Nhà bạn có ai thuộc bốn tuổi này không?",
+  "bia": "bia/cc-VGDEalBo.jpg",
+  "luc": "2027-01-03T02:00:00Z",
+  "giay": 18
+ },
+ {
+  "id": "CDozGFQ2XQ4",
+  "kenh": "tong_hop",
+  "ten": "Nếu bạn nghe được suy nghĩ của cả phòng họp thì sao?",
+  "tom": "Bạn nghe được suy nghĩ của cả phòng họp, và có một người đang ước dám nói với bạn một điều. Chỉ còn năm phút.",
+  "bia": "bia/CDozGFQ2XQ4.jpg",
+  "luc": "2027-01-03T02:00:00Z",
+  "giay": 47
+ },
+ {
+  "id": "CaL-C1Jw79c",
+  "kenh": "tong_hop",
+  "ten": "Giải đua vô tri: con gà hay quả trứng, đứa nào có trước?",
+  "tom": "Con gà với quả trứng, đứa nào có trước? Đua là biết. 🏁",
+  "bia": "bia/CaL-C1Jw79c.jpg",
+  "luc": "2027-01-03T01:45:00Z",
+  "giay": 35
+ },
+ {
   "id": "EyLctJcXd2I",
   "kenh": "be_go",
   "ten": "Bố chỉ chờ hiện chữ Đã xem | Chuyện cha và con",
@@ -88,6 +196,33 @@
   "bia": "bia/EyLctJcXd2I.jpg",
   "luc": "2027-01-03T01:00:00Z",
   "giay": 84
+ },
+ {
+  "id": "nOIz44BoUvc",
+  "kenh": "tu_vi",
+  "ten": "Đi xem đất nhớ mang theo 3 thứ này, kẻo về nhà mới thấy thiếu",
+  "tom": "Nhiều người đi xem đất tay không, về nhà mới thấy thiếu. Chỉ cần mang ba thứ: bản chụp sổ, thước dây, điện thoại.",
+  "bia": "bia/nOIz44BoUvc.jpg",
+  "luc": "2027-01-03T01:00:00Z",
+  "giay": 34
+ },
+ {
+  "id": "1H9OLx40EjU",
+  "kenh": "tu_vi",
+  "ten": "3 con giáp chăm chỉ nhất đầu năm 2027, có tuổi bạn không?",
+  "tom": "Ba con giáp này vừa sang năm mới đã bắt tay vào việc, chăm chỉ hơn ai hết. Xem hạng 1 có phải tuổi bạn không?",
+  "bia": "bia/1H9OLx40EjU.jpg",
+  "luc": "2027-01-03T01:00:00Z",
+  "giay": 35
+ },
+ {
+  "id": "aQcjGfzeAyc",
+  "kenh": "tong_hop",
+  "ten": "Chùa Một Cột: giấc mộng của vua Lý Thái Tông năm 1049",
+  "tom": "Năm 1049, vua Lý Thái Tông mộng thấy Quan Âm trên toà sen. Chùa Diên Hựu dựng trên một cột đá giữa hồ.",
+  "bia": "bia/aQcjGfzeAyc.jpg",
+  "luc": "2027-01-03T01:00:00Z",
+  "giay": 55
  },
  {
   "id": "Ft8CqeiM5Fg",
@@ -105,7 +240,7 @@
   "tom": "Sáng nào mình cũng có một kế hoạch trong đầu, người khác làm trật là thấy bực. Lá số 2 hỏi: hôm nay bạn có khó chịu chỉ vì người khác không làm theo ý mình không?",
   "bia": "bia/Jd4Ny0rKpHQ.jpg",
   "luc": "2027-01-03T00:30:00Z",
-  "giay": 0
+  "giay": 61
  },
  {
   "id": "lwp2FV59CVA",
@@ -115,6 +250,24 @@
   "bia": "bia/lwp2FV59CVA.jpg",
   "luc": "2027-01-02T14:30:00Z",
   "giay": 49
+ },
+ {
+  "id": "BsGoVu0t4Ww",
+  "kenh": "tong_hop",
+  "ten": "Đố bạn: bao nhiêu con ốc thì đầy cái lọ này?",
+  "tom": "Bao nhiêu con ốc thì đầy một cái lọ? 🫙",
+  "bia": "bia/BsGoVu0t4Ww.jpg",
+  "luc": "2027-01-02T14:30:00Z",
+  "giay": 32
+ },
+ {
+  "id": "Z6k0K5uOGfo",
+  "kenh": "tong_hop",
+  "ten": "Nếu mỗi sáng dưới gối có một mảnh giấy, ngày nào cũng đúng?",
+  "tom": "Mỗi sáng thức dậy, dưới gối bạn lại có một mảnh giấy nhỏ, và ngày nào nó cũng đúng. Bạn đặt điện thoại quay suốt đêm để xem ai để giấy. Sáng ra xem lại, bạn lặng người.",
+  "bia": "bia/Z6k0K5uOGfo.jpg",
+  "luc": "2027-01-02T14:00:00Z",
+  "giay": 46
  },
  {
   "id": "rg6difm_xxw",
@@ -149,7 +302,7 @@
   "ten": "Vòng loại vô tri: tám đứa đi chơi, đứa nào ở lại cuối cùng?",
   "tom": "Tám đứa rủ nhau đi chơi. Cuối cùng còn một đứa. 🌀",
   "bia": "bia/4N-MRdTxy0Y.jpg",
-  "luc": "2027-01-02T12:45:00Z",
+  "luc": "2027-01-02T12:00:00Z",
   "giay": 33
  },
  {
