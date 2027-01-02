@@ -873,7 +873,7 @@ BỐI CẢNH: nhà ống hai tầng ở Việt Nam mùa đông, phòng ngủ nh�
 ===== VIDEO 2: CÂU ĐẦU TIÊN MẸ NGHE RÕ (ảnh 11 đến 20) =====
 NHÂN VẬT (giữ y hệt ở ảnh 11 đến 20):
 CON TRAI LỚN: khoảng 45 tuổi, mặt dài, gò má cao, tóc đen lấm tấm bạc rẽ ngôi giữa, ria mép mỏng, áo khoác gió màu xám tro mặc ngoài áo len cổ lọ màu nâu, quần vải đen.
-MẸ GIÀ: khoảng 76 tuổi, nhỏ bé, tóc bạc trắng vấn khăn nhung đen, da nhăn hiền hậu, áo bông chần màu đỏ nâu, quần lụa đen. Tai để trống, không đeo hoa tai.
+MẸ GIÀ: khoảng 76 tuổi, nhỏ bé, tóc bạc trắng vấn khăn nhung đen, da nhăn hiền hậu, áo bông chần màu đỏ nâu, quần lụa đen. Không đeo hoa tai.
 MÁY TRỢ THÍNH: nhỏ xíu, màu be, loại cài sau vành tai, có ống trong nhỏ vào tai.
 BỐI CẢNH: nhà gỗ ba gian cũ ở làng quê Bắc Bộ, cửa gỗ, hiên có chum nước, hàng cau, trời mùa đông âm u mưa nhỏ.
 
