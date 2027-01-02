@@ -1,5 +1,5 @@
 {
- "chay_luc": "2027-01-02T19:20:04+07:00",
+ "chay_luc": "2027-01-02T20:23:28+07:00",
  "loi": {},
  "page": {
   "1592493080604476": {
@@ -16,8 +16,8 @@
   },
   "1422997534235423": {
    "ten": "Tử Vi - Kinh Dịch - Trần Gia",
-   "theo_doi": 77,
-   "dang_hen": 22,
+   "theo_doi": 78,
+   "dang_hen": 23,
    "khoa": "tốt"
   },
   "1443278228869227": {
@@ -35,13 +35,13 @@
   "279454648582413": {
    "ten": "Mình Là Ci",
    "theo_doi": 3225,
-   "dang_hen": 2,
+   "dang_hen": 7,
    "khoa": "tốt"
   },
   "899162226820907": {
    "ten": "Nhà Đất Trần Anh",
-   "theo_doi": 146156,
-   "dang_hen": 2,
+   "theo_doi": 146155,
+   "dang_hen": 4,
    "khoa": "tốt"
   },
   "327225101370024": {
@@ -53,19 +53,19 @@
   "1508935662735415": {
    "ten": "Vô Tri",
    "theo_doi": 386,
-   "dang_hen": 86,
+   "dang_hen": 85,
    "khoa": "tốt"
   },
   "558854310879803": {
    "ten": "Trần Thị Trân Trân",
    "theo_doi": 2911,
-   "dang_hen": 9,
+   "dang_hen": 11,
    "khoa": "tốt"
   },
   "478796995655051": {
    "ten": "Bè Gỗ Trên Sông",
-   "theo_doi": 1187,
-   "dang_hen": 7,
+   "theo_doi": 1188,
+   "dang_hen": 9,
    "khoa": "tốt"
   }
  }
