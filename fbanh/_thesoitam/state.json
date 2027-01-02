@@ -200,6 +200,42 @@
    "mau": "xanh dem",
    "gia": false,
    "ma": "Lu2 lam"
+  },
+  {
+   "ngay": "2027-01-03",
+   "gio": "7h30",
+   "ten": "ke-hoach-buoi-sang",
+   "kieu": "dong ho, chu lon, anh the that",
+   "la": [
+    2
+   ],
+   "mau": "xam xanh, vang",
+   "gia": false,
+   "ma": "Lu2 lam"
+  },
+  {
+   "ngay": "2027-01-04",
+   "gio": "7h30",
+   "ten": "cam-giac-it-thua-nhan",
+   "kieu": "chu lon, anh the that, bong bong thoai",
+   "la": [
+    3
+   ],
+   "mau": "xam xanh, vang",
+   "gia": false,
+   "ma": "Lu2 lam"
+  },
+  {
+   "ngay": "2027-01-04",
+   "gio": "21h30",
+   "ten": "coi-thuong-ma-khong-biet",
+   "kieu": "mot ngay theo dong ho",
+   "la": [
+    4
+   ],
+   "mau": "tim dem",
+   "gia": false,
+   "ma": "Lu2 lam"
   }
  ],
  "anh_drive_da_lay": [],
