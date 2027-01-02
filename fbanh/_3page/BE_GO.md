@@ -50,3 +50,7 @@ Phong cách đã dùng: mau_anh_mi.jpg. Mỗi ảnh tả đủ để vẽ độc
 ## 31/12/2026 [Lumy]
 - Mẫu mới: bg19 (biểu đồ điện theo giờ trong điện thoại), bg20 (màn hình chấm điểm karaoke, điện thoại nằm ngang phát clip). Mi có lúc vẽ ảnh NGANG kiểu ảnh chụp: dùng hàm dem() trong bg20.py nối thêm giấy phía dưới, vẫn đẹp. Lệnh vẽ nên ghi rõ "ảnh nào cũng DỌC, không giống ảnh chụp".
 - Lỗi "External data path escapes": script thay symlink bằng hardlink, chạy lại sau mỗi lần tải máy mới.
+
+## 02/01/2027 [Lumy]
+- Mẫu mới: bg23 (danh sách báo thức có công tắc, cuộn và tô sáng từng dòng), bg24 (biểu đồ giá vàng, sóng âm). Ảnh Mi ngang kiểu ảnh chụp: hàm dem() trong bg24.py. Ảnh đặt a31/b1-b10, a31/v1-v10.
+- Bài bg21, bg22 (03/01): giọng cũng đã đọc trong phiên 02/01 phòng khi anh gửi ảnh vào chat đó.
