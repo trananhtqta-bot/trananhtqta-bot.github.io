@@ -5109,7 +5109,8 @@
   ],
   "gio": "2027-01-02T19:30:00+07:00",
   "che_do": "public",
-  "muc": "24"
+  "muc": "24",
+  "huy": true
  },
  {
   "ma": "phimdai-ket-cua-ba-noi",
@@ -5127,6 +5128,7 @@
   ],
   "gio": "2027-01-04T19:30:00+07:00",
   "che_do": "public",
-  "muc": "24"
+  "muc": "24",
+  "huy": true
  }
 ]
