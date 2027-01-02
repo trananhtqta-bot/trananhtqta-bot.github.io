@@ -200,9 +200,16 @@ def main():
     luc = lambda v: dt.datetime.fromisoformat(v["gio"]).timestamp() if v.get("gio") else 0
     gio_nay = dt.datetime.now().timestamp(); het = set()
     co_tap = {tap(t): i for i, t in doc("phim_yt.json", {}).get("video", []) if tap(t)}
+    for v in ds:  # "huy": true: video đã hẹn mà chưa tới giờ thì bỏ giờ hẹn, để riêng tư (không xoá)
+        m = v["ma"]
+        if not v.get("huy") or m not in xong or v["kenh"] not in tk or xong[m].get("da_huy") or luc(v) < gio_nay: continue
+        try:
+            goi(G_API + "/youtube/v3/videos?part=status", json.dumps({"id": xong[m]["id"], "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}}).encode(), {"Authorization": "Bearer " + tk[v["kenh"]], "Content-Type": "application/json; charset=UTF-8"}, "PUT")
+            xong[m].update(che_do="private", len_luc="", da_huy=True); ghi("da_dang.json", xong); print("đã bỏ hẹn", m)
+        except Exception as e: hong = True; nhat["loi"][m] = "chưa bỏ được hẹn: " + str(e)
     for v in sorted(ds, key=lambda v: (0, luc(v)) if luc(v) > gio_nay else (1, luc(v) if v["kenh"] == "phim" else -luc(v))):  # phim: tập nhỏ lên trước
         m = v["ma"]
-        if m in xong or v["kenh"] not in tk or v["kenh"] in het: continue
+        if m in xong or v.get("huy") or v["kenh"] not in tk or v["kenh"] in het: continue
         if not dung(v["kenh"]) and v.get("che_do") != "private":
             nhat["loi"][m] = "kênh chưa được xác nhận trong kenh.json, chỉ cho đăng thử riêng tư"; continue
         if v["kenh"] == "phim" and tap(v["tieu_de"]) in co_tap:  # anh đã tự đăng tập này
