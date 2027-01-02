@@ -1,5 +1,5 @@
 {
- "chay_luc": "2027-01-02T09:05:03+07:00",
+ "chay_luc": "2027-01-02T09:38:58+07:00",
  "kenh": {
   "be_go": {
    "id": "UCIO8oqQBSMHJq-s5nIW4eLg",
@@ -73,10 +73,7 @@
    ]
   }
  },
- "loi": {
-  "phim3-ba-tu-pha-an-1_danh_sach": "409 alreadyExists: Requested entity already exists",
-  "phim3-ket-cua-ba-noi-1_danh_sach": "409 alreadyExists: Requested entity already exists"
- },
+ "loi": {},
  "cho": {
   "tong_hop": "hết lượt đăng hôm nay, lần chạy sau đăng tiếp: ttt-20261230-20, ulv-20261230-20, ulv-20261231-20, ulv-20270101-20, ttt-20270102-20, ulv-20270102-20, ttt-20270102-21, vtv-20270102-2130",
   "phim": "hết lượt đăng hôm nay, lần chạy sau đăng tiếp: phim3-ket-cua-ba-noi-2, phim3-ket-cua-ba-noi-3"
