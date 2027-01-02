@@ -995,7 +995,8 @@
   "gio": "2027-01-02T19:30:00+07:00",
   "loai": "video",
   "hen_luc": "2027-01-02T08:41:09+07:00",
-  "xu_ly": "ready"
+  "xu_ly": "ready",
+  "da_huy": true
  },
  "phimdai-ket-cua-ba-noi": {
   "id": "1512910947482975",
@@ -1004,6 +1005,7 @@
   "gio": "2027-01-04T19:30:00+07:00",
   "loai": "video",
   "hen_luc": "2027-01-02T08:41:18+07:00",
-  "xu_ly": "ready"
+  "xu_ly": "ready",
+  "da_huy": true
  }
 }
