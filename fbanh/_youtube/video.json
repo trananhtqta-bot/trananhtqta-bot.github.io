@@ -9,15 +9,6 @@
   "giay": 85
  },
  {
-  "id": "4rUwR6KV3Og",
-  "kenh": "phim",
-  "ten": "Chiếc Két Của Bà Nội - Trọn bộ: Cả nhà tranh một chiếc két, mở ra thì...",
-  "tom": "Bốn chín ngày bà nội, cả nhà ngồi đủ chỉ để tranh một chiếc két khoá số. Bấm sai ba lần là khoá vĩnh viễn. Tờ giấy bà để lại ghi: ai mở được két thì mở cho cả nhà cùng xem.",
-  "bia": "bia/4rUwR6KV3Og.jpg",
-  "luc": "2027-01-04T12:30:00Z",
-  "giay": 0
- },
- {
   "id": "d5FkwNiJYlE",
   "kenh": "be_go",
   "ten": "Anh tắt hết 9 cái báo thức của vợ | Chuyện vợ chồng",
@@ -81,15 +72,6 @@
   "giay": 33
  },
  {
-  "id": "_06GFjUjykY",
-  "kenh": "phim",
-  "ten": "Bà Tư Phá Án - Trọn bộ: Ai lấy chiếc đèn 40 năm của khu tập thể?",
-  "tom": "27 Tết, chiếc đèn kéo quân treo giữa khu tập thể suốt 40 năm bỗng biến mất. Cả khu đổ cho anh shipper. Chỉ bà Tư bán nước chè nhặt được một mẩu giấy đỏ.",
-  "bia": "bia/_06GFjUjykY.jpg",
-  "luc": "2027-01-02T12:30:00Z",
-  "giay": 0
- },
- {
   "id": "4GB3roxQc1U",
   "kenh": "tong_hop",
   "ten": "Nếu ảnh gia đình 20 năm trước bỗng có thêm một cô bé lạ?",
@@ -144,15 +126,6 @@
   "giay": 47
  },
  {
-  "id": "liv3p2Aa84g",
-  "kenh": "tong_hop",
-  "ten": "Giải đua vô tri: con ốc bảo hôm nay nó sẽ thắng, bạn tin không?",
-  "tom": "Con ốc nói hôm nay nó sẽ thắng. Bạn tin không? 🏁",
-  "bia": "bia/liv3p2Aa84g.jpg",
-  "luc": "2027-01-02T01:45:00Z",
-  "giay": 35
- },
- {
   "id": "4ROtpL5dyqs",
   "kenh": "phim",
   "ten": "Bà Tư Phá Án - Tập 5: Ai còn chìa kho?",
@@ -196,6 +169,15 @@
   "bia": "bia/m_64ZPR2Fig.jpg",
   "luc": "2027-01-02T01:00:00Z",
   "giay": 65
+ },
+ {
+  "id": "liv3p2Aa84g",
+  "kenh": "tong_hop",
+  "ten": "Giải đua vô tri: con ốc bảo hôm nay nó sẽ thắng, bạn tin không?",
+  "tom": "Con ốc nói hôm nay nó sẽ thắng. Bạn tin không? 🏁",
+  "bia": "bia/liv3p2Aa84g.jpg",
+  "luc": "2027-01-02T01:00:00Z",
+  "giay": 35
  },
  {
   "id": "o7z0dlBG1P8",
