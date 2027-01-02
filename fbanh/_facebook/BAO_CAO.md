@@ -4,7 +4,7 @@ Tiết kiệm: không tải cả danh sách list_triggers mỗi lần (rất dà
 
 ## Kiểm
 1. Ở gốc repo: python3 fbanh/_facebook/hen.py --xem 1592493080604476 (timeout 600 giây, một lần là mới hết mọi page), git pull --rebase; đọc trang_thai.json (loi, khoa), da_len.json, lich.json. Khung mỗi ngày:
- - Phim 1592493080604476: 8h, 14h, 20h, 21h. Trân Trân 558854310879803: 9h, 15h, 20h, 21h. Mình Là Ci 279454648582413: 8h, 11h, 14h, 20h.
+ - (Bỏ page phim 1592493080604476 từ 02/01/2027, không báo thiếu.) Trân Trân 558854310879803: 9h, 15h, 20h, 21h, và PHIM DÀI 19h30 (02/01 Bà Tư, 04/01 Chiếc Két). Mình Là Ci 279454648582413: 8h, 11h, 14h, 20h.
  - Bè Gỗ 478796995655051: 7h30, 8h, 20h, 21h30 (anh bỏ khung 11h, 14h chiều 28/12/2026; riêng 28 và 29/12 còn bài 11h, 14h đã hẹn từ trước; 8h, 20h có thể đang chờ ảnh của anh).
  - Tử Vi 1422997534235423: 8h, 9h, 20h. Nhà Đất 899162226820907: 8h, 20h. Vô Tri 1508935662735415: 8h45, 15h, 19h45, 21h30.
  - Tam Toà Thánh Mẫu 1469021842959462: 17h. Chúa Mẫu Phương Nam 1443278228869227: 17h30 (hết 12/01/2027 thì bỏ qua).
@@ -33,6 +33,6 @@ Tiết kiệm: không tải cả danh sách list_triggers mỗi lần (rất dà
 
 ## Tạm thời đến hết 01/02/2027 [Lumy, 01/01/2027]
 Anh cho Lu2 (Duet) làm video 1 tháng, đăng 03/01 đến 01/02 (BAN_GIAO_LU2_THANG_01-2027_BAN_2.md, FTMO_QUANT_LAB; 444 video theo 3 lớp, anh chốt 15h20 01/01: làm tới đâu dùng tới đó). Chỉ Bè Gỗ 8h, 20h là Lumy dựng. Các việc Thẻ Soi Tâm, Phim, Trân Trân, Tâm linh, Tử Vi, Nhà đất của Lumy để TẮT tới 6h07 ngày 01/02, không chạy là đúng.
-Khung bắt buộc mỗi ngày: Tử Vi 20h, Nhà đất 20h, Thẻ Soi Tâm 21h30, Tâm linh 20h, Trân Trân 20h, Phim 20h (04/01 đến 27/01; riêng 03/01 phim đủ 4 khung). Khung khác của các page này trống là đúng. Việc "Lấy video Lu2" chạy 19h11 mỗi ngày. Ngày mai khung bắt buộc nào trống thì báo anh.
+Khung bắt buộc mỗi ngày: Tử Vi 20h, Nhà đất 20h, Thẻ Soi Tâm 21h30, Tâm linh 20h, Trân Trân 20h. Khung khác của các page này trống là đúng. Việc "Lấy video Lu2" chạy 19h11 mỗi ngày. Ngày mai khung bắt buộc nào trống thì báo anh.
 Khoản miễn phí của Duet hết 14h59 ngày 09/01: báo cáo tối 05/01 và 08/01 nói Lu2 đã nộp tới ngày nào, có kịp không.
-Web Xem phim: việc "Lấy video Lu2" không vào được kho gocnho, nên chính phiên báo cáo này cập nhật (có sẵn /home/claude/gocnho). Phim "Chiếc Két Của Bà Nội" lên page 20h 04/01: tối 03/01 thêm vào xemphim/phim.json, kiểm web thật.
+PHIM (anh chốt 02/01): mỗi bộ 1 video dài, page Trân Trân 19h30, đọc đầu fbanh/_phim/HUONG_DAN.md. Lu2 nộp bộ mới thì phiên báo cáo này ghép, hẹn, đưa lên web (kho /home/claude/gocnho). Việc "TikTok phim" từng tập đã tắt. Web tự điền mã YouTube khi video công khai (chạy 8h19, 11h19, 15h19, 20h19, 22h19).
