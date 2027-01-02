@@ -1,5 +1,14 @@
 [
  {
+  "id": "SL3rhS1RrVg",
+  "kenh": "be_go",
+  "ten": "Coi thường người khác mà không biết: lá số 4 Thẻ Soi Tâm",
+  "tom": "Chưa lúc nào nói ra câu tôi hơn người, nhưng trong bụng đã có lúc nghĩ vậy. Lá số 4 hỏi: hôm nay bạn có coi thường ai đó vì nghĩ mình hơn họ không?",
+  "bia": "bia/SL3rhS1RrVg.jpg",
+  "luc": "2027-01-04T14:30:00Z",
+  "giay": 0
+ },
+ {
   "id": "GMpI3msMhH4",
   "kenh": "be_go",
   "ten": "Sáu năm mẹ mới nghe rõ trở lại | Chuyện mẹ và con",
@@ -25,6 +34,15 @@
   "bia": "bia/MAL9LODZk5k.jpg",
   "luc": "2027-01-04T01:00:00Z",
   "giay": 295
+ },
+ {
+  "id": "yzT4pc3udNs",
+  "kenh": "be_go",
+  "ten": "Một cảm giác ít khi thừa nhận | Lá số 3 Thẻ Soi Tâm",
+  "tom": "Có một cảm giác mình ít khi thừa nhận: chúc mừng người khác mà trong lòng hơi gợn. Lá số 3 hỏi: hôm nay bạn có khó chịu chỉ vì người khác giỏi hơn mình không?",
+  "bia": "bia/yzT4pc3udNs.jpg",
+  "luc": "2027-01-04T00:30:00Z",
+  "giay": 0
  },
  {
   "id": "9rAxQyh1XPk",
@@ -79,6 +97,15 @@
   "bia": "bia/Ft8CqeiM5Fg.jpg",
   "luc": "2027-01-03T01:00:00Z",
   "giay": 319
+ },
+ {
+  "id": "Jd4Ny0rKpHQ",
+  "kenh": "be_go",
+  "ten": "Kế hoạch buổi sáng | Lá số 2 Thẻ Soi Tâm",
+  "tom": "Sáng nào mình cũng có một kế hoạch trong đầu, người khác làm trật là thấy bực. Lá số 2 hỏi: hôm nay bạn có khó chịu chỉ vì người khác không làm theo ý mình không?",
+  "bia": "bia/Jd4Ny0rKpHQ.jpg",
+  "luc": "2027-01-03T00:30:00Z",
+  "giay": 0
  },
  {
   "id": "lwp2FV59CVA",
